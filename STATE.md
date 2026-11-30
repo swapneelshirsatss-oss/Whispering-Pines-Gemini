@@ -4,7 +4,7 @@ Read this first in every session. Update it after finishing a task or stopping w
 
 ## 1. Current Status
 - **Active Phase:** Phase 7: Grow (site is live; Mukteshwar-first H1/Title/Meta & schema unification deployed 2026-11-18)
-- **Last Updated:** 2026-11-28
+- **Last Updated:** 2026-11-30
 
 ## 2. Open Tasks (from the weekly SEO report of 2026-11-15 & 2026-11-18 rev 2 plan)
 - [ ] **Live site not on latest main (28 Nov, 22:30):** live Last-Modified = 17:54 IST (PR #58); PR #59 merge at 17:59 (incl. #60: org `image`, footer telephone-as-text) never deployed, so Rich Results Test still flags Resort telephone/image and Casa De Bello image. PR #61 `fix/footer-schema-image` adds `itemprop="image"` to footer Resort microdata. After merge, confirm Hostinger deployed (homepage Last-Modified after merge time), then re-run Rich Results Test on `/`.
