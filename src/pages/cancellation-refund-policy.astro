@@ -1,0 +1,85 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const policyContent = `
+<h2>1. Who This Policy Covers</h2>
+<p>Refunds apply only to bookings made directly with the reservations team of Whispering Pines Resort by Casa De Bello. Reservations made through third-party platforms or travel agencies are not eligible for cancellation or refund from the resort.</p>
+
+<h2>2. When a Refund Is Considered</h2>
+<p>Refunds are considered only in exceptional circumstances, including but not limited to:</p>
+<ul>
+  <li>Serious health issues</li>
+  <li>Flight cancellations</li>
+  <li>Death in the immediate family</li>
+</ul>
+<p>Every request must be supported by valid documentary proof. Requests without supporting documents will not be processed.</p>
+
+<h2>3. Refunds Are Issued as a Credit Voucher</h2>
+<p>All eligible refunds are issued only as a credit voucher. We do not offer cash refunds.</p>
+
+<h2>4. Cancellation Insurance</h2>
+<p>Guests who are unsure of their stay and want a full refund of the booking amount can opt for cancellation insurance at the time of booking. The insurance fee is 10% of the total booking amount and is non-refundable.</p>
+
+<h2>5. Eligibility for Refund</h2>
+<ul>
+  <li>Cancellations must be made 21 days or more before the check-in date.</li>
+  <li>Cancellations made less than 21 days before check-in are not eligible for any refund.</li>
+  <li>Bookings for blackout dates, including (but not limited to) Republic Day, Valentine's Day, Christmas, New Year, long weekends and peak dates, are non-refundable.</li>
+</ul>
+
+<h2>6. Cancellation Charges</h2>
+<ul>
+  <li>For bookings of ₹30,000 or below, a cancellation charge of ₹3,000 is deducted from the total booking amount.</li>
+  <li>For bookings of ₹30,001 and above, a cancellation fee of 10% is deducted from the total booking amount.</li>
+</ul>
+
+<h2>7. Refund Method &amp; Timeline</h2>
+<ul>
+  <li>Eligible refunds are issued as a credit voucher redeemable at Whispering Pines Resort.</li>
+  <li>The voucher is valid for 3 months from the date of issue.</li>
+  <li>The credit voucher is issued within 30 days from the date of cancellation.</li>
+</ul>
+
+<h2>8. Booking Modifications</h2>
+<p>Requests to modify a booking are subject to availability and must be made at least 21 days before check-in.</p>
+
+<h2>9. Force Majeure</h2>
+<p>A credit voucher will be issued in cases of force majeure, such as natural disasters, earthquakes, floods, government restrictions or other unforeseen circumstances.</p>
+
+<h2>10. How to Cancel</h2>
+<p>All cancellation requests must be made in writing by email to <a href="mailto:booking@whisperingpinesresort.in">booking@whisperingpinesresort.in</a>, or by calling <a href="tel:+917505029696">075050 29696</a>. Cancellations communicated through any other medium will not be considered valid.</p>
+
+<p>See also our <a href="/terms/">Terms &amp; Conditions</a>.</p>
+`;
+---
+
+<Layout
+  title="Cancellation & Refund Policy | Whispering Pines Resort"
+  description="Cancellation and refund policy for direct bookings at Whispering Pines Resort, Malla Ramgarh: 21-day notice, cancellation charges, credit vouchers and how to cancel."
+>
+  <div class="pt-24 pb-20 bg-[#FAF9F6] min-h-screen">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+
+      {/* Header */}
+      <div class="mb-12 border-b border-[#2C3531]/10 pb-8">
+        <h1 class="font-display text-4xl sm:text-5xl font-bold text-[#0E2C21] mb-4">
+          Cancellation &amp; Refund Policy
+        </h1>
+        <p class="text-sm text-[#2C3531]/60 font-sans uppercase tracking-wider">
+          Last Updated: November 30, 2026
+        </p>
+      </div>
+
+      {/* Content Body */}
+      <div
+        class="prose prose-lg prose-stone max-w-none
+                   prose-headings:font-display prose-headings:text-[#0E2C21] prose-headings:font-bold
+                   prose-p:font-sans prose-p:text-[#2C3531]/90 prose-p:leading-relaxed
+                   prose-a:text-[#7A6038] prose-a:no-underline hover:prose-a:underline
+                   prose-li:text-[#2C3531]/90"
+        set:html={policyContent}
+      />
+
+    </div>
+  </div>
+</Layout>
