@@ -7,6 +7,7 @@ Read this first in every session. Update it after finishing a task or stopping w
 - **Last Updated:** 2026-12-05
 
 ## 2. Open Tasks (from the weekly SEO report of 2026-11-15 & 2026-11-18 rev 2 plan)
+- [x] **XML Sitemap Hygiene Fix, 5 Dec (branch `fix/sitemap-noindex-and-blog-filter`, pushed & merged via GitHub):** excluded `noindex` `/sitemap/` from `sitemap-0.xml` & `public/sitemap-website.xml`, switched `astro.config.mjs` sitemap filter to exact pathname matching so `/blog/resort-near-nainital/` is included while `noindex` `/resort-near-nainital/` stays excluded, and updated `<lastmod>` dates to `2026-12-05` (`sitemap-0.xml` = 30 URLs = `16` website + `14` blog, 100% parity).
 - [x] **5 Technical & On-Page Errors Fixed + Legacy Brand Purge + Homepage Room Parity, 5 Dec (branch `fix/onpage-technical-errors-5dec`, pushed & merged via GitHub):**
   1. Fixed semantic `<header>` wrapping the entire article body & all `<h2>` tags on 5 standalone `.astro` blogs (`hotels-in-mukteshwar`, `nainital-in-december`, `nainital-itinerary`, `new-year-packages-near-delhi`, `places-for-corporate-team-outing-near-delhi`) — outer white card is now `<div>`, `<header>` wraps strictly title + author byline.
   2. Fixed `book-now.astro`: removed literal `<h1>` from HTML comment (clean `H1=1`), aligned hero/schema/meta starting rate from stale `₹5,500` to `₹3,500` matching its own live BookingJini `Deluxe Rooms` card (`ROOM_CARDS[0]`), dropped `& villa` from hero subline.
