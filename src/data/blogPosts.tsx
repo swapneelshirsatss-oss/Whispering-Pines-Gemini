@@ -592,7 +592,7 @@ export const BLOG_POSTS: BlogPostData[] = [
               href="/destination-wedding-uttarakhand/"
               className="inline-flex items-center gap-1 px-4 py-2.5 bg-[#0E2C21] hover:bg-[#184333] text-white font-semibold text-xs sm:text-sm rounded-sm transition-all"
             >
-              <span>View Nanda Devi Wedding Lawn &amp; Packages →</span>
+              <span>Explore Our Destination Wedding Resort in Uttarakhand →</span>
             </a>
           </div>
         </div>
@@ -1552,9 +1552,9 @@ export const BLOG_POSTS: BlogPostData[] = [
     id: 4,
     slug: "resort-near-nainital",
     title: "Resort near Nainital for Families, Couples and Tourists — 2026 Guide",
-    seoTitle: "Resort near Nainital for Families & Couples (2026 Guide)",
-    seoDescription: "Resort near Nainital for families and couples: Whispering Pines near Mukteshwar (Malla Ramgarh) offers 180° Himalayan views from every room and a private villa.",
-    excerpt: "Looking for a resort near Nainital for families, couples and tourists? Whispering Pines by Casa De Bello in Malla Ramgarh offers 180° Himalayan views, 25 premium rooms, a private 3-BHK villa & 150 Mbps Wi-Fi.",
+    seoTitle: "Resorts Near Nainital for Families & Couples (Quiet Base)",
+    seoDescription: "Stay 26 km from Nainital traffic in Malla Ramgarh: 180° Nanda Devi views, kids area, indoor games, Family Twin Rooms (₹4,999), 25+ car parking & ₹0 pets.",
+    excerpt: "Looking for a resort near Nainital for families and couples? Whispering Pines by Casa De Bello in Malla Ramgarh offers 180° Himalayan views, 25 rooms, kids play area, indoor games, 25+ car parking & ₹0 pet fee.",
     date: "August 5, 2026",
     readTime: "12 min read",
     imageUrl: "/images/Resort-in-nanital-on-mukteshwar-road.avif",
