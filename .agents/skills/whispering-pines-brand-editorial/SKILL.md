@@ -10,19 +10,21 @@ This skill governs all content creation, blog writing, schema generation, and bo
 ## 1. Brand Identity & Canonical Entity
 - **Official Name**: Whispering Pines Resort by Casa De Bello - Near Mukteshwar
 - **Official Address**: Malla Ramgarh, Bhowali-Ramgarh-Mukteshwar Rd, Mukteshwar, Nainital, Uttarakhand 263137 *(Strict Guardrail: Never prefix with "House No. 23-13/4")*
-- **Google Verified Rating**: 4.6★ (425 verified Google reviews)
+- **Google Verified Rating**: 4.6★ (433 in site schema; 440 live on Google as of 5 Dec 2026)
 - **Google Maps CID**: `https://maps.google.com/?cid=8386667112972057918`
 - **Google Travel Entity**: `https://www.google.com/travel/hotels/entity/ChgIvvqZseCp27F0GgwvZy8xaGR6ejNrcDcQAQ`
 - **Official Contact**: Phone: `075050 29696` | WhatsApp: `+91 75050 29696`
+- **Deployment Rule (Swapneel, 5 Dec 2026)**: Always push/merge via GitHub `main` (never Hostinger MCP direct deploy).
+- **Individual Client Sheet**: `1ckrQRuTmjyKvgJnukxIJg3SKkNRz3lMFWp_J0J2zxAM` (tab `Blog_SEO_Roadmap_2026_27`, aligned with `growguest-agency-manager`).
 
 ## 2. Author & E-E-A-T Standards
-- **Official Author for Blog & Travel Guides**: **`Gaurav Pandey`** (`Director — Whispering Pines Resort`).
-- Never invent fictitious author names. Every article must include verified host E-E-A-T credentials and direct WhatsApp contact.
+- **Official Author for Blog & Travel Guides**: **`Gaurav Pandey`** (`Managing Director & Founder, Casa De Bello Pvt Ltd`, confirmed 21 Nov 2026; approved bio phrase: `"native Kumaon travel enthusiast"`). Never use "Director", "Resident Director", or "CEO".
+- Never invent fictitious author names. Every article must include verified host E-E-A-T credentials, honest trade-offs, and direct WhatsApp contact.
 
 ## 3. Customer Personas & Target Segments
-- **Urban Families (Delhi-NCR drive corridor)**: Focus on the 3-BHK Alpine Villa (up to 10 Pax), fireplace heating, and 180° Nanda Devi snow peak views.
-- **Workcationers**: Highlight 150 Mbps Fiber Wi-Fi, mountain desk setups, and quiet orchard work spaces.
-- **Pet Owners**: Emphasize private enclosed apple orchard lawns and pet-friendly cottages.
+- **Urban Families & Couples (Delhi-NCR drive corridor)**: Focus on 4-star Himalayan-view rooms & suites (`Executive Cedar Suite ₹3,999`, `Family Twin Room ₹4,999`, `Deluxe Skylight Suite ₹6,499` incl. breakfast), room heating, Kumaoni food, bonfires, and 180° Nanda Devi snow peak views. *(27 Nov 2026 Guardrail: Do NOT promote "luxury villa" in keywords, GBP, or SEO copy; 18 Nov 2026 Guardrail: NO swimming pool — never mention a pool.)*
+- **Leisure & Relaxation First**: Keep 150 Mbps Fiber Wi-Fi as a dependable background convenience, never a headline hook.
+- **Pet Owners**: Emphasize private enclosed fruit orchard lawns and 100% pet-friendly resort rooms (`₹0` pet surcharge).
 
 ## 4. Technical Publishing & SEO Rules
 - All new blog posts must be registered in `src/data/blogPosts.tsx` and `public/sitemap-blog.xml`.
@@ -56,9 +58,9 @@ This skill governs all content creation, blog writing, schema generation, and bo
 
 ## 6. Direct vs OTA CRO Directives & Comparison Standards
 - **Direct Booking Advantage Representation**: Whenever publishing high-intent pillar guides, accommodation overviews, or travel guides, integrate the `<DirectVsOtaTable />` component to highlight the 3 core direct perks:
-  1. **Tariff**: Flat 25% Direct Savings (Zero OTA portal commission markup).
-  2. **Room Allocation**: Priority 180° unobstructed Nanda Devi & Trishul balcony view upgrade.
-  3. **Perks & Hospitality**: 100% Pet-friendly (₹0 pet surcharge) and flexible check-in coordinated directly with resident host Gaurav Pandey.
+  1. **Tariff**: Up to 20% off direct + direct-only perks (rates are dynamic; never write "flat 25%" or "Best Rate Guaranteed").
+  2. **Room Allocation**: Priority 180° unobstructed Nanda Devi & Trishul balcony view allocation.
+  3. **Perks & Hospitality**: 100% Pet-friendly (₹0 pet surcharge) and flexible check-in coordinated directly with host Gaurav Pandey.
 - **Placement Guidelines**:
   - On room and suite pages: Place `<DirectVsOtaTable />` immediately following the room inventory card list.
   - On pillar travel guides: Place `<DirectVsOtaTable />` right after the AEO direct answer block or editorial introduction.
@@ -73,7 +75,8 @@ This skill governs all content creation, blog writing, schema generation, and bo
   - `^blog/stay-near-mukteshwar-kainchi-dham/?$` ➔ `https://whisperingpinesresort.in/blog/best-resort-to-stay-near-mukteshwar/` [R=301,L]
   - `^stay-near-mukteshwar-kainchi-dham/?$` ➔ `https://whisperingpinesresort.in/blog/best-resort-to-stay-near-mukteshwar/` [R=301,L]
 - **Internal Linking Invariant**: All site navigation, breadcrumbs, footers, blog cross-links, and sitemaps must link exclusively to `/blog/best-resort-to-stay-near-mukteshwar/`. Deprecated URLs must never be linked internally.
-- **AEO Direct Answer Invariant**: Maintain a 40–55 word direct answer block targeting altitude (1,780m), 25 km / 45 mins distance from Mukteshwar, pine forest swimming pool, 180° Nanda Devi snow peaks, 3-BHK Alpine Villa, and 25% direct WhatsApp savings.
+- **AEO Direct Answer Invariant**: Maintain a 40–55 word direct answer block targeting altitude (1,780m), 25 km / 45 mins distance from Mukteshwar, 2,200 sq ft Nanda Devi lawn & fruit orchards, 180° Nanda Devi snow peaks (NO swimming pool), families/couples/pet-friendly rooms (no luxury villa pitch), and up to 20% off direct on WhatsApp.
+- **Zero-AI-Slop & Blog Roadmap Invariant (5 Dec 2026)**: Every individual blog in the 28-blog roadmap (`WP-B01..WP-B13`, `WP-N01..WP-N15`, tracked in Sheet `1ckrQRuTmjyKvgJnukxIJg3SKkNRz3lMFWp_J0J2zxAM`) must pass `avoid-ai-writing` (`0` prose Tier-1A AI-isms, `0` em-dashes), include an above-the-fold comparison table + First-Hand Host Trade-Offs, and deploy via GitHub `main`.
 - **Structured Data Standards**: Dynamic blog layout (`src/pages/blog/[slug].astro`) must inject full Hotel/Resort schema with verified `sameAs` array pointing to Google Maps CID (`https://maps.google.com/?cid=8386667112972057918`), Google Travel Entity, and official Casa De Bello channels.
 
 
