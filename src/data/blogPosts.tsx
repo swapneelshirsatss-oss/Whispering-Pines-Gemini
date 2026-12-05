@@ -13,6 +13,7 @@ export type BlogPostData = {
   /** Optional last-updated date (same format as `date`). Feeds schema `dateModified` and the "Updated" label. */
   updatedDate?: string;
   readTime: string;
+  category?: string;
   imageUrl: string;
   imageAlt?: string;
   customUrl?: string;
@@ -27,13 +28,14 @@ export const BLOG_POSTS: BlogPostData[] = [
     slug: "best-hotels-for-couples-in-mukteshwar",
     title: "5 Best Hotels for Couples in Mukteshwar & Nearby",
     seoTitle: "5 Best Hotels for Couples in Mukteshwar & Nearby",
-    seoDescription: "Compare 5 romantic hotels for couples in Mukteshwar, Dhanachuli & Malla Ramgarh: snow-peak balconies, Skylight Suites (₹6,499), bonfires & direct rates.",
+    seoDescription: "Compare 5 romantic hotels for couples in Mukteshwar, Dhanachuli & Malla Ramgarh: snow-peak rooms from ₹3,500, cottage sit-outs, bonfires & direct rates.",
     excerpt: "Best hotels for couples in Mukteshwar compared: 5 stays in town, Dhanachuli and Malla Ramgarh, with rooms, dining, policies and what to check before booking.",
     date: "November 21, 2026",
-    updatedDate: "November 21, 2026",
+    updatedDate: "December 5, 2026",
     readTime: "9 min read",
+    category: "Mukteshwar",
     imageUrl: "/images/best-hotels-for-couples-in-mukteshwar.webp",
-    imageAlt: "Two chairs on the private cedar deck of the Deluxe Skylight Suite at Whispering Pines Resort, Malla Ramgarh, with pine trees and hills behind",
+    imageAlt: "Private balcony view at Whispering Pines Resort, Malla Ramgarh, with pine trees and hills behind",
     faqSchema: {
       "@context": "https://schema.org",
       "@type": "FAQPage",
@@ -43,7 +45,7 @@ export const BLOG_POSTS: BlogPostData[] = [
           "name": "Which are the best hotels for couples in Mukteshwar?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Five options suit different couples. Whispering Pines in Malla Ramgarh offers an orchard setting and a skylight suite. Digantaa in Dhanachuli has a spa and a couples package. Ojaswi on Sheetla Road has jacuzzi rooms. Te Aroha by Shervani in Dhanachuli is smaller and quieter. KMVN's rest house in town is the budget choice."
+            "text": "Five options suit different couples. Whispering Pines in Malla Ramgarh offers an orchard setting with Himalayan-view Premium and Cottage rooms. Digantaa in Dhanachuli has a spa and a couples package. Ojaswi on Sheetla Road has jacuzzi rooms. Te Aroha by Shervani in Dhanachuli is smaller and quieter. KMVN's rest house in town is the budget choice."
           }
         },
         {
@@ -151,7 +153,7 @@ export const BLOG_POSTS: BlogPostData[] = [
                 <td className="p-3 font-bold text-[#0E2C21]">Whispering Pines Resort by Casa De Bello</td>
                 <td className="p-3">Malla Ramgarh, Bhowali-Ramgarh-Mukteshwar Road</td>
                 <td className="p-3">Couples who want an orchard setting, Kumaoni food or to bring a pet</td>
-                <td className="p-3">Deluxe Skylight Suite with a glass skylight ceiling and a private cedar deck</td>
+                <td className="p-3">Premium room with Himalayan view &amp; Cottage Room With Himalayan View (private garden sit-out)</td>
                 <td className="p-3">Bed type, meal inclusions, cancellation terms</td>
               </tr>
               <tr>
@@ -190,7 +192,7 @@ export const BLOG_POSTS: BlogPostData[] = [
           1. Whispering Pines Resort by Casa De Bello: best for an orchard stay with Kumaoni food
         </h2>
         <p className="font-semibold text-[#0E2C21]">
-          A 25-room resort with one private villa in Malla Ramgarh, about 25 km from Mukteshwar Dham, with a skylight suite designed for two.
+          A 25-room 4-star alpine resort in Malla Ramgarh, about 25 km from Mukteshwar Dham, where every room faces the Himalayan snow line.
         </p>
         <p>
           The resort is on the Bhowali-Ramgarh-Mukteshwar Road in Nainital district (pincode 263137), at about 1,780 m. It is not in Mukteshwar town. The resort&apos;s own{" "}
@@ -207,10 +209,15 @@ export const BLOG_POSTS: BlogPostData[] = [
           <li><strong>Practical:</strong> 150 Mbps fibre Wi-Fi, check-in at 1 pm and check-out at 11 am. Dogs and cats stay with ₹0 pet fee.</li>
         </ul>
         <p>
-          <strong>Room worth considering:</strong> the{" "}
+          <strong>Rooms to look at:</strong> the{" "}
           <a href="/suites-cottages-ramgarh-resort/" className="text-[#0E2C21] font-semibold underline hover:text-[#7A6038]">
-            Deluxe Skylight Suite
-          </a>. It is a 450 sq ft top-floor attic suite with a glass skylight ceiling, a private cedar deck, a rain shower and radiator heating. The resort describes it as its couples&apos; room.
+            Premium room with Himalayan view
+          </a>{" "}
+          (cedar-panelled walls, heated queen room from ₹5,500 CP) or the{" "}
+          <a href="/book-now/" className="text-[#0E2C21] font-semibold underline hover:text-[#7A6038]">
+            Cottage Room With Himalayan View
+          </a>{" "}
+          (king bed with a private garden sit-out from ₹7,500 CP, ex-GST).
         </p>
         <p>
           <strong>Rates:</strong> Check current rates on our{" "}
@@ -354,7 +361,7 @@ export const BLOG_POSTS: BlogPostData[] = [
           Planning your stay at Whispering Pines
         </h2>
         <p>
-          For privacy, look at the Deluxe Skylight Suite, with its private deck and skylight ceiling. Meals can come to your balcony, the bonfire is complimentary on arrival, and the kitchen cooks Kumaoni dishes alongside North Indian food. Your dog or cat can come too, with ₹0 pet fee.
+          For privacy, pick the Cottage Room With Himalayan View (private garden sit-out) or the cedar-panelled Premium room with Himalayan view. Meals can come to your room, the bonfire is complimentary on arrival, and the kitchen cooks Kumaoni dishes alongside North Indian food. Your dog or cat can come too, with ₹0 pet fee.
         </p>
         <p>
           Planning a honeymoon? Ask us what our winter honeymoon packages currently include before you book.
@@ -424,6 +431,7 @@ export const BLOG_POSTS: BlogPostData[] = [
     date: "November 17, 2026",
     updatedDate: "November 17, 2026",
     readTime: "7 min read",
+    category: "Winter & Festivals",
     imageUrl: "/images/2027-new-year-in-the-himalayan-foothills.webp",
     imageAlt: "2027 New Year in the Himalayan Foothills at Whispering Pines Resort near Delhi"
   },
@@ -438,6 +446,7 @@ export const BLOG_POSTS: BlogPostData[] = [
     date: "November 17, 2026",
     updatedDate: "November 17, 2026",
     readTime: "11 min read",
+    category: "Mukteshwar",
     imageUrl: "/images/hotels-in-mukteshwar-temple-among-pines.webp",
     imageAlt: "Hotels in Mukteshwar: Temple Among Pines on the Mukteshwar ridge"
   },
@@ -452,20 +461,22 @@ export const BLOG_POSTS: BlogPostData[] = [
     date: "November 6, 2026",
     updatedDate: "November 6, 2026",
     readTime: "14 min read",
+    category: "Weddings & Offsites",
     imageUrl: "/images/corporate-offsite-hall-whispering-pines.webp",
-    imageAlt: "Indian corporate team conference and offsite retreat meeting with panoramic Himalayan views at Whispering Pines Resort near Delhi"
+    imageAlt: "Indian corporate team conference and offsite retreat meeting with 180-degree Himalayan views at Whispering Pines Resort near Delhi"
   },
   {
     id: 16,
     slug: "nainital-itinerary",
     customUrl: "/blog/nainital-itinerary/",
-    title: "Nainital Itinerary: A 3-Day Nainital Trip with Kainchi Dham and Mukteshwar (2026)",
-    seoTitle: "Nainital Itinerary: 3-Day Trip with Kainchi Dham (2026 Plan)",
+    title: "3-Day Nainital Itinerary with Kainchi Dham & Lakes (2026)",
+    seoTitle: "3-Day Nainital Itinerary with Kainchi Dham & Lakes (2026)",
     seoDescription: "Planning a 3-day Nainital trip from Delhi? Complete itinerary with Kainchi Dham and Mukteshwar, drive times, costs, and why Ramgarh is the smartest base.",
-    excerpt: "Most Nainital itineraries trap you in town traffic. This 3-day circuit bases you centrally in Malla Ramgarh—putting Nainital (26 km), Kainchi Dham (22 km), and Mukteshwar (25 km) under an hour each way with 180° Himalayan views and up to 20% direct savings.",
+    excerpt: "Most Nainital itineraries trap you in town traffic. This 3-day circuit bases you centrally in Malla Ramgarh, putting Nainital (26 km), Kainchi Dham (22 km), and Mukteshwar (25 km) under an hour each way with 180° Himalayan views and up to 20% direct savings.",
     date: "November 5, 2026",
-    updatedDate: "November 5, 2026",
+    updatedDate: "December 5, 2026",
     readTime: "13 min read",
+    category: "Nainital",
     imageUrl: "/images/Things-to-do-near-nainital.avif",
     imageAlt: "Nainital 3-Day Itinerary: Naini Lake, Kainchi Dham Ashram and Mukteshwar scenic drive from Ramgarh"
   },
@@ -473,13 +484,14 @@ export const BLOG_POSTS: BlogPostData[] = [
     id: 15,
     slug: "nainital-in-december",
     customUrl: "/blog/nainital-in-december/",
-    title: "Nainital in December: Delhi Weekend Plan, Snow Odds and a Quieter Base in Ramgarh (2026)",
-    seoTitle: "Nainital in December: Delhi Plan, Snow Odds & Mountain Stay",
+    title: "Does It Snow in Nainital in December? 2026 Snow Odds & Stay",
+    seoTitle: "Does It Snow in Nainital in December? 2026 Snow Odds & Stay",
     seoDescription: "Planning a Delhi to Nainital trip in December 2026? Snow odds, fog driving tips, Christmas & New Year dates, and why staying in Ramgarh beats Mall Road crowds.",
-    excerpt: "December in Nainital: cold mountain air, clear Nanda Devi peak views, and busy holiday weekends. Compare Christmas and New Year crowds, navigate Delhi morning fog, and discover why staying 26 km away in Malla Ramgarh offers the quietest winter escape.",
+    excerpt: "December in Nainital: cold mountain air, clear Nanda Devi peak views, and busy holiday weekends. Compare Christmas and New Year crowds, time the Delhi morning fog, and see why staying 26 km away in Malla Ramgarh gives you a quieter winter trip.",
     date: "November 4, 2026",
-    updatedDate: "November 4, 2026",
+    updatedDate: "December 5, 2026",
     readTime: "12 min read",
+    category: "Winter & Festivals",
     imageUrl: "/images/View-from-resort-mukteshwar.avif",
     imageAlt: "Winter Himalayan snow peaks view from balcony of Whispering Pines Resort near Nainital in December"
   },
@@ -491,14 +503,16 @@ export const BLOG_POSTS: BlogPostData[] = [
     seoDescription: "2026-27 Uttarakhand wedding costs item by item, a worked 70-guest budget, what fits under ₹10 lakh or ₹5 lakh, and instant venue quotes on WhatsApp.",
     excerpt: "What a destination wedding in Uttarakhand really costs in 2026-27: room and per-plate rates, a worked budget for 70 guests, whether 10 lakhs is enough, the cheapest months and regions, and what a full resort buyout at Whispering Pines includes.",
     date: "October 13, 2026",
+    updatedDate: "December 5, 2026",
     readTime: "12 min read",
+    category: "Weddings & Offsites",
     imageUrl: "/images/destination-wedding/destination-weddings-uttarkahnd.avif",
     imageAlt: "Wedding mandap on the Nanda Devi view lawn at Whispering Pines Resort, Ramgarh, Uttarakhand",
     extraSchemas: [
       {
         "@context": "https://schema.org",
         "@type": "EventVenue",
-        "name": "Whispering Pines Resort by Casa De Bello — Nanda Devi Wedding Lawn",
+        "name": "Whispering Pines Resort by Casa De Bello: Nanda Devi Wedding Lawn",
         "url": "https://whisperingpinesresort.in/destination-wedding-uttarakhand/",
         "telephone": "+917505029696",
         "maximumAttendeeCapacity": 100,
@@ -551,28 +565,9 @@ export const BLOG_POSTS: BlogPostData[] = [
     },
     content: (
       <div className="space-y-8 text-[#2C3531]">
-        {/* Author E-E-A-T Banner */}
-        <div className="bg-[#0E2C21]/5 p-6 rounded-sm border border-[#0E2C21]/10 flex flex-col md:flex-row items-center gap-4">
-          <img
-            src="/images/Gaurav-pandey-casa-de-bello.webp"
-            alt="Gaurav Pandey, Managing Director & Founder of Casa De Bello Pvt Ltd"
-            className="w-16 h-16 rounded-full object-cover border-2 border-[#B0966D] shrink-0 shadow-sm"
-            width="64"
-            height="64"
-            loading="lazy"
-          />
-          <div>
-            <div className="text-xs font-semibold text-[#B0966D] uppercase tracking-wider">Written by</div>
-            <h4 className="text-base font-bold text-[#0E2C21]">Gaurav Pandey, Managing Director & Founder of Casa De Bello Pvt Ltd</h4>
-            <p className="text-sm text-gray-600 font-light mt-1">
-              Hospitality entrepreneur behind <a href="https://casadebello.com/" target="_blank" rel="noopener noreferrer" className="text-[#B0966D] underline">Casa De Bello Pvt Ltd</a> and Whispering Pines Resort in Malla Ramgarh. Cost ranges reviewed for the 2026-27 wedding season (October 2026 to September 2027). Whispering Pines quotes come from our reservations team.
-            </p>
-          </div>
-        </div>
-
         {/* Quick Answer */}
-        <div className="aeo-direct-answer bg-[#FAF9F6] p-6 rounded-sm border-l-4 border-[#8A6F4A] shadow-sm space-y-3">
-          <h2 className="text-xs font-bold uppercase tracking-wider text-[#7A6038]">How much does a destination wedding in Uttarakhand cost in 2026?</h2>
+        <div className="aeo-direct-answer bg-[#FAF9F6] p-6 border-l-2 border-[#8A6F4A] space-y-3">
+          <h2 className="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#7A6038]">How much does a destination wedding in Uttarakhand cost in 2026?</h2>
           <p className="text-base text-gray-700 leading-relaxed font-light">
             <strong>A destination wedding in Uttarakhand for 70 to 100 guests over two nights usually costs about ₹7 lakh to ₹17 lakh at a mid-range hill resort in 2026-27. Rooms and food make up most of the bill. The month matters most: March and October run 15 to 25 percent cheaper than November.</strong>
           </p>
@@ -584,13 +579,13 @@ export const BLOG_POSTS: BlogPostData[] = [
               href="https://wa.me/917505029696?text=Hi%20Gaurav!%20We%20are%20planning%20a%20destination%20wedding%20in%20Uttarakhand.%20Guests%3A%20___%20Dates%3A%20___.%20Please%20share%20your%202026-27%20venue%20brochure%20and%20quote."
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 px-4 py-2.5 bg-[#25D366] hover:bg-[#1EBE5D] text-white font-bold text-xs sm:text-sm rounded-sm shadow-xs transition-all"
+              className="inline-flex items-center gap-2 px-4 py-2.5 bg-[#25D366] hover:bg-[#1EBE5D] text-white font-semibold text-xs sm:text-sm transition-colors"
             >
-              <span>💬 Get 70-Guest Wedding Brochure on WhatsApp</span>
+              <span>Get 70-Guest Wedding Brochure on WhatsApp</span>
             </a>
             <a
               href="/destination-wedding-uttarakhand/"
-              className="inline-flex items-center gap-1 px-4 py-2.5 bg-[#0E2C21] hover:bg-[#184333] text-white font-semibold text-xs sm:text-sm rounded-sm transition-all"
+              className="inline-flex items-center gap-1 px-4 py-2.5 bg-[#0E2C21] hover:bg-[#184333] text-white font-semibold text-xs sm:text-sm transition-colors"
             >
               <span>Explore Our Destination Wedding Resort in Uttarakhand →</span>
             </a>
@@ -1128,21 +1123,25 @@ export const BLOG_POSTS: BlogPostData[] = [
     id: 11,
     slug: "himalayan-view-resort-uttarakhand",
     customUrl: "/blog/himalayan-view-resort-uttarakhand/",
-    title: "Himalayan View Resort in Mukteshwar, Uttarakhand: 180° Nanda Devi Views from Every Room",
-    excerpt: "The finest Himalayan view resort in Mukteshwar, Uttarakhand — Whispering Pines by Casa De Bello (Malla Ramgarh). 180° Nanda Devi views, 3-BHK villa, 150 Mbps Wi-Fi. Book direct on WhatsApp.",
+    title: "Himalayan View Resort in Mukteshwar, Uttarakhand: 180° Nanda Devi Views",
+    excerpt: "4-star Himalayan-view resort in Malla Ramgarh near Mukteshwar: 180° Nanda Devi views from every room, orchard lawns, Kumaoni dining, and rooms from ₹3,500 CP.",
     date: "August 30, 2026",
+    updatedDate: "December 5, 2026",
     readTime: "14 min read",
+    category: "Mukteshwar",
     imageUrl: "/images/Himalayan-View-Resort-in-Uttarakhand/himalayan-view-resort-uttarakhand-whispering-pines-casa-de-bello-ramgarh-2026.avif"
   },
   {
     id: 2,
     slug: "ramgarh-fruit-bowl-of-kumaon",
     customUrl: "/blog/ramgarh-fruit-bowl-of-kumaon/",
-    title: "Why Ramgarh, Uttarakhand Is the Fruit Bowl of Kumaon: Orchard & Resort Guide",
-    seoTitle: "Resort in Ramgarh Uttarakhand & Orchard Travel Guide",
+    title: "Ramgarh, Uttarakhand: Fruit Bowl of Kumaon Travel Guide",
+    seoTitle: "Ramgarh, Uttarakhand: Fruit Bowl of Kumaon Travel Guide",
     excerpt: "Discover why Ramgarh, Uttarakhand is called the Fruit Bowl of Kumaon. Learn about peach, apple, plum & apricot harvest seasons, history, and stay in active orchards.",
     date: "August 3, 2026",
+    updatedDate: "December 5, 2026",
     readTime: "12 min read",
+    category: "Mukteshwar",
     imageUrl: "/images/Why-Many-Travellers-Choose-resort-Near-Mukteshwar-Instead-of-Staying-Inside-the-Town.webp",
     content: (
       <div className="space-y-8 text-[#2C3531]">
@@ -1464,10 +1463,12 @@ export const BLOG_POSTS: BlogPostData[] = [
     slug: "winter-in-the-himalayas",
     title: "Winter in the Himalayas: What to Expect",
     seoTitle: "Winter in the Himalayas: What to Expect | Whispering Pines",
-    seoDescription: "Plan your winter trip to Mukteshwar & Ramgarh: 180° snow peak views of Nanda Devi, heated suites, wood-fired bonfires & up to 20% direct booking savings.",
+    seoDescription: "Plan your winter trip to Mukteshwar and Ramgarh: 180° snow peak views of Nanda Devi, heated rooms, wood-fired bonfires, and up to 20% direct savings.",
     excerpt: "From crisp snowy mornings to cozy bonfires, here's everything you need to know about visiting during the winter months.",
     date: "January 10, 2026",
+    updatedDate: "December 5, 2026",
     readTime: "6 min read",
+    category: "Winter & Festivals",
     imageUrl: "/images/What-Makes-Our-resort-Villas-Different-From-Regular-Homestays-Near-Mukteshwar-uttarkhand.avif",
     faqSchema: {
       "@context": "https://schema.org",
@@ -1511,17 +1512,17 @@ export const BLOG_POSTS: BlogPostData[] = [
         </p>
         <ul className="list-disc pl-6 text-gray-600 space-y-2 font-light">
           <li><strong>Golden Sunrise & Alpenglow:</strong> Watch the first rays of sunlight illuminate Nanda Devi in hues of gold and orange right from your room balcony.</li>
-          <li><strong>Cosy Fireplace Nights:</strong> Settle into our private stone villa's living room with a crackling wood fireplace and warm hot chocolate.</li>
-          <li><strong>Crisp Pine Canopy Walks:</strong> Enjoy quiet winter walks through pristine pine forests without summer crowd traffic.</li>
+          <li><strong>Warm Fireplace Evenings:</strong> Settle in after sunset with hot Kumaoni ginger tea and wood-fired warmth on the Malla Ramgarh ridge.</li>
+          <li><strong>Crisp Pine Canopy Walks:</strong> Enjoy quiet winter walks through pine forests without summer crowd traffic.</li>
         </ul>
 
         <h2 className="text-2xl font-bold text-[#0E2C21] mt-8 mb-4">Winter Comfort & Warmth at Whispering Pines</h2>
         <p className="text-gray-600 leading-relaxed font-light">
-          At Whispering Pines Resort by Casa De Bello, we ensure winter stays are cozy and luxurious:
+          At Whispering Pines Resort by Casa De Bello, every winter stay is built for real mountain warmth:
         </p>
         <ul className="list-disc pl-6 text-gray-600 space-y-2 font-light">
-          <li><strong>Heating Infrastructure:</strong> Geo-heaters, radiators, and heavy winter duvets in all rooms.</li>
-          <li><strong>Stone Fireplace Villa:</strong> Real wood fireplace in our 3-BHK Private Villa.</li>
+          <li><strong>Heating Infrastructure:</strong> Geo-heaters, radiators, and heavy winter duvets in all 25 Himalayan-view rooms.</li>
+          <li><strong>Four Himalayan-View Room Categories:</strong> Deluxe, Premium, Cottage, and Family Twin-Bed rooms starting from ₹3,500/night CP (ex-GST), plus a private 3-bedroom residence for larger groups.</li>
           <li><strong>Nightly Bonfire & BBQ:</strong> Outdoor lawn bonfires under clear, starry winter skies.</li>
         </ul>
 
@@ -1551,12 +1552,14 @@ export const BLOG_POSTS: BlogPostData[] = [
   {
     id: 4,
     slug: "resort-near-nainital",
-    title: "Resort near Nainital for Families, Couples and Tourists — 2026 Guide",
+    title: "Resort near Nainital for Families, Couples and Tourists (2026 Guide)",
     seoTitle: "Resorts Near Nainital for Families & Couples (Quiet Base)",
-    seoDescription: "Stay 26 km from Nainital traffic in Malla Ramgarh: 180° Nanda Devi views, kids area, indoor games, Family Twin Rooms (₹4,999), 25+ car parking & ₹0 pets.",
-    excerpt: "Looking for a resort near Nainital for families and couples? Whispering Pines by Casa De Bello in Malla Ramgarh offers 180° Himalayan views, 25 rooms, kids play area, indoor games, 25+ car parking & ₹0 pet fee.",
+    seoDescription: "Stay 26 km from Nainital traffic in Malla Ramgarh: 180° Nanda Devi views, kids area, indoor games, rooms from ₹3,500 CP, 25+ car parking & ₹0 pet fee.",
+    excerpt: "Looking for a resort near Nainital for families and couples? Whispering Pines by Casa De Bello in Malla Ramgarh offers 180° Himalayan views, 25 rooms from ₹3,500 CP, kids play area, indoor games, 25+ car parking & ₹0 pet fee.",
     date: "August 5, 2026",
+    updatedDate: "December 5, 2026",
     readTime: "12 min read",
+    category: "Nainital",
     imageUrl: "/images/Resort-in-nanital-on-mukteshwar-road.avif",
     faqSchema: {
       "@context": "https://schema.org",
@@ -1567,7 +1570,7 @@ export const BLOG_POSTS: BlogPostData[] = [
           "name": "Is Whispering Pines a good resort near Nainital for families, couples and tourists?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Rated 4.6★ from 440 verified Google reviews, Whispering Pines Resort by Casa De Bello in Malla Ramgarh offers 25 premium rooms and 1 standalone 3-BHK Private Alpine Villa with 180° Nanda Devi views from every room, 150 Mbps fiber Wi-Fi, and pet-friendly fruit orchards."
+            "text": "Yes. Rated 4.6★ from 440 verified Google reviews, Whispering Pines Resort by Casa De Bello in Malla Ramgarh offers 25 Himalayan-view rooms across four categories (Deluxe, Premium, Cottage and Family Twin-Bed) from ₹3,500 CP, 150 Mbps fiber Wi-Fi, kids play area, and pet-friendly fruit orchards."
           }
         },
         {
@@ -1590,88 +1593,67 @@ export const BLOG_POSTS: BlogPostData[] = [
     },
     content: (
       <div className="space-y-8 text-[#2C3531]">
-        {/* Author E-E-A-T Banner */}
-        <div className="bg-[#0E2C21]/5 p-6 rounded-sm border border-[#0E2C21]/10 flex flex-col md:flex-row items-center gap-4">
-          <img
-            src="/images/Gaurav-pandey-casa-de-bello.webp"
-            alt="Gaurav Pandey — Managing Director & Founder of Casa De Bello Pvt Ltd"
-            className="w-16 h-16 rounded-full object-cover border-2 border-[#B0966D] shrink-0 shadow-sm"
-            width="64"
-            height="64"
-            loading="lazy"
-          />
-          <div>
-            <div className="text-xs font-semibold text-[#B0966D] uppercase tracking-wider">Author &amp; host</div>
-            <h4 className="text-base font-bold text-[#0E2C21]">Gaurav Pandey — Managing Director & Founder, Casa De Bello Pvt Ltd</h4>
-            <p className="text-sm text-gray-600 font-light mt-1">
-              As a seasoned hospitality leader and native Kumaon travel enthusiast, Gaurav Pandey oversees <a href="https://casadebello.com/" target="_blank" rel="noopener noreferrer" className="text-[#B0966D] underline font-semibold">Casa De Bello Pvt Ltd</a>. Having hosted thousands of multi-generational families, honeymooners, and digital nomads across Uttarakhand, Gaurav curates Whispering Pines Resort to combine high-altitude Himalayan tranquility with 4-star infrastructure, 150 Mbps fiber connectivity, authentic farm-to-table dining, and direct-booking transparency.
-            </p>
-          </div>
-        </div>
-
         {/* AEO Direct Answer Summary */}
-        <div className="aeo-direct-answer bg-[#FAF9F6] p-6 rounded-sm border-l-4 border-[#8A6F4A] shadow-sm space-y-2">
-          <div className="text-xs font-bold text-[#7A6038] uppercase tracking-widest">Quick Answer: Where to Stay Near Mukteshwar</div>
-          <p className="text-sm sm:text-base text-gray-700 leading-relaxed font-light">
-            <strong>Whispering Pines Resort by Casa De Bello</strong> in Malla Ramgarh (1,780m, 25 km / 45 mins from Mukteshwar Dham), rated <strong>4.6★ across 440 verified Google reviews</strong>, is a top-rated resort near Mukteshwar. All 25 rooms and the standalone 3-BHK Alpine Villa offer unobstructed <strong>180° Himalayan snow peak views</strong> of Nanda Devi, complemented by 150 Mbps fiber Wi-Fi, working fruit orchards, and <strong>up to 20% direct booking savings</strong> via WhatsApp (+91-7505029696).
+        <div className="aeo-direct-answer bg-[#FAF9F6] p-6 border-l-2 border-[#0E2C21] space-y-2">
+          <div className="text-xs font-bold text-[#7A6038] uppercase tracking-widest">Quick Answer: Where to Stay Near Nainital</div>
+          <p className="text-sm sm:text-base text-[#2C3531] leading-relaxed">
+            <strong>Whispering Pines Resort by Casa De Bello</strong> in Malla Ramgarh (1,780 m, 26 km / ~55 mins from Nainital Mall Road), rated <strong>4.6★ across 440 verified Google reviews</strong>, is a quiet 4-star base near Nainital. All 25 rooms across four categories (starting from <strong>₹3,500/night CP</strong>, ex-GST) face 180° Nanda Devi snow peaks, with gated parking for 25+ cars, kids play area, indoor games, ₹0 pet fee, and <strong>up to 20% off direct</strong> via WhatsApp (+91-7505029696).
           </p>
         </div>
 
-        {/* Primary Mandatory Image 1 */}
+        {/* Primary Image */}
         <div className="my-6">
-          <img 
-            src="/images/Resort-in-nanital-on-mukteshwar-road.avif" 
-            alt="A twin-bed room with Himalayan views at Whispering Pines Resort, a resort near Nainital in Malla Ramgarh" 
-            className="w-full h-80 sm:h-96 object-cover rounded-sm border border-[#EAE8E3] shadow-md" 
+          <img
+            src="/images/Resort-in-nanital-on-mukteshwar-road.avif"
+            alt="A twin-bed room with Himalayan views at Whispering Pines Resort, a resort near Nainital in Malla Ramgarh"
+            className="w-full h-80 sm:h-96 object-cover border border-[#0E2C21]/10"
           />
-          <p className="text-sm text-center text-gray-500 mt-2">Whispering Pines Resort by Casa De Bello — Premier 4-star mountain resort near Nainital for families, couples and tourists.</p>
+          <p className="text-xs text-center text-[#2C3531]/70 mt-2">Whispering Pines Resort by Casa De Bello: 4-star mountain resort 26 km from Nainital Mall Road in Malla Ramgarh.</p>
         </div>
 
-        {/* GEO Entity Matrix */}
-        <div className="bg-white p-6 rounded-sm border border-[#EAE8E3] shadow-sm space-y-4">
-          <h3 className="text-lg font-bold text-[#0E2C21]">📍 GEO Entity Matrix & Verified Location Data</h3>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
-            <div><strong>Primary Target Keyword:</strong> resort near Nainital</div>
-            <div><strong>Target Long-Tail Keyword:</strong> resort near Nainital for families, couples and tourists</div>
-            <div><strong>Exact Geo-Coordinates:</strong> 29.4260969° N, 79.5506794° E</div>
-            <div><strong>Mountain Elevation:</strong> 1,780 metres (5,840 feet) above sea level</div>
-            <div><strong>Verified Peak Line-of-Sight:</strong> 180° unobstructed panorama of Nanda Devi (7,816m), Trishul (7,120m), Panchachuli Range, and Nanda Ghunti</div>
-            <div><strong>Proximity Matrix:</strong> 22 km to Kainchi Dham / Neem Karoli Baba Ashram (~45-min drive), 25 km to Mukteshwar Dham (45-min drive), 26 km to Nainital Mall Road & Naini Lake (45-min drive), 16 km to Bhalu Gaad Waterfall (35-min drive)</div>
-            <div><strong>Drive-To Corridor:</strong> 340 km from Delhi NCR via NH9 (6.5 to 7.5 hours); 43 km (~1.5 hours) from Kathgodam Railway Station; 76 km (~2.5 hours) from Pantnagar Airport (PGH)</div>
-            <div><strong>Verified Trust Signals:</strong> 4.6★ Rating from 440 Google Reviews (read <a href="/reviews/" className="text-[#7A6038] underline font-semibold">verified guest reviews</a>)</div>
+        {/* Verified Location Facts */}
+        <div className="border-y border-[#0E2C21]/15 py-6 space-y-4">
+          <h3 className="text-lg font-medium font-display text-[#0E2C21]">Location &amp; Drive-Time Facts (Malla Ramgarh Base)</h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-3 text-sm tabular-nums">
+            <div><strong>Location:</strong> Malla Ramgarh, Bhowali-Ramgarh-Mukteshwar Rd (263137)</div>
+            <div><strong>Elevation:</strong> 1,780 metres (5,840 feet) above sea level</div>
+            <div><strong>Snow-Peak View:</strong> 180° sightline of Nanda Devi (7,816 m) &amp; Trishul (7,120 m)</div>
+            <div><strong>Key Sights:</strong> Kainchi Dham 22 km (~45 min), Mukteshwar 25 km (~45 min), Nainital 26 km (~55 min), Bhalu Gaad 16 km (~35 min)</div>
+            <div><strong>Highway Access:</strong> 340 km from Delhi NCR via NH9 (6.5–7.5 hrs); 43 km (~1.5 hrs) from Kathgodam; 76 km (~2.5 hrs) from Pantnagar Airport</div>
+            <div><strong>Guest Rating:</strong> 4.6★ from 440 Google Reviews (<a href="/reviews/" className="text-[#7A6038] underline font-semibold">read guest reviews</a>)</div>
           </div>
         </div>
 
         {/* Why Choose Section */}
-        <h2 className="text-2xl font-bold text-[#0E2C21] mt-8 mb-4">Why Choose Whispering Pines as Your Resort near Nainital for Families, Couples and Tourists?</h2>
-        <p className="text-gray-700 leading-relaxed font-light">
-          Selecting a resort near Nainital for families, couples and tourists requires balancing proximity to major tourist attractions with peace, space, and modern comfort. Most commercial hotels inside Nainital city suffer from congested streets, steep staircases, severe parking restrictions, and loud urban noise that ruin the serene mountain atmosphere.
+        <h2 className="text-2xl font-medium font-display text-[#0E2C21] mt-8 mb-4">Why Choose Whispering Pines as Your Resort near Nainital for Families, Couples and Tourists?</h2>
+        <p className="text-[#2C3531] leading-relaxed">
+          Selecting a resort near Nainital for families, couples and tourists comes down to balancing proximity to Naini Lake with quiet rooms and easy parking. Commercial hotels inside Nainital town deal with congested streets, steep staircases, restricted car entry hours, and paid municipal lots far from the hotel door.
         </p>
-        <p className="text-gray-700 leading-relaxed font-light">
-          Situated along the scenic ridge of Malla Ramgarh (read our <a href="/blog/ramgarh-fruit-bowl-of-kumaon/" className="text-[#0E2C21] font-semibold underline">Ramgarh fruit bowl of Kumaon guide</a>), <a href="/about-whispering-pines-resort-ramgarh/" className="text-[#0E2C21] font-semibold underline">Whispering Pines Resort by Casa De Bello</a> offers a peaceful mountain sanctuary surrounded by dense pine forests and active peach, plum, and apple orchards. The resort combines regional stone-and-wood craftsmanship with 4-star modern hospitality.
+        <p className="text-[#2C3531] leading-relaxed">
+          Set along the Malla Ramgarh ridge (read our <a href="/blog/ramgarh-fruit-bowl-of-kumaon/" className="text-[#7A6038] font-semibold underline">Ramgarh fruit bowl of Kumaon guide</a>), <a href="/about-whispering-pines-resort-ramgarh/" className="text-[#7A6038] font-semibold underline">Whispering Pines Resort by Casa De Bello</a> sits among pine slopes and working peach, plum, and apple orchards with flat drive-in parking right on the paved highway.
         </p>
 
-        {/* Highlights Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 my-6">
-          <div className="bg-white p-4 rounded-sm border border-[#EAE8E3]">
-            <div className="text-xs text-[#7A6038] font-bold uppercase">Altitude & Location</div>
-            <div className="text-sm font-bold text-[#0E2C21]">1,780 Metres</div>
-            <div className="text-xs text-gray-500">Malla Ramgarh, Mukteshwar Road</div>
+        {/* Highlights Strip */}
+        <div className="grid grid-cols-2 lg:grid-cols-4 gap-6 border-y border-[#0E2C21]/15 py-5 my-6 tabular-nums">
+          <div>
+            <div className="text-[11px] text-[#7A6038] font-semibold uppercase tracking-[0.1em]">Elevation</div>
+            <div className="text-base font-semibold text-[#0E2C21] mt-0.5">1,780 Metres</div>
+            <div className="text-xs text-[#2C3531]/70">Malla Ramgarh ridge</div>
           </div>
-          <div className="bg-white p-4 rounded-sm border border-[#EAE8E3]">
-            <div className="text-xs text-[#7A6038] font-bold uppercase">Peak Panorama</div>
-            <div className="text-sm font-bold text-[#0E2C21]">180° Line-of-Sight</div>
-            <div className="text-xs text-gray-500">Nanda Devi (7,816m) & Trishul</div>
+          <div>
+            <div className="text-[11px] text-[#7A6038] font-semibold uppercase tracking-[0.1em]">Snow Line</div>
+            <div className="text-base font-semibold text-[#0E2C21] mt-0.5">180° Sightline</div>
+            <div className="text-xs text-[#2C3531]/70">Nanda Devi &amp; Trishul</div>
           </div>
-          <div className="bg-white p-4 rounded-sm border border-[#EAE8E3]">
-            <div className="text-xs text-[#7A6038] font-bold uppercase">Total Accommodations</div>
-            <div className="text-sm font-bold text-[#0E2C21]">25 Rooms + 1 Villa</div>
-            <div className="text-xs text-gray-500">25 Premium Rooms &amp; 3-BHK Alpine Villa</div>
+          <div>
+            <div className="text-[11px] text-[#7A6038] font-semibold uppercase tracking-[0.1em]">Inventory</div>
+            <div className="text-base font-semibold text-[#0E2C21] mt-0.5">25 Rooms</div>
+            <div className="text-xs text-[#2C3531]/70">4 Himalayan-view categories</div>
           </div>
-          <div className="bg-white p-4 rounded-sm border border-[#EAE8E3]">
-            <div className="text-xs text-[#7A6038] font-bold uppercase">Connectivity & Power</div>
-            <div className="text-sm font-bold text-[#0E2C21]">150 Mbps Fiber</div>
-            <div className="text-xs text-gray-500">Dual Silent Power Backup Generators</div>
+          <div>
+            <div className="text-[11px] text-[#7A6038] font-semibold uppercase tracking-[0.1em]">Infrastructure</div>
+            <div className="text-base font-semibold text-[#0E2C21] mt-0.5">150 Mbps Fiber</div>
+            <div className="text-xs text-[#2C3531]/70">25+ car parking &amp; backup</div>
           </div>
         </div>
 
@@ -1717,14 +1699,14 @@ export const BLOG_POSTS: BlogPostData[] = [
                 <td className="p-3 font-semibold text-emerald-700">Flat gated private parking for 25+ cars (Free)</td>
               </tr>
               <tr className="bg-gray-50">
-                <td className="p-3 font-semibold">Room Dimensions</td>
+                <td className="p-3 font-semibold">Room Options</td>
                 <td className="p-3 text-red-600">Compact rooms (180–250 sq ft)</td>
-                <td className="p-3 font-semibold text-emerald-700">Spacious <a href="/suites-cottages-ramgarh-resort/" className="text-[#0E2C21] underline font-semibold">Deluxe Suites & Private Villas</a></td>
+                <td className="p-3 font-semibold text-emerald-700"><a href="/suites-cottages-ramgarh-resort/" className="text-[#0E2C21] underline font-semibold">Deluxe, Premium, Cottage &amp; Family Twin-Bed Rooms</a></td>
               </tr>
               <tr className="bg-white">
                 <td className="p-3 font-semibold">Outdoor Recreation</td>
                 <td className="p-3 text-red-600">Zero private lawn or garden spaces</td>
-                <td className="p-3 font-semibold text-emerald-700">2,200 sq ft panoramic lawn, working fruit orchards</td>
+                <td className="p-3 font-semibold text-emerald-700">2,200 sq ft Nanda Devi lawn, working fruit orchards</td>
               </tr>
               <tr className="bg-gray-50">
                 <td className="p-3 font-semibold">Wi-Fi Performance</td>
@@ -1746,130 +1728,111 @@ export const BLOG_POSTS: BlogPostData[] = [
         </div>
 
         {/* Persona Experiences */}
-        <h2 className="text-2xl font-bold text-[#0E2C21] mt-8 mb-4">Tailored Persona Experiences</h2>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
-          <div className="bg-white p-5 rounded-sm border border-[#EAE8E3] shadow-sm">
-            <h3 className="text-lg font-bold text-[#0E2C21] mb-2">👨‍👩‍👧‍👦 For Families with Children and Seniors</h3>
-            <p className="text-sm text-gray-600 font-light leading-relaxed">
-              Ground-floor <a href="/suites-cottages-ramgarh-resort/" className="text-[#0E2C21] underline font-semibold">Family Twin Rooms</a> offer step-free access to peach and apple orchards where kids run freely and seniors stroll comfortably. Nightly bonfires, acoustic music, and starlit outdoor evenings.
+        <h2 className="text-2xl font-medium font-display text-[#0E2C21] mt-8 mb-4">Who This Base Suits Best</h2>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8 border-y border-[#0E2C21]/15 py-6 my-6">
+          <div>
+            <h3 className="text-lg font-medium font-display text-[#0E2C21] mb-2">Families with Children and Seniors</h3>
+            <p className="text-sm text-[#2C3531] leading-relaxed">
+              <a href="/suites-cottages-ramgarh-resort/" className="text-[#7A6038] underline font-semibold">Family Twin-Bed Rooms With Himalayan View</a> seat two king beds and a valley balcony in one booking (sleeps 4), alongside step-free orchard lawns, a kids play area, indoor games, and evening bonfires.
             </p>
           </div>
-          <div className="bg-white p-5 rounded-sm border border-[#EAE8E3] shadow-sm">
-            <h3 className="text-lg font-bold text-[#0E2C21] mb-2">👩‍❤️‍👨 For Couples and Honeymooners</h3>
-            <p className="text-sm text-gray-600 font-light leading-relaxed">
-              Deluxe Skylight Suites feature glass ceiling panels above the bed for stargazing under clear mountain skies, cozy wood-burning stone fireplaces (see <a href="/blog/winter-in-the-himalayas/" className="text-[#0E2C21] underline font-semibold">winter in the Himalayas guide</a>), and private sun balconies framing deep pine valleys.
+          <div>
+            <h3 className="text-lg font-medium font-display text-[#0E2C21] mb-2">Couples and Honeymooners</h3>
+            <p className="text-sm text-[#2C3531] leading-relaxed">
+              Pick the cedar-panelled Premium room with Himalayan view or the Cottage Room With Himalayan View (private garden sit-out) for quiet mornings facing Nanda Devi (see our <a href="/blog/winter-in-the-himalayas/" className="text-[#7A6038] underline font-semibold">winter in the Himalayas guide</a>).
             </p>
           </div>
-          <div className="bg-white p-5 rounded-sm border border-[#EAE8E3] shadow-sm">
-            <h3 className="text-lg font-bold text-[#0E2C21] mb-2">💻 For Remote Workers & Digital Nomads</h3>
-            <p className="text-sm text-gray-600 font-light leading-relaxed">
-              Enterprise 150 Mbps fiber Wi-Fi across all rooms, lawns, and orchards with dual generator backup and ergonomic workspaces for video calls and streaming. Explore our full <a href="/resort-services-ramgarh/" className="text-[#0E2C21] underline font-semibold">resort services & dining</a>.
+          <div>
+            <h3 className="text-lg font-medium font-display text-[#0E2C21] mb-2">Extended Stays &amp; Quiet Mountain Weeks</h3>
+            <p className="text-sm text-[#2C3531] leading-relaxed">
+              Dependable 150 Mbps fiber Wi-Fi covers all rooms and lawns with dual power backup whenever you need a call, paired with Kumaoni and multi-cuisine dining. Explore our full <a href="/resort-services-ramgarh/" className="text-[#7A6038] underline font-semibold">resort services &amp; dining</a>.
             </p>
           </div>
-          <div className="bg-white p-5 rounded-sm border border-[#EAE8E3] shadow-sm">
-            <h3 className="text-lg font-bold text-[#0E2C21] mb-2">🐶 For Pet Owners</h3>
-            <p className="text-sm text-gray-600 font-light leading-relaxed">
-              100% pet-welcoming resort with large enclosed garden lawns, direct pine forest walking trails, and zero extra pet charges (check <a href="/resort-amenities-mukteshwar/" className="text-[#0E2C21] underline font-semibold">resort amenities</a>).
+          <div>
+            <h3 className="text-lg font-medium font-display text-[#0E2C21] mb-2">Pet Owners</h3>
+            <p className="text-sm text-[#2C3531] leading-relaxed">
+              Pets stay at ₹0 fee with enclosed garden lawns and direct pine forest trails outside the gate (see <a href="/resort-amenities-mukteshwar/" className="text-[#7A6038] underline font-semibold">resort amenities</a>).
             </p>
           </div>
         </div>
 
         {/* Accommodation Tariff Schedule Table */}
-        <h2 className="text-2xl font-bold text-[#0E2C21] mt-8 mb-4">Accommodation Categories & Verified Tariff Schedule</h2>
-        <div className="overflow-x-auto my-6">
-          <table className="w-full text-left text-xs border-collapse border border-[#EAE8E3]">
+        <h2 className="text-2xl font-medium font-display text-[#0E2C21] mt-8 mb-4">Official Room Categories &amp; Direct Tariffs</h2>
+        <div className="overflow-x-auto my-6 border border-[#0E2C21]/15">
+          <table className="w-full text-left text-xs sm:text-sm border-collapse tabular-nums">
             <thead>
-              <tr className="bg-[#0E2C21] text-white">
-                <th className="p-3 border border-[#0E2C21]">Room Category</th>
-                <th className="p-3 border border-[#0E2C21]">Inventory</th>
-                <th className="p-3 border border-[#0E2C21]">Per Night incl. Breakfast</th>
-                <th className="p-3 border border-[#0E2C21]">Extra Guest (3rd Pax)</th>
+              <tr className="bg-[#0E2C21] text-[#FAF9F6]">
+                <th className="p-3.5 font-semibold">Room Category</th>
+                <th className="p-3.5 font-semibold">Sleeps</th>
+                <th className="p-3.5 font-semibold">CP (Breakfast)</th>
+                <th className="p-3.5 font-semibold">MAP (Breakfast + Dinner)</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-gray-200 text-gray-700">
+            <tbody className="divide-y divide-[#0E2C21]/12 text-[#2C3531]">
               <tr className="bg-white">
-                <td className="p-3 font-semibold"><a href="/suites-cottages-ramgarh-resort/" className="text-[#0E2C21] underline">Executive Cedar Suite (180° Himalayan View)</a></td>
-                <td className="p-3">8 Rooms (Part of 25 Premium Rooms)</td>
-                <td className="p-3">₹3,999 / night</td>
-                <td className="p-3">₹1,000 / night</td>
+                <td className="p-3.5 font-semibold"><a href="/book-now/" className="text-[#0E2C21] underline">Deluxe Rooms with Himalayan View</a></td>
+                <td className="p-3.5">2 (King Bed)</td>
+                <td className="p-3.5 font-semibold">₹3,500 / night</td>
+                <td className="p-3.5">₹4,000 / night</td>
               </tr>
-              <tr className="bg-gray-50">
-                <td className="p-3 font-semibold"><a href="/suites-cottages-ramgarh-resort/" className="text-[#0E2C21] underline">Deluxe Skylight Suite (180° Himalayan View)</a></td>
-                <td className="p-3">13 Rooms (Part of 25 Premium Rooms)</td>
-                <td className="p-3">₹6,499 / night</td>
-                <td className="p-3">₹1,000 / night</td>
+              <tr className="bg-[#FAF9F6]">
+                <td className="p-3.5 font-semibold"><a href="/book-now/" className="text-[#0E2C21] underline">Premium room with Himalayan view</a></td>
+                <td className="p-3.5">2 (Queen Bed)</td>
+                <td className="p-3.5 font-semibold">₹5,500 / night</td>
+                <td className="p-3.5">₹6,500 / night</td>
               </tr>
               <tr className="bg-white">
-                <td className="p-3 font-semibold"><a href="/suites-cottages-ramgarh-resort/" className="text-[#0E2C21] underline">Family Twin Room (Step-Free Ground Floor)</a></td>
-                <td className="p-3">4 Rooms (Part of 25 Premium Rooms)</td>
-                <td className="p-3">₹4,999 / night</td>
-                <td className="p-3">₹1,000 / night</td>
+                <td className="p-3.5 font-semibold"><a href="/book-now/" className="text-[#0E2C21] underline">Cottage Room With Himalayan View</a></td>
+                <td className="p-3.5">2 (Garden Sit-out)</td>
+                <td className="p-3.5 font-semibold">₹7,500 / night</td>
+                <td className="p-3.5">₹8,500 / night</td>
               </tr>
-              <tr className="bg-gray-50">
-                <td className="p-3 font-semibold text-[#0E2C21]"><a href="/private-villas-near-nainital/" className="text-[#0E2C21] underline">3-BHK Private Alpine Villa (Standalone Estate)</a></td>
-                <td className="p-3 font-semibold">1 Standalone Villa (Sleeps up to 10)</td>
-                <td className="p-3 font-semibold text-[#7A6038]">₹15,999 / night</td>
-                <td className="p-3 font-semibold">₹1,200 / night</td>
+              <tr className="bg-[#FAF9F6]">
+                <td className="p-3.5 font-semibold"><a href="/book-now/" className="text-[#0E2C21] underline">Family Twin-Bed Room With Himalayan View</a></td>
+                <td className="p-3.5">4 (Twin King Beds)</td>
+                <td className="p-3.5 font-semibold">₹10,000 / night</td>
+                <td className="p-3.5">₹12,000 / night</td>
               </tr>
             </tbody>
           </table>
         </div>
-        <p className="text-sm text-[#7A6038] font-semibold">Direct WhatsApp Bookings (+91-7505029696) receive up to 20% off published tariffs, plus direct-only perks.</p>
+        <p className="text-xs sm:text-sm text-[#7A6038] font-medium">Rates are dynamic and ex-GST. Extra guest from ₹1,000/night. Direct WhatsApp bookings (+91-7505029696) save up to 20% over OTAs with direct-only perks.</p>
 
         {/* Mandatory Image 3 */}
         <div className="my-6">
-          <img 
-            src="/images/Things-to-do-near-nainital.avif" 
-            alt="Things to Do Near Nainital from Whispering Pines Resort" 
-            className="w-full h-80 sm:h-96 object-cover rounded-sm border border-[#EAE8E3] shadow-md" 
+          <img
+            src="/images/Things-to-do-near-nainital.avif"
+            alt="Things to Do Near Nainital from Whispering Pines Resort"
+            className="w-full h-80 sm:h-96 object-cover border border-[#0E2C21]/10"
           />
-          <p className="text-sm text-center text-gray-500 mt-2">Explore Kainchi Dham, Mukteshwar Dham, and Bhalu Gaad waterfall from Whispering Pines Resort near Nainital.</p>
+          <p className="text-xs text-center text-[#2C3531]/70 mt-2">Explore Kainchi Dham, Mukteshwar Dham, and Bhalu Gaad waterfall from Whispering Pines Resort near Nainital.</p>
         </div>
 
         {/* Things to Do Section */}
-        <h2 className="text-2xl font-bold text-[#0E2C21] mt-8 mb-4">Things to Do Near Nainital — Base Staying at Whispering Pines</h2>
-        <ul className="list-disc pl-6 space-y-3 text-gray-700 font-light">
-          <li><strong>Mukteshwar Dham Temple (25 km / 45-min drive):</strong> 350-year-old Shiva temple perched at 2,286m with 360° snow peak views. See details in our <a href="/things-to-do-near-mukteshwar/" className="text-[#0E2C21] font-semibold underline">local sights guide</a>.</li>
-          <li><strong>Chauli Ki Jali Cliff Rocks (25 km / 45-min drive):</strong> Famous rock climbing, paragliding, and sunset viewpoint.</li>
-          <li><strong>Bhalu Gaad Waterfall Trek (16 km / 35-min drive):</strong> 60-foot natural waterfall with clear plunge pool, suitable for families.</li>
-          <li><strong>Kainchi Dham — Neem Karoli Baba Ashram (22 km / 45-min drive):</strong> World-famous spiritual center visited by global devotees.</li>
-          <li><strong>Malla Ramgarh Fruit Orchards (0.5 km / Walking distance):</strong> Active peach, plum, apple, and apricot orchards directly outside the resort gate. Read our <a href="/blog/ramgarh-fruit-bowl-of-kumaon/" className="text-[#0E2C21] font-semibold underline">Ramgarh fruit bowl guide</a>.</li>
+        <h2 className="text-2xl font-medium font-display text-[#0E2C21] mt-8 mb-4">Things to Do Near Nainital from Whispering Pines</h2>
+        <ul className="list-disc pl-6 space-y-2.5 text-[#2C3531]">
+          <li><strong>Mukteshwar Dham Temple (25 km / 45-min drive):</strong> 350-year-old Shiva temple perched at 2,286 m with wide Himalayan snow-peak views. See details in our <a href="/things-to-do-near-mukteshwar/" className="text-[#7A6038] font-semibold underline">local sights guide</a>.</li>
+          <li><strong>Chauli Ki Jali Cliff Rocks (25 km / 45-min drive):</strong> Cliff viewpoint for rock climbing, paragliding, and sunsets.</li>
+          <li><strong>Bhalu Gaad Waterfall Trek (16 km / 35-min drive):</strong> 60-foot natural waterfall with a forest stream trail suitable for families.</li>
+          <li><strong>Kainchi Dham, Neem Karoli Baba Ashram (22 km / 45-min drive):</strong> Well-known spiritual center visited by devotees year-round.</li>
+          <li><strong>Malla Ramgarh Fruit Orchards (0.5 km / Walking distance):</strong> Working peach, plum, apple, and apricot orchards right outside the resort gate. Read our <a href="/blog/ramgarh-fruit-bowl-of-kumaon/" className="text-[#7A6038] font-semibold underline">Ramgarh fruit bowl guide</a>.</li>
         </ul>
 
         {/* FAQ Section */}
-        <h2 className="text-2xl font-bold text-[#0E2C21] mt-8 mb-4">Frequently Asked Questions — Resort near Nainital</h2>
-        <div className="space-y-4">
-          <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
-            <h3 className="font-bold text-[#0E2C21] mb-1">Q1. Is Whispering Pines a good resort near Nainital for families, couples and tourists?</h3>
-            <p className="text-sm text-gray-600 font-light">Yes. Rated 4.6★ from 440 verified Google reviews (see <a href="/reviews/" className="text-[#7A6038] underline font-semibold">guest reviews</a>), Whispering Pines Resort by Casa De Bello is widely recognized as a top-rated resort near Nainital for families, couples and tourists. It offers 180° Nanda Devi views, 25 premium rooms + 1 standalone <a href="/private-villas-near-nainital/" className="text-[#0E2C21] underline">3-BHK Private Alpine Villa</a>, 150 Mbps Wi-Fi, and pet-friendly fruit orchards.</p>
+        <h2 className="text-2xl font-medium font-display text-[#0E2C21] mt-8 mb-4">Frequently Asked Questions: Resort near Nainital</h2>
+        <div className="divide-y divide-[#0E2C21]/15 border-y border-[#0E2C21]/15">
+          <div className="py-5">
+            <h3 className="font-semibold text-[#0E2C21] mb-1">Is Whispering Pines a good resort near Nainital for families, couples and tourists?</h3>
+            <p className="text-sm text-[#2C3531]">Yes. Rated 4.6★ from 440 verified Google reviews (<a href="/reviews/" className="text-[#7A6038] underline font-semibold">guest reviews</a>), Whispering Pines Resort by Casa De Bello offers 180° Nanda Devi views across 25 rooms (Deluxe, Premium, Cottage and Family Twin-Bed), kids play area, indoor games, 150 Mbps Wi-Fi, and pet-friendly fruit orchards.</p>
           </div>
-          <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
-            <h3 className="font-bold text-[#0E2C21] mb-1">Q2. How far is Whispering Pines Resort from Nainital Mall Road?</h3>
-            <p className="text-sm text-gray-600 font-light">The resort is located 26 km from Nainital Mall Road, taking approximately 45 minutes by car via the smooth Bhowali-Ramgarh road. View map and directions on our <a href="/contact-whispering-pines-resort-mukteshwar/" className="text-[#0E2C21] underline font-semibold">contact page</a>.</p>
+          <div className="py-5">
+            <h3 className="font-semibold text-[#0E2C21] mb-1">How far is Whispering Pines Resort from Nainital Mall Road?</h3>
+            <p className="text-sm text-[#2C3531]">The resort is 26 km from Nainital Mall Road, about 55 minutes by car via the paved Bhowali-Ramgarh road. View map and directions on our <a href="/contact-whispering-pines-resort-mukteshwar/" className="text-[#7A6038] underline font-semibold">contact page</a>.</p>
           </div>
-          <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
-            <h3 className="font-bold text-[#0E2C21] mb-1">Q3. How far is the resort from Kainchi Dham?</h3>
-            <p className="text-sm text-gray-600 font-light">Whispering Pines is situated 22 km (~45-minute drive) from Kainchi Dham Ashram.</p>
+          <div className="py-5">
+            <h3 className="font-semibold text-[#0E2C21] mb-1">How far is the resort from Kainchi Dham?</h3>
+            <p className="text-sm text-[#2C3531]">Whispering Pines is 22 km (~45-minute drive) from Kainchi Dham Ashram.</p>
           </div>
-        </div>
-
-        {/* Direct WhatsApp CTA Card */}
-        <div className="bg-[#0E2C21] text-white p-8 rounded-sm text-center space-y-4 my-8 shadow-md border border-[#B0966D]/30">
-          <h3 className="text-2xl font-bold text-white">Reserve Your Stay near Nainital for Families, Couples and Tourists</h3>
-          <p className="text-sm text-gray-300 max-w-xl mx-auto">
-            Enjoy 180° snow peak views, 150 Mbps Wi-Fi, private fruit orchards, and spacious cedar-and-stone suites — all located just 45 minutes from Nainital and Kainchi Dham.
-          </p>
-          <div className="text-xs text-gray-400">
-            Malla Ramgarh, Bhowali-Ramgarh-Mukteshwar Rd, Mukteshwar, Nainital, Uttarakhand 263137 (<a href="/contact-whispering-pines-resort-mukteshwar/" className="text-[#B0966D] underline">Get Directions</a>)
-          </div>
-          <a 
-            href="https://wa.me/917505029696?text=Hi!%20I'm%20interested%20in%20booking%20Whispering%20Pines%20Resort%20near%20Nainital." 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            className="inline-block px-8 py-3.5 bg-[#B0966D] text-[#0E2C21] font-bold text-sm rounded-sm hover:bg-yellow-400 transition-all shadow-md transform"
-          >
-            WhatsApp +91-7505029696 — Up to 20% Off Direct
-          </a>
         </div>
       </div>
     )
@@ -1885,6 +1848,7 @@ export const BLOG_POSTS: BlogPostData[] = [
     date: "August 6, 2026",
     updatedDate: "December 5, 2026",
     readTime: "20 min read",
+    category: "Kainchi Dham",
     imageUrl: "/images/blog-resort-near-kainchi-dham-image/resorts-near-kainchi-dham-ashram-neem-karoli-baba-2026.avif",
     faqSchema: {
       "@context": "https://schema.org",
@@ -1895,7 +1859,7 @@ export const BLOG_POSTS: BlogPostData[] = [
           "name": "Which 4-star resort is near Kainchi Dham Ashram?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Whispering Pines Resort by Casa De Bello in Malla Ramgarh (1,780 m altitude) is a 4-star mountain resort 22 km (45 minutes) from Neem Karoli Baba Ashram, Kainchi Dham. Rooms start from ₹3,999 to ₹6,499/night with breakfast, 180° Himalayan views, pure veg/satvik dining, step-free senior rooms, parking for 25+ cars, and up to 20% off direct via 075050 29696."
+            "text": "Whispering Pines Resort by Casa De Bello in Malla Ramgarh (1,780 m altitude) is a 4-star mountain resort 22 km (45 minutes) from Neem Karoli Baba Ashram, Kainchi Dham. Rooms start from ₹3,500/night CP (ex-GST) across four Himalayan-view categories, with pure veg/satvik dining, step-free senior rooms, parking for 25+ cars, and up to 20% off direct via 075050 29696."
           }
         },
         {
@@ -1962,56 +1926,30 @@ export const BLOG_POSTS: BlogPostData[] = [
     },
     content: (
       <div className="space-y-8 text-[#2C3531]">
-        {/* Author E-E-A-T Banner */}
-        <div className="bg-[#0E2C21]/5 p-6 rounded-sm border border-[#0E2C21]/10 flex flex-col md:flex-row items-center justify-between gap-4">
-          <div className="flex flex-col md:flex-row items-center gap-4">
-            <img
-              src="/images/Gaurav-pandey-casa-de-bello.webp"
-              alt="Gaurav Pandey — Managing Director & Founder of Casa De Bello Pvt Ltd"
-              className="w-16 h-16 rounded-full object-cover border-2 border-[#B0966D] shrink-0 shadow-sm"
-              width="64"
-              height="64"
-              loading="lazy"
-            />
-            <div>
-              <div className="text-xs font-semibold text-[#B0966D] uppercase tracking-wider">Author &amp; host</div>
-              <h4 className="text-base font-bold text-[#0E2C21]">Gaurav Pandey — Managing Director & Founder of Casa De Bello Pvt Ltd</h4>
-              <p className="text-sm text-gray-600 font-light mt-1">
-                Traveller host & hospitality entrepreneur leading <a href="https://casadebello.com/" target="_blank" rel="noopener noreferrer" className="text-[#B0966D] underline">Casa De Bello Pvt Ltd</a>. Elevation: 1,780m Malla Ramgarh ridge near Mukteshwar & Kainchi Dham.
-              </p>
-            </div>
-          </div>
-          <div className="shrink-0 pt-2 md:pt-0">
-            <a href="http://www.blogadda.com" target="_blank" rel="noopener noreferrer" title="Visit BlogAdda.com to discover Indian blogs">
-              <img src="https://www.blogadda.com/images/blogadda.png" width="80" height="15" className="border-0 inline-block" alt="Visit BlogAdda.com to discover Indian blogs" />
-            </a>
-          </div>
-        </div>
-
         {/* AEO Direct Answer Summary */}
-        <div className="bg-[#FAF9F6] p-6 rounded-sm border-l-4 border-[#8A6F4A] shadow-sm space-y-3" id="aeo-best-resort-kainchi">
+        <div className="bg-[#FAF9F6] p-6 border-l-2 border-[#0E2C21] space-y-3" id="aeo-best-resort-kainchi">
           <h2 className="text-sm font-bold uppercase tracking-wider text-[#7A6038]">Which 4-star resort is near Kainchi Dham Ashram?</h2>
-          <p className="text-base text-gray-800 leading-relaxed font-normal aeo-direct-answer">
-            <strong>Whispering Pines Resort by Casa De Bello</strong> in Malla Ramgarh (1,780 m altitude) is a 4-star mountain resort 22 km (45 minutes) from Neem Karoli Baba Ashram, Kainchi Dham. Rooms start from <strong>₹3,999 to ₹6,499/night</strong> (incl. breakfast) with 180° Himalayan views, step-free senior rooms, pure veg/Satvik dining, free parking for 25+ cars, and up to 20% off direct via 075050 29696. Leave by 7:30 AM for a quiet morning darshan.
+          <p className="text-base text-[#2C3531] leading-relaxed font-normal aeo-direct-answer">
+            <strong>Whispering Pines Resort by Casa De Bello</strong> in Malla Ramgarh (1,780 m altitude) is a 4-star mountain resort 22 km (45 minutes) from Neem Karoli Baba Ashram, Kainchi Dham. Rooms start from <strong>₹3,500/night CP</strong> (ex-GST) across four Himalayan-view categories, with step-free senior rooms, pure veg/Satvik dining, free parking for 25+ cars, and up to 20% off direct via 075050 29696. Leave by 7:30 AM for a quiet morning darshan.
           </p>
         </div>
 
         {/* Above-the-fold booking CTA */}
-        <div className="bg-[#0E2C21] text-white p-6 rounded-sm text-center space-y-3">
-          <p className="text-sm text-gray-200">22 km from Kainchi Dham · Rooms from ₹3,999/night (incl. breakfast) · Parking for 25+ cars · Up to 20% off direct</p>
-          <p className="text-xs text-[#D4BE98]">Send your darshan dates on WhatsApp for today&apos;s direct rate + current ashram parking &amp; shuttle update.</p>
+        <div className="bg-[#0E2C21] text-[#FAF9F6] p-6 text-center space-y-3">
+          <p className="text-sm text-[#FAF9F6]/90 tabular-nums">22 km from Kainchi Dham · Rooms from ₹3,500/night CP (ex-GST) · Parking for 25+ cars · Up to 20% off direct</p>
+          <p className="text-xs text-[#C4A77D]">Send your darshan dates on WhatsApp for today&apos;s direct rate and current ashram parking &amp; shuttle update.</p>
           <div className="flex flex-col sm:flex-row gap-3 justify-center">
             <a
               href="https://wa.me/917505029696?text=Hi%20Gaurav!%20Kainchi%20Dham%20darshan%20stay%20%E2%80%94%20Dates%3A%20___%20Guests%3A%20___.%20Please%20share%20today%27s%20direct%20rate%20and%20current%20ashram%20parking%20update."
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-block px-6 py-3 bg-[#25D366] text-white font-bold text-sm rounded-sm hover:bg-[#1EBE5D] transition-all"
+              className="inline-flex items-center justify-center px-6 py-3 bg-[#25D366] text-white font-semibold text-xs uppercase tracking-[0.08em] rounded-[2px] hover:bg-[#1EBE5D] transition-colors"
             >
-              💬 WhatsApp for Kainchi Stay Rate &amp; Darshan Update
+              WhatsApp for Kainchi Stay Rate &amp; Darshan Update
             </a>
             <a
               href="tel:+917505029696"
-              className="inline-block px-6 py-3 bg-[#B0966D] text-[#0E2C21] font-bold text-sm rounded-sm hover:bg-[#C4AC85] transition-all"
+              className="inline-flex items-center justify-center px-6 py-3 bg-[#B0966D] text-[#0E2C21] font-semibold text-xs uppercase tracking-[0.08em] rounded-[2px] hover:bg-[#FAF9F6] transition-colors tabular-nums"
             >
               Call 075050 29696
             </a>
@@ -2085,10 +2023,10 @@ export const BLOG_POSTS: BlogPostData[] = [
         <div className="my-6">
           <img 
             src="/images/blog-resort-near-kainchi-dham-image/resorts-near-kainchi-dham-ashram-neem-karoli-baba-Whispering-Pines-2026.avif" 
-            alt="Resorts Near Kainchi Dham Ashram Neem Karoli Baba — Whispering Pines Resort Hotel by Casa De Bello, Malla Ramgarh 2026 Guide" 
-            className="w-full h-80 sm:h-96 object-cover rounded-sm border border-[#EAE8E3]" 
+            alt="Resorts Near Kainchi Dham Ashram Neem Karoli Baba: Whispering Pines Resort Hotel by Casa De Bello, Malla Ramgarh 2026 Guide"
+            className="w-full h-80 sm:h-96 object-cover border border-[#0E2C21]/10"
           />
-          <p className="text-sm text-center text-gray-500 mt-2">Whispering Pines Resort Hotel — Scenic 45-minute drive to Kainchi Dham Ashram in Malla Ramgarh.</p>
+          <p className="text-xs text-center text-[#2C3531]/70 mt-2">Whispering Pines Resort Hotel: 45-minute drive to Kainchi Dham Ashram in Malla Ramgarh.</p>
         </div>
 
         {/* Where to Stay (question-led section) */}
@@ -2160,7 +2098,7 @@ export const BLOG_POSTS: BlogPostData[] = [
           Unlike steep, multi-storey hillside hotels with narrow staircases, Whispering Pines Resort Hotel offers spacious ground-floor hotel room options designed for comfort and ease of movement:
         </p>
         <ul className="list-disc pl-6 space-y-3 text-gray-700 font-light">
-          <li><strong>Step-Free Access:</strong> Ground-floor family hotel rooms open directly onto flat garden walkways, allowing senior citizens to move around without navigating stairs.</li>
+          <li><strong>Step-Free Access:</strong> Ground-floor family hotel rooms open directly onto flat garden walkways, allowing senior citizens to move around without climbing stairs.</li>
           <li><strong>On-Site Wheelchair Assistance:</strong> Wheelchair facilities are available on the property to assist elderly guests from vehicle drop-off points to their hotel rooms and dining areas.</li>
           <li><strong>Supportive On-Site Hotel Staff:</strong> Our house staff provides dedicated assistance with luggage, vehicle boarding, and personalized room service for elderly pilgrims and hotel guests.</li>
         </ul>
@@ -2177,48 +2115,48 @@ export const BLOG_POSTS: BlogPostData[] = [
 
         {/* Why Choose Section */}
         <h2 className="text-2xl font-bold text-[#0E2C21] mt-8 mb-4">Why Choose Whispering Pines as Your Resort Hotel Near Kainchi Dham Ashram?</h2>
-        <p className="text-gray-700 leading-relaxed font-light">
-          Finding high-quality hotel accommodation near Kainchi Dham Ashram can be challenging during peak travel seasons. While hotels directly outside the Ashram or along the Bhowali market corridor suffer from heavy traffic bottlenecks and narrow parking, staying at a luxury <strong>resort hotel</strong> in Malla Ramgarh offers a serene alternative.
+        <p className="text-[#2C3531] leading-relaxed">
+          Finding clean hotel accommodation near Kainchi Dham Ashram can be tough during peak darshan weekends. Hotels directly outside the Ashram or along the Bhowali market corridor deal with heavy traffic bottlenecks and narrow parking, whereas staying at a 4-star <strong>resort hotel</strong> in Malla Ramgarh gives your family quiet rooms and flat on-site parking.
         </p>
-        <p className="text-gray-700 leading-relaxed font-light">
-          At <a href="/" className="text-[#0E2C21] font-semibold underline">Whispering Pines Resort</a> (our 4-star <a href="/about-whispering-pines-resort-ramgarh/" className="text-[#0E2C21] font-semibold underline">mountain resort in Malla Ramgarh</a>), devotees and leisure guests get quiet rooms with easy morning access to the Ashram.
+        <p className="text-[#2C3531] leading-relaxed">
+          At <a href="/" className="text-[#7A6038] font-semibold underline">Whispering Pines Resort</a> (our 4-star <a href="/about-whispering-pines-resort-ramgarh/" className="text-[#7A6038] font-semibold underline">mountain resort in Malla Ramgarh</a>), devotees and leisure guests get quiet rooms with easy morning access to the Ashram.
         </p>
 
-        <div className="space-y-4 my-6">
-          <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
-            <h3 className="font-bold text-[#0E2C21] text-lg mb-1">1. 180° Panoramic Himalayan Views</h3>
-            <p className="text-gray-600 text-sm font-light">Wake up to unobstructed vistas of Nanda Devi and Trishul snow peaks directly from your hotel room balcony. The crisp mountain air at 1,780 metres provides a peaceful setting for morning prayers and meditation before heading to Kainchi Dham.</p>
+        <div className="divide-y divide-[#0E2C21]/12 border-y border-[#0E2C21]/15 my-6">
+          <div className="py-4">
+            <h3 className="font-medium font-display text-[#0E2C21] text-lg mb-1">1. 180° Himalayan Snow-Peak Views</h3>
+            <p className="text-[#2C3531] text-sm">Wake up to unobstructed views of Nanda Devi and Trishul snow peaks directly from your hotel room balcony. Crisp mountain air at 1,780 metres gives families a quiet setting for morning prayers before heading to Kainchi Dham.</p>
           </div>
-          <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
-            <h3 className="font-bold text-[#0E2C21] text-lg mb-1">2. Pure Veg, Satvik & Flexible Hotel Dining</h3>
-            <p className="text-gray-600 text-sm font-light">We provide freshly prepared pure vegetarian and Satvik meals tailored for Kainchi Dham pilgrims, along with regional Kumaoni specialties, 24-hour in-room dining, and kitchenette flexibility in our private villa.</p>
+          <div className="py-4">
+            <h3 className="font-medium font-display text-[#0E2C21] text-lg mb-1">2. Pure Veg, Satvik &amp; Flexible Hotel Dining</h3>
+            <p className="text-[#2C3531] text-sm">We prepare fresh pure vegetarian and Satvik meals (no onion/garlic on request) for Kainchi Dham pilgrims, alongside regional Kumaoni food and 24-hour in-room dining.</p>
           </div>
-          <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
-            <h3 className="font-bold text-[#0E2C21] text-lg mb-1">3. Senior Citizen Friendly Hotel Layout</h3>
-            <p className="text-gray-600 text-sm font-light">Ground-floor hotel rooms, flat garden pathways, wheelchair availability, and step-free access make the resort hotel comfortable for elderly pilgrims and multi-generational families.</p>
+          <div className="py-4">
+            <h3 className="font-medium font-display text-[#0E2C21] text-lg mb-1">3. Senior Citizen Friendly Layout</h3>
+            <p className="text-[#2C3531] text-sm">Ground-floor rooms, flat garden pathways, wheelchair availability, and step-free access make the resort comfortable for elderly pilgrims and multi-generational families.</p>
           </div>
-          <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
-            <h3 className="font-bold text-[#0E2C21] text-lg mb-1">4. Private 8 to 10-Sleeper Villa for Family Groups</h3>
-            <p className="text-gray-600 text-sm font-light">Traveling with extended family? Our standalone <a href="/private-villas-near-nainital/" className="text-[#0E2C21] font-semibold underline">private villa near Nainital</a> features a 3-bedroom layout, 3 washrooms, a spacious living hall, a fully functional kitchenette, and a large open terrace overlooking the hills.</p>
+          <div className="py-4">
+            <h3 className="font-medium font-display text-[#0E2C21] text-lg mb-1">4. Group Stays for Large Yatra Families</h3>
+            <p className="text-[#2C3531] text-sm">Our Family Twin-Bed Rooms fit four guests together without a rollaway, and larger groups of 8 to 10 can also request the standalone <a href="/private-villas-near-nainital/" className="text-[#7A6038] font-semibold underline">3-BHK estate</a> with kitchenette and open terrace.</p>
           </div>
-          <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
-            <h3 className="font-bold text-[#0E2C21] text-lg mb-1">6. 150 Mbps Fiber Optic Wi-Fi Across All Hotel Rooms</h3>
-            <p className="text-gray-600 text-sm font-light">Stay connected with enterprise-grade 150 Mbps fiber Wi-Fi throughout all hotel rooms, suites, villa spaces, and outdoor estate grounds.</p>
+          <div className="py-4">
+            <h3 className="font-medium font-display text-[#0E2C21] text-lg mb-1">5. 150 Mbps Fiber Wi-Fi &amp; 25+ Car Parking</h3>
+            <p className="text-[#2C3531] text-sm">Flat gated on-site parking fits 25+ cars with zero roadside parking stress, backed by dual silent generators and 150 Mbps fiber Wi-Fi across all rooms.</p>
           </div>
-          <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
-            <h3 className="font-bold text-[#0E2C21] text-lg mb-1">7. Managed by Casa De Bello</h3>
-            <p className="text-gray-600 text-sm font-light">Operating under the management of Casa De Bello, the resort hotel holds a <a href="/reviews/" className="text-[#7A6038] font-semibold underline">verified guest rating</a> of 4.6★ from 440 Google reviews.</p>
+          <div className="py-4">
+            <h3 className="font-medium font-display text-[#0E2C21] text-lg mb-1">6. Managed by Casa De Bello</h3>
+            <p className="text-[#2C3531] text-sm">Run directly by Casa De Bello, the resort holds a <a href="/reviews/" className="text-[#7A6038] font-semibold underline">verified guest rating</a> of 4.6★ from 440 Google reviews.</p>
           </div>
         </div>
 
         {/* Image 3 */}
         <div className="my-6">
-          <img 
-            src="/images/blog-resort-near-kainchi-dham-image/Why-whispering-pines-resort-Is-One-of-the-Best-resort-hotel-Near-Kainchi-Dham.avif" 
-            alt="Why Whispering Pines Resort Is a Top-Rated Resort Near Kainchi Dham" 
-            className="w-full h-80 sm:h-96 object-cover rounded-sm border border-[#EAE8E3]" 
+          <img
+            src="/images/blog-resort-near-kainchi-dham-image/Why-whispering-pines-resort-Is-One-of-the-Best-resort-hotel-Near-Kainchi-Dham.avif"
+            alt="Why Whispering Pines Resort Is a Top-Rated Resort Near Kainchi Dham"
+            className="w-full h-80 sm:h-96 object-cover border border-[#0E2C21]/10"
           />
-          <p className="text-sm text-center text-gray-500 mt-2">180° snow-peak Himalayan view and serene pine canopy at Whispering Pines Resort.</p>
+          <p className="text-xs text-center text-[#2C3531]/70 mt-2">180° snow-peak Himalayan view and pine canopy at Whispering Pines Resort.</p>
         </div>
 
         {/* Comparison Section */}
@@ -2410,41 +2348,41 @@ export const BLOG_POSTS: BlogPostData[] = [
                 <th className="p-3">Booking Link</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#EAE8E3]">
+            <tbody className="divide-y divide-[#0E2C21]/12 tabular-nums">
               <tr>
-                <td className="p-3 font-semibold">Private Villa</td>
-                <td className="p-3">Up to 8–10 guests</td>
-                <td className="p-3">2 premium valley-view rooms with balconies, 1 cozy bedroom with bath, 3 washrooms, living hall, kitchenette, terrace</td>
-                <td className="p-3">Multi-generational families, group Yatra retreats</td>
-                <td className="p-3"><a href="/private-villas-near-nainital/" className="text-[#0E2C21] font-semibold underline">View Villa</a></td>
+                <td className="p-3 font-semibold">Deluxe Rooms with Himalayan View</td>
+                <td className="p-3">Sleeps 2</td>
+                <td className="p-3">King bed, snow-line view, radiator heating, 24/7 hot water (from ₹3,500 CP / ₹4,000 MAP)</td>
+                <td className="p-3">Couples &amp; solo pilgrims</td>
+                <td className="p-3"><a href="/book-now/" className="text-[#7A6038] font-semibold underline">View Rate</a></td>
               </tr>
-              <tr className="bg-yellow-50/50">
-                <td className="p-3 font-semibold">Family Twin Room</td>
-                <td className="p-3">2 adults + 2 kids</td>
-                <td className="p-3">Ground-floor step-free access, double beds, direct orchard entry</td>
-                <td className="p-3">Families with senior citizens/kids</td>
-                <td className="p-3"><a href="/suites-cottages-ramgarh-resort/" className="text-[#0E2C21] font-semibold underline">View Room</a></td>
+              <tr className="bg-[#FAF9F6]">
+                <td className="p-3 font-semibold">Premium room with Himalayan view</td>
+                <td className="p-3">Sleeps 2</td>
+                <td className="p-3">Cedar-panelled heated queen room facing Nanda Devi (from ₹5,500 CP / ₹6,500 MAP)</td>
+                <td className="p-3">Couples &amp; quiet weekend stays</td>
+                <td className="p-3"><a href="/book-now/" className="text-[#7A6038] font-semibold underline">View Rate</a></td>
               </tr>
               <tr>
-                <td className="p-3 font-semibold">Deluxe Skylight Suite</td>
-                <td className="p-3">2–3 guests</td>
-                <td className="p-3">Glass skylight ceiling, king bed + daybed, private balcony</td>
-                <td className="p-3">Couples, stargazers, small families</td>
-                <td className="p-3"><a href="/suites-cottages-ramgarh-resort/" className="text-[#0E2C21] font-semibold underline">View Suite</a></td>
+                <td className="p-3 font-semibold">Cottage Room With Himalayan View</td>
+                <td className="p-3">Sleeps 2</td>
+                <td className="p-3">King bed with private garden sit-out, step-free orchard access (from ₹7,500 CP / ₹8,500 MAP)</td>
+                <td className="p-3">Seniors, couples &amp; pet owners</td>
+                <td className="p-3"><a href="/book-now/" className="text-[#7A6038] font-semibold underline">View Rate</a></td>
               </tr>
-              <tr className="bg-yellow-50/50">
-                <td className="p-3 font-semibold">Executive Cedar Suite</td>
-                <td className="p-3">2 adults</td>
-                <td className="p-3">Cedar wood pine interiors, valley views</td>
-                <td className="p-3">Couples, solo travelers, workations</td>
-                <td className="p-3"><a href="/suites-cottages-ramgarh-resort/" className="text-[#0E2C21] font-semibold underline">View Room</a></td>
+              <tr className="bg-[#FAF9F6]">
+                <td className="p-3 font-semibold">Family Twin-Bed Room With Himalayan View</td>
+                <td className="p-3">Sleeps 4</td>
+                <td className="p-3">Twin king beds, cedar pine panels, valley balcony facing Nanda Devi (from ₹10,000 CP / ₹12,000 MAP)</td>
+                <td className="p-3">Families of 4 in one room</td>
+                <td className="p-3"><a href="/book-now/" className="text-[#7A6038] font-semibold underline">View Rate</a></td>
               </tr>
             </tbody>
           </table>
         </div>
 
         {/* Map & Distance Matrix */}
-        <h2 className="text-2xl font-bold text-[#0E2C21] mt-8 mb-4">🗺️ Tourist Route & Distance Map Guide</h2>
+        <h2 className="text-2xl font-medium font-display text-[#0E2C21] mt-8 mb-4">Tourist Route &amp; Distance Guide</h2>
 
         <pre className="bg-[#0E2C21] text-[#EAE8E3] p-4 sm:p-6 rounded-sm overflow-x-auto text-xs font-sans my-6 leading-relaxed">
 {`========================================================================================
@@ -2498,7 +2436,7 @@ export const BLOG_POSTS: BlogPostData[] = [
                 <td className="p-3 font-bold text-[#0E2C21]">22 km</td>
                 <td className="p-3 font-bold text-[#0E2C21]">45 Mins</td>
                 <td className="p-3">7:00 AM – 11:00 AM</td>
-                <td className="p-3">Spiritual Darshan, Hanuman Chalisa, serene valley setting. Departs early (7:30 AM) to secure smooth parking.</td>
+                <td className="p-3">Morning Darshan and Hanuman Chalisa in the Kosi river valley. Depart by 7:30 AM for easier parking.</td>
               </tr>
               <tr className="bg-yellow-50/50">
                 <td className="p-3 font-semibold">Bhalu Gaad Waterfall</td>
@@ -2622,7 +2560,7 @@ export const BLOG_POSTS: BlogPostData[] = [
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
             <h3 className="font-bold text-[#0E2C21] text-lg mb-2">Day 2: Alpine Nature & Heritage</h3>
             <ul className="text-xs text-gray-600 space-y-2 list-disc pl-4">
-              <li><strong>Morning:</strong> Visit Mukteshwar Dham Temple (25 km / 45 mins) and explore Chauli Ki Jali cliff for panoramic views of the Himalayas.</li>
+              <li><strong>Morning:</strong> Visit Mukteshwar Dham Temple (25 km / 45 mins) and walk out to Chauli Ki Jali cliff for wide snow-peak views.</li>
               <li><strong>Afternoon:</strong> Take the short <a href="/things-to-do-near-mukteshwar/" className="text-[#0E2C21] font-semibold underline">Bhalu Gaad waterfall trek</a> (16 km / 35 mins) through pine woods to the 60-foot falls.</li>
               <li><strong>Evening:</strong> Return to Whispering Pines for a cedar bonfire and a private dinner on the lawn.</li>
             </ul>
@@ -2682,48 +2620,29 @@ export const BLOG_POSTS: BlogPostData[] = [
           </div>
         </div>
 
-        {/* Pillar & Cluster SEO Internal Link Matrix */}
-        <div className="bg-[#FAF9F6] p-6 rounded-sm border border-[#EAE8E3] space-y-4 my-8">
-          <h4 className="text-sm font-bold text-[#0E2C21] uppercase tracking-wider">Explore Whispering Pines Resort (Pillar Pages & Key Guides)</h4>
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 text-xs">
-            <a href="/" className="p-3 bg-white rounded-sm border border-[#EAE8E3] text-[#0E2C21] font-bold hover:border-[#8A6F4A] transition-colors shadow-sm">
-              🏡 Whispering Pines Home Page (Main Pillar)
+        {/* Related Property Links */}
+        <div className="border-t border-b border-[#EAE8E3] py-6 space-y-3 my-8">
+          <p className="text-[11px] font-semibold text-[#7A6038] uppercase tracking-[0.18em]">Explore Whispering Pines Resort</p>
+          <div className="flex flex-wrap gap-x-6 gap-y-2 text-sm">
+            <a href="/" className="text-[#0E2C21] font-medium underline underline-offset-4 decoration-[#B0966D] hover:text-[#7A6038]">
+              Resort Overview
             </a>
-            <a href="/about-whispering-pines-resort-ramgarh/" className="p-3 bg-white rounded-sm border border-[#EAE8E3] text-[#0E2C21] font-semibold hover:border-[#8A6F4A] transition-colors shadow-sm">
-              🌲 About Resort & Ramgarh Ridge
+            <a href="/about-whispering-pines-resort-ramgarh/" className="text-[#0E2C21] font-medium underline underline-offset-4 decoration-[#B0966D] hover:text-[#7A6038]">
+              About the Ramgarh Ridge
             </a>
-            <a href="/suites-cottages-ramgarh-resort/" className="p-3 bg-white rounded-sm border border-[#EAE8E3] text-[#0E2C21] font-semibold hover:border-[#8A6F4A] transition-colors shadow-sm">
-              🛏️ Rooms, Suites & Cottages
+            <a href="/suites-cottages-ramgarh-resort/" className="text-[#0E2C21] font-medium underline underline-offset-4 decoration-[#B0966D] hover:text-[#7A6038]">
+              Rooms &amp; Rates
             </a>
-            <a href="/private-villas-near-nainital/" className="p-3 bg-white rounded-sm border border-[#EAE8E3] text-[#0E2C21] font-semibold hover:border-[#8A6F4A] transition-colors shadow-sm">
-              🏡 3-BHK Private Villa Estate
+            <a href="/resort-amenities-mukteshwar/" className="text-[#0E2C21] font-medium underline underline-offset-4 decoration-[#B0966D] hover:text-[#7A6038]">
+              Resort Amenities &amp; Orchards
             </a>
-            <a href="/resort-amenities-mukteshwar/" className="p-3 bg-white rounded-sm border border-[#EAE8E3] text-[#0E2C21] font-semibold hover:border-[#8A6F4A] transition-colors shadow-sm">
-              🌲 Resort Amenities &amp; Orchards
+            <a href="/things-to-do-near-mukteshwar/" className="text-[#0E2C21] font-medium underline underline-offset-4 decoration-[#B0966D] hover:text-[#7A6038]">
+              Mukteshwar Sightseeing Guide
             </a>
-            <a href="/things-to-do-near-mukteshwar/" className="p-3 bg-white rounded-sm border border-[#EAE8E3] text-[#0E2C21] font-semibold hover:border-[#8A6F4A] transition-colors shadow-sm">
-              ⛰️ Mukteshwar Sightseeing Guide
+            <a href="/book-now/" className="text-[#0E2C21] font-medium underline underline-offset-4 decoration-[#B0966D] hover:text-[#7A6038]">
+              Direct Room Rates (Up to 20% Off)
             </a>
           </div>
-        </div>
-
-        {/* Direct Booking CTA */}
-        <div className="bg-[#0E2C21] text-white p-8 rounded-sm text-center space-y-4 my-8 shadow-md border border-[#B0966D]/30">
-          <h3 className="text-2xl font-bold text-white">Reserve Your Senior-Friendly Stay Near Kainchi Dham Ashram</h3>
-          <p className="text-sm text-gray-300 max-w-xl mx-auto">
-            Enjoy 180° snow peak views, ground-floor step-free rooms, wheelchair access, pure veg/Satvik dining, working fruit orchards, and private 3-BHK villa stays — located just 45 minutes from Kainchi Dham.
-          </p>
-          <div className="text-xs text-gray-400">
-            Malla Ramgarh, Bhowali-Ramgarh-Mukteshwar Rd, Mukteshwar, Nainital, Uttarakhand 263137 (<a href="/contact-whispering-pines-resort-mukteshwar/" className="text-[#B0966D] underline">Get Directions</a>)
-          </div>
-          <a 
-            href="https://wa.me/917505029696?text=Hi!%20I'm%20interested%20in%20booking%20Whispering%20Pines%20Resort%20near%20Kainchi%20Dham." 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            className="inline-block px-8 py-3.5 bg-[#B0966D] text-[#0E2C21] font-bold text-sm rounded-sm hover:bg-yellow-400 transition-all shadow-md transform"
-          >
-            WhatsApp +91-7505029696 — Save Up to 20% Direct
-          </a>
         </div>
       </div>
     )
@@ -2733,11 +2652,12 @@ export const BLOG_POSTS: BlogPostData[] = [
     slug: "best-resort-to-stay-near-mukteshwar",
     title: "Best Resorts in Mukteshwar: How to Choose the Right Area and Room (2026)",
     seoTitle: "Best Resorts in Mukteshwar: Area Guide & Room Picks (2026)",
-    seoDescription: "Choosing a resort in Mukteshwar? Compare Mukteshwar town, Dhanachuli, Sitla & Malla Ramgarh on views, quiet & drive time, then book direct: up to 20% off.",
+    seoDescription: "Choosing a resort in Mukteshwar? Compare Mukteshwar town, Dhanachuli, Sitla and Malla Ramgarh on views, quiet and drive time. Save up to 20% direct.",
     excerpt: "Choosing a resort in Mukteshwar? Compare Mukteshwar town, Dhanachuli, Sitla and Malla Ramgarh on views, quiet and drive time, then book direct: up to 20% off.",
     date: "August 12, 2026",
-    updatedDate: "November 23, 2026",
+    updatedDate: "December 5, 2026",
     readTime: "16 min read",
+    category: "Mukteshwar",
     imageUrl: "/images/Best-resort-to-stay/Why-Whispering-Pines -is-the-Best-Resort-to-Stay-near-Mukteshwar.avif",
     faqSchema: {
       "@context": "https://schema.org",
@@ -2756,7 +2676,7 @@ export const BLOG_POSTS: BlogPostData[] = [
           "name": "Which resort in Mukteshwar, Uttarakhand is good for families?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "For a large family or a group of friends, the 3-BHK Private Villa at Whispering Pines sleeps up to 10 and has its own lawn. Ground-floor Family Twin Rooms have step-free lawn access for older guests."
+            "text": "The Family Twin-Bed Room With Himalayan View fits a family of 4 together (twin king beds + valley balcony), while Cottage Rooms With Himalayan View give step-free garden sit-out access for older guests. Larger groups of up to 10 can also book the standalone 3-BHK estate."
           }
         },
         {
@@ -2795,54 +2715,30 @@ export const BLOG_POSTS: BlogPostData[] = [
     },
     content: (
       <div className="space-y-8 text-[#2C3531]">
-        {/* Author E-E-A-T Banner */}
-        <div className="bg-[#0E2C21]/5 p-6 rounded-sm border border-[#0E2C21]/10 flex flex-col md:flex-row items-center gap-4">
-          <img
-            src="/images/Gaurav-pandey-casa-de-bello.webp"
-            alt="Gaurav Pandey, Managing Director & Founder of Casa De Bello Pvt Ltd"
-            className="w-16 h-16 rounded-full object-cover border-2 border-[#B0966D] shrink-0 shadow-sm"
-            width="64"
-            height="64"
-            loading="lazy"
-          />
-          <div className="space-y-1.5">
-            <div className="flex flex-wrap items-center gap-2 text-xs font-semibold text-[#7A6038] uppercase tracking-wider">
-              <span>Written &amp; verified by the on-site host</span>
-              <span className="text-gray-400">•</span>
-              <span className="normal-case font-normal text-gray-600">Last reviewed December 5, 2026</span>
-            </div>
-            <h4 className="text-base font-bold text-[#0E2C21]">Gaurav Pandey, Managing Director &amp; Founder, Casa De Bello Pvt Ltd</h4>
-            <p className="text-sm text-gray-700 font-light">
-              A native Kumaon travel enthusiast and founder of <a href="https://casadebello.com/" target="_blank" rel="noopener noreferrer" className="text-[#0E2C21] underline font-semibold">Casa De Bello Pvt Ltd</a>, Gaurav hosts guests directly at Whispering Pines Resort on the Malla Ramgarh ridge (1,780 m, 25 km from Mukteshwar Dham). Every drive time, seasonal note, and direct rate in this guide is verified from on-site operations, backed by <a href="https://maps.google.com/?cid=8386667112972057918" target="_blank" rel="noopener noreferrer" className="text-[#0E2C21] underline font-semibold">4.6★ across 440 Google reviews</a>.
-            </p>
-          </div>
-        </div>
-
         {/* AEO Direct Answer Summary */}
-        <div className="aeo-direct-answer bg-[#FAF9F6] p-6 rounded-sm border-l-4 border-[#8A6F4A] shadow-sm space-y-4">
+        <div className="aeo-direct-answer bg-[#FAF9F6] p-6 border-l-2 border-[#0E2C21] space-y-4">
           <div className="text-xs font-bold text-[#7A6038] uppercase tracking-widest">Quick answer: choosing a resort in Mukteshwar</div>
-          <p className="text-sm sm:text-base text-gray-700 leading-relaxed font-light">
-            The right resort in Mukteshwar depends on the area. Mukteshwar town puts you near the temple, Dhanachuli and Sitla are quieter, and Malla Ramgarh has fruit orchards and wide views. Whispering Pines is in Malla Ramgarh at 1,780m, 25 km (45 min) from Mukteshwar Dham, with 180° Nanda Devi views and up to 20% off.
+          <p className="text-sm sm:text-base text-[#2C3531] leading-relaxed">
+            The right resort in Mukteshwar depends on the area. Mukteshwar town puts you near the temple, Dhanachuli and Sitla are quieter, and Malla Ramgarh has fruit orchards and wide views. Whispering Pines is in Malla Ramgarh at 1,780 m, 25 km (45 min) from Mukteshwar Dham, with 180° Nanda Devi views across 4 room categories from ₹3,500/night CP (ex-GST) and up to 20% off direct.
           </p>
           <div className="flex flex-col sm:flex-row gap-3">
-            <a href="https://wa.me/917505029696?text=Hi%2C%20I%20saw%20your%20Mukteshwar%20resort%20guide.%20Dates%3A%20___%2C%20guests%3A%20___" target="_blank" rel="noopener noreferrer" className="inline-flex flex-col items-center justify-center px-6 py-3 bg-[#0E2C21] text-white rounded-sm hover:bg-[#1a4535] transition-colors text-center">
-              <span className="text-sm font-bold">WhatsApp us: up to 20% off direct</span>
-              <span className="text-[11px] text-white/80">Direct-only perks</span>
+            <a href="https://wa.me/917505029696?text=Hi%2C%20I%20saw%20your%20Mukteshwar%20resort%20guide.%20Dates%3A%20___%2C%20guests%3A%20___" target="_blank" rel="noopener noreferrer" className="inline-flex items-center justify-center px-6 py-3 bg-[#25D366] hover:bg-[#1EBE5D] text-white font-semibold text-xs uppercase tracking-[0.08em] rounded-[2px] transition-colors">
+              WhatsApp Direct: Up to 20% Off
             </a>
-            <a href="tel:+917505029696" className="inline-flex items-center justify-center px-6 py-3 border border-[#0E2C21] text-[#0E2C21] font-bold text-sm rounded-sm hover:bg-[#0E2C21] hover:text-white transition-colors">
+            <a href="tel:+917505029696" className="inline-flex items-center justify-center px-6 py-3 border border-[#0E2C21] text-[#0E2C21] font-semibold text-xs uppercase tracking-[0.08em] rounded-[2px] hover:bg-[#0E2C21] hover:text-white transition-colors tabular-nums">
               Call 075050 29696
             </a>
           </div>
-          <div className="pt-4 border-t border-[#EAE8E3] space-y-3">
+          <div className="pt-4 border-t border-[#0E2C21]/12 space-y-3">
             <h2 className="text-sm font-bold text-[#0E2C21]">How to Choose the Best Resort in Mukteshwar (Quick Checklist)</h2>
-            <p className="text-sm text-gray-700 leading-relaxed font-light">
-              Focus on five essentials before booking around Mukteshwar: <strong>north-facing 180° Himalayan views from every room</strong>, quiet ridge location away from market traffic, reliable winter heating and power backup, gated parking, and honest direct rates. <strong>Whispering Pines Resort by Casa De Bello</strong> in Malla Ramgarh (1,780 m, 25 km / 45 min from Mukteshwar Dham) is a 4.6★ (440 reviews) 4-star mountain resort set in working fruit orchards, offering 180° Nanda Devi views from all 25 rooms, Kumaoni &amp; multi-cuisine dining, nightly bonfires, ₹0 pet fee, parking for 25+ cars, and direct rooms from ₹3,999 to ₹6,499/night (incl. breakfast, up to 20% off direct).
+            <p className="text-sm text-[#2C3531] leading-relaxed">
+              Focus on five essentials before booking around Mukteshwar: <strong>north-facing 180° Himalayan views from every room</strong>, quiet ridge location away from market traffic, reliable winter heating and power backup, gated parking, and honest direct rates. <strong>Whispering Pines Resort by Casa De Bello</strong> in Malla Ramgarh (1,780 m, 25 km / 45 min from Mukteshwar Dham) is a 4.6★ (440 reviews) 4-star mountain resort set in working fruit orchards, offering 180° Nanda Devi views from all 25 rooms, Kumaoni &amp; multi-cuisine dining, nightly bonfires, ₹0 pet fee, parking for 25+ cars, and direct rooms from ₹3,500 to ₹10,000/night CP (ex-GST, up to 20% off direct).
             </p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-gray-700">
-              <div className="bg-white p-2.5 rounded-sm border border-[#EAE8E3]"><strong>View Direction:</strong> North-facing ridge for unobstructed Nanda Devi &amp; Trishul sunrise views</div>
-              <div className="bg-white p-2.5 rounded-sm border border-[#EAE8E3]"><strong>Peace vs Town:</strong> Malla Ramgarh, Sitla &amp; Dhanachuli beat Mukteshwar market on quietness</div>
-              <div className="bg-white p-2.5 rounded-sm border border-[#EAE8E3]"><strong>Family &amp; Pet Policy:</strong> Look for step-free ground rooms, enclosed lawns &amp; ₹0 pet fee</div>
-              <div className="bg-white p-2.5 rounded-sm border border-[#EAE8E3]"><strong>Direct Value:</strong> Rooms ₹3,999–₹6,499/night direct vs OTA markups (up to 20% off)</div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-6 gap-y-2 text-xs text-[#2C3531] pt-2 border-t border-[#0E2C21]/10 tabular-nums">
+              <div><strong>View Direction:</strong> North-facing ridge for unobstructed Nanda Devi &amp; Trishul sunrise views</div>
+              <div><strong>Peace vs Town:</strong> Malla Ramgarh, Sitla &amp; Dhanachuli beat Mukteshwar market on quietness</div>
+              <div><strong>Family &amp; Pet Policy:</strong> Enclosed lawns, twin-bed family rooms &amp; ₹0 pet fee</div>
+              <div><strong>Direct Value:</strong> Rooms from ₹3,500 CP / ₹4,000 MAP (ex-GST, up to 20% off direct)</div>
             </div>
           </div>
         </div>
@@ -2894,15 +2790,15 @@ export const BLOG_POSTS: BlogPostData[] = [
             <a href="https://wa.me/917505029696?text=Hi%2C%20I%20saw%20your%20Mukteshwar%20resort%20guide.%20Dates%3A%20___%2C%20guests%3A%20___" target="_blank" rel="noopener noreferrer" className="shrink-0 px-5 py-2.5 bg-[#0E2C21] text-white font-bold text-xs rounded-sm hover:bg-[#1a4535] transition-colors">Check dates on WhatsApp</a>
           </div>
 
-        <h2 className="text-2xl font-bold text-[#0E2C21] mt-8 mb-4">Which Room at Whispering Pines?</h2>
-        <div className="overflow-x-auto rounded-sm border border-[#EAE8E3]">
-          <table className="w-full text-sm text-gray-700">
-            <thead className="bg-[#0E2C21] text-white"><tr><th className="p-3 text-left font-semibold">Room</th><th className="p-3 text-left font-semibold">Best for</th><th className="p-3 text-left font-semibold">Why</th><th className="p-3 text-left font-semibold">Per night incl. breakfast</th></tr></thead>
-            <tbody className="divide-y divide-[#EAE8E3]">
-                <tr><td className="p-3 align-top"><a href="/private-villas-near-nainital/" className="text-[#0E2C21] font-semibold underline">3-BHK Private Alpine Villa</a></td><td className="p-3 align-top">Families and groups of up to 10</td><td className="p-3 align-top">Own lawn, fireplace, the whole villa to yourselves</td><td className="p-3 align-top">₹15,999</td></tr>
-                <tr><td className="p-3 align-top">Deluxe Skylight Suite</td><td className="p-3 align-top">Couples and honeymooners</td><td className="p-3 align-top">Glass skylight ceiling and a private cedar deck</td><td className="p-3 align-top">₹6,499</td></tr>
-                <tr><td className="p-3 align-top">Family Twin Room</td><td className="p-3 align-top">Families with older parents</td><td className="p-3 align-top">Ground floor, step-free access to the lawn</td><td className="p-3 align-top">₹4,999</td></tr>
-                <tr><td className="p-3 align-top">Executive Cedar Suite</td><td className="p-3 align-top">Couples and solo travellers on a budget</td><td className="p-3 align-top">Best value: cedar interiors with valley views</td><td className="p-3 align-top">₹3,999</td></tr>
+        <h2 className="text-2xl font-medium font-display text-[#0E2C21] mt-8 mb-4">Which Room at Whispering Pines?</h2>
+        <div className="overflow-x-auto border border-[#0E2C21]/15">
+          <table className="w-full text-sm text-[#2C3531] tabular-nums">
+            <thead className="bg-[#0E2C21] text-[#FAF9F6]"><tr><th className="p-3 text-left font-semibold">Room Category</th><th className="p-3 text-left font-semibold">Best for</th><th className="p-3 text-left font-semibold">Standout feature</th><th className="p-3 text-left font-semibold">Direct CP / MAP (ex-GST)</th></tr></thead>
+            <tbody className="divide-y divide-[#0E2C21]/12">
+                <tr><td className="p-3 align-top font-semibold"><a href="/book-now/" className="text-[#0E2C21] underline">Deluxe Rooms with Himalayan View</a></td><td className="p-3 align-top">Couples &amp; weekend escapes (Sleeps 2)</td><td className="p-3 align-top">King bed facing the snow line, radiator heating, 24/7 hot water</td><td className="p-3 align-top">₹3,500 CP / ₹4,000 MAP</td></tr>
+                <tr className="bg-[#FAF9F6]"><td className="p-3 align-top font-semibold"><a href="/book-now/" className="text-[#0E2C21] underline">Premium room with Himalayan view</a></td><td className="p-3 align-top">Couples &amp; honeymooners (Sleeps 2)</td><td className="p-3 align-top">Cedar-panelled walls, heated queen room facing Nanda Devi</td><td className="p-3 align-top">₹5,500 CP / ₹6,500 MAP</td></tr>
+                <tr><td className="p-3 align-top font-semibold"><a href="/book-now/" className="text-[#0E2C21] underline">Cottage Room With Himalayan View</a></td><td className="p-3 align-top">Couples, seniors &amp; pet owners (Sleeps 2)</td><td className="p-3 align-top">King bed with private garden sit-out facing the snow peaks</td><td className="p-3 align-top">₹7,500 CP / ₹8,500 MAP</td></tr>
+                <tr className="bg-[#FAF9F6]"><td className="p-3 align-top font-semibold"><a href="/book-now/" className="text-[#0E2C21] underline">Family Twin-Bed Room With Himalayan View</a></td><td className="p-3 align-top">Families of 4 in one booking (Sleeps 4)</td><td className="p-3 align-top">Twin king beds, cedar pine panels, private valley balcony</td><td className="p-3 align-top">₹10,000 CP / ₹12,000 MAP</td></tr>
             </tbody>
           </table>
         </div>
@@ -2945,7 +2841,7 @@ export const BLOG_POSTS: BlogPostData[] = [
               </tr>
               <tr className="bg-yellow-50/50">
                 <td className="p-3 font-bold text-[#0E2C21]">The Outdoors</td>
-                <td className="p-3 font-light text-gray-700">Private apple, peach, plum and apricot orchards with a 2,200 sq ft panoramic Nanda Devi lawn</td>
+                <td className="p-3 font-light text-gray-700">Private apple, peach, plum and apricot orchards with a 2,200 sq ft Nanda Devi lawn</td>
               </tr>
               <tr>
                 <td className="p-3 font-bold text-[#0E2C21]">Connectivity</td>
@@ -2983,7 +2879,7 @@ export const BLOG_POSTS: BlogPostData[] = [
         </p>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 font-light">
           <li><strong>3 grand king bedrooms plus premium loft:</strong> Sleeps up to 10 guests</li>
-          <li><strong>3 private en-suite bathrooms:</strong> Panoramic Himalayan valley views</li>
+          <li><strong>3 private en-suite bathrooms:</strong> Wide Himalayan valley views</li>
           <li><strong>Exclusive grounds:</strong> Private apple and peach orchard yard</li>
           <li><strong>Stone fireplace living room:</strong> Warm, private, complete</li>
           <li><strong>Full resort services included:</strong> Housekeeping, restaurant, travel desk, bonfire setup</li>
@@ -3038,7 +2934,7 @@ export const BLOG_POSTS: BlogPostData[] = [
         </p>
         <p className="text-sm font-semibold text-[#0E2C21] mb-2">Why families and senior citizens choose Whispering Pines near Mukteshwar:</p>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 font-light">
-          <li><strong>Ground floor Family Twin Rooms:</strong> Step-free direct lawn and orchard access, no staircases for elderly guests</li>
+          <li><strong>Family Twin-Bed &amp; Cottage Rooms:</strong> Twin king beds for a family of 4 in one room, plus step-free garden sit-out rooms for elderly guests</li>
           <li><strong>Flat garden pathways:</strong> Wheelchair-friendly terrain throughout the property</li>
           <li><strong>Private Villa with ground-level entry:</strong> 3 bedrooms across a single level for senior comfort</li>
           <li><strong>High capacity:</strong> 25 rooms plus Private Villa for large multi-generational groups under one roof</li>
@@ -3047,8 +2943,8 @@ export const BLOG_POSTS: BlogPostData[] = [
           <li><strong>In-house travel desk:</strong> Coordinates excursions with appropriate pacing for all age groups</li>
         </ul>
 
-        <div className="bg-[#0E2C21]/5 p-4 rounded-sm border border-[#0E2C21]/10 my-4 text-xs font-semibold text-[#0E2C21]">
-          👉 <a href="https://wa.me/917505029696?text=Hi!%20I'm%20interested%20in%20booking%20a%20family%20stay%20at%20Whispering%20Pines." target="_blank" rel="noopener noreferrer" className="underline hover:text-[#B0966D]">Reserve Your Family Stay | Book Direct on WhatsApp +91-7505029696</a>
+        <div className="border-l-2 border-[#7A6038] pl-4 my-4 text-xs font-semibold text-[#0E2C21]">
+          <a href="https://wa.me/917505029696?text=Hi!%20I'm%20interested%20in%20booking%20a%20family%20stay%20at%20Whispering%20Pines." target="_blank" rel="noopener noreferrer" className="underline hover:text-[#7A6038]">Reserve Your Family Stay: WhatsApp +91-7505029696 →</a>
         </div>
 
         <h3 className="text-xl font-bold text-[#0E2C21] mt-6 mb-3">For Pet Parents</h3>
@@ -3063,17 +2959,17 @@ export const BLOG_POSTS: BlogPostData[] = [
           <li><strong>Fully enclosed safe garden lawns:</strong> Dogs can roam freely without leashes</li>
           <li><strong>Direct forest trails:</strong> Access to pine and deodar wilderness trails right from the property gate for off-leash forest walks</li>
           <li><strong>Zero additional pet charges:</strong> Confirmed at booking, no surprises at checkout</li>
-          <li><strong>Pet-preferred rooms:</strong> Family Twin Room with direct lawn access is the most popular room for guests travelling with dogs</li>
+          <li><strong>Pet-preferred rooms:</strong> Cottage Room With Himalayan View (private garden sit-out) is the top pick for guests travelling with dogs</li>
           <li><strong>Pet amenities:</strong> Pet-friendly room arrangements, water bowls, and extra towels provided on prior WhatsApp request</li>
         </ul>
 
-        <div className="bg-[#0E2C21]/5 p-4 rounded-sm border border-[#0E2C21]/10 my-4 text-xs font-semibold text-[#0E2C21]">
-          🐾 <a href="https://wa.me/917505029696?text=Hi!%20I'm%20interested%20in%20booking%20a%20pet-friendly%20stay%20at%20Whispering%20Pines." target="_blank" rel="noopener noreferrer" className="underline hover:text-[#B0966D]">Reserve Your Pet-Friendly Stay | Book Direct on WhatsApp +91-7505029696</a>
+        <div className="border-l-2 border-[#7A6038] pl-4 my-4 text-xs font-semibold text-[#0E2C21]">
+          <a href="https://wa.me/917505029696?text=Hi!%20I'm%20interested%20in%20booking%20a%20pet-friendly%20stay%20at%20Whispering%20Pines." target="_blank" rel="noopener noreferrer" className="underline hover:text-[#7A6038]">Reserve Your Pet-Friendly Stay: WhatsApp +91-7505029696 →</a>
         </div>
 
         <h3 className="text-xl font-bold text-[#0E2C21] mt-6 mb-3">For Spiritual Seekers and Explorers</h3>
         <p className="text-gray-700 leading-relaxed font-light">
-          Location is everything for guests planning a spiritual trip around Kainchi Dham or Mukteshwar Dham (also check our <a href="/blog/resort-stay-near-kainchi-dham/" className="text-[#0E2C21] font-semibold underline">Kainchi Dham Ashram guide</a>). Whispering Pines Resort serves as the perfect luxury basecamp for Kumaon explorations: close enough to every sacred site for comfortable day trips, far enough from the crowd to return to complete mountain quiet.
+          Location is everything for guests planning a spiritual trip around Kainchi Dham or Mukteshwar Dham (also check our <a href="/blog/resort-stay-near-kainchi-dham/" className="text-[#0E2C21] font-semibold underline">Kainchi Dham Ashram guide</a>). Whispering Pines Resort is a quiet mountain base for Kumaon excursions: close enough to every sacred site for comfortable day trips, far enough from highway crowds to sleep well.
         </p>
         <p className="text-sm font-semibold text-[#0E2C21] mb-2">Why spiritual travellers choose Whispering Pines as their resort near Mukteshwar:</p>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 font-light">
@@ -3085,8 +2981,8 @@ export const BLOG_POSTS: BlogPostData[] = [
           <li><strong>Satvik food:</strong> Pure vegetarian and Satvik meal options available for pilgrims visiting Kainchi Dham and Mukteshwar Dham</li>
         </ul>
 
-        <div className="bg-[#0E2C21]/5 p-4 rounded-sm border border-[#0E2C21]/10 my-4 text-xs font-semibold text-[#0E2C21]">
-          🙏 <a href="https://wa.me/917505029696?text=Hi!%20I'm%20planning%20a%20spiritual%20trip%20to%20Mukteshwar%20and%20Kainchi%20Dham." target="_blank" rel="noopener noreferrer" className="underline hover:text-[#B0966D]">Reserve Your Spiritual Explorer Stay | Book Direct on WhatsApp +91-7505029696</a>
+        <div className="border-l-2 border-[#7A6038] pl-4 my-4 text-xs font-semibold text-[#0E2C21]">
+          <a href="https://wa.me/917505029696?text=Hi!%20I'm%20planning%20a%20spiritual%20trip%20to%20Mukteshwar%20and%20Kainchi%20Dham." target="_blank" rel="noopener noreferrer" className="underline hover:text-[#7A6038]">Reserve Your Kainchi Dham Stay: WhatsApp +91-7505029696 →</a>
         </div>
 
         <h3 className="text-xl font-bold text-[#0E2C21] mt-6 mb-3">For Remote Workers and Workcation Guests</h3>
@@ -3103,8 +2999,8 @@ export const BLOG_POSTS: BlogPostData[] = [
           <li><strong>Bonfire evenings:</strong> Under Himalayan stars: the most rewarding end to a productive remote workday</li>
         </ul>
 
-        <div className="bg-[#0E2C21]/5 p-4 rounded-sm border border-[#0E2C21]/10 my-4 text-xs font-semibold text-[#0E2C21]">
-          💻 <a href="https://wa.me/917505029696?text=Hi!%20I'm%20interested%20in%20a%20workcation%20package%20at%20Whispering%20Pines." target="_blank" rel="noopener noreferrer" className="underline hover:text-[#B0966D]">Reserve Your Workcation Stay | Book Direct on WhatsApp +91-7505029696</a>
+        <div className="border-l-2 border-[#7A6038] pl-4 my-4 text-xs font-semibold text-[#0E2C21]">
+          <a href="https://wa.me/917505029696?text=Hi!%20I'm%20interested%20in%20a%20workcation%20package%20at%20Whispering%20Pines." target="_blank" rel="noopener noreferrer" className="underline hover:text-[#7A6038]">Enquire About Extended Stay Rates: WhatsApp +91-7505029696 →</a>
         </div>
 
         <h3 className="text-xl font-bold text-[#0E2C21] mt-6 mb-3">For Corporate Groups and Offsites</h3>
@@ -3121,8 +3017,8 @@ export const BLOG_POSTS: BlogPostData[] = [
           <li><strong>Travel desk:</strong> Full group excursion coordination from our in-house team</li>
         </ul>
 
-        <div className="bg-[#0E2C21]/5 p-4 rounded-sm border border-[#0E2C21]/10 my-4 text-xs font-semibold text-[#0E2C21]">
-          🏢 <a href="https://wa.me/917505029696?text=Hi!%20I'm%20inquiring%20about%20corporate%20group%20rates%20at%20Whispering%20Pines." target="_blank" rel="noopener noreferrer" className="underline hover:text-[#B0966D]">Enquire for Corporate Group Rates | WhatsApp +91-7505029696</a>
+        <div className="border-l-2 border-[#7A6038] pl-4 my-4 text-xs font-semibold text-[#0E2C21]">
+          <a href="https://wa.me/917505029696?text=Hi!%20I'm%20inquiring%20about%20corporate%20group%20rates%20at%20Whispering%20Pines." target="_blank" rel="noopener noreferrer" className="underline hover:text-[#7A6038]">Enquire for Corporate Group Rates: WhatsApp +91-7505029696 →</a>
         </div>
 
         {/* Section 3 */}
@@ -3142,66 +3038,31 @@ export const BLOG_POSTS: BlogPostData[] = [
           Every room at Whispering Pines is built from Kumaoni stone and local cedar pine timber: materials that insulate naturally in winter, breathe in summer, and carry the character of the Kumaon mountains in every wall, beam, and archway. Explore our complete range of <a href="/suites-cottages-ramgarh-resort/" className="text-[#0E2C21] font-semibold underline">suites and cottages</a>.
         </p>
 
-        <h3 className="text-xl font-bold text-[#0E2C21] mt-6 mb-3">Private Villa: The Finest Exclusive Stay near Mukteshwar</h3>
-        <p className="text-gray-700 leading-relaxed font-light">
-          A complete stone and cedar wood alpine estate: the most exclusive way to experience Whispering Pines. Available as a nightly exclusive booking with full resort services included (see details on our <a href="/private-villas-near-nainital/" className="text-[#0E2C21] font-semibold underline">private villa page</a>).
+        <h3 className="text-xl font-medium font-display text-[#0E2C21] mt-6 mb-3">Deluxe Rooms with Himalayan View: Entry Snow-Peak Stay</h3>
+        <p className="text-[#2C3531] leading-relaxed">
+          Our entry tariff among 4-star stays near Mukteshwar (from ₹3,500 CP / ₹4,000 MAP, ex-GST): king bed facing the snow line, radiator heating, and 24/7 hot water.
         </p>
-        <p className="text-sm font-semibold text-[#0E2C21] mb-2">What is included:</p>
-        <ul className="list-disc pl-6 space-y-2 text-gray-700 font-light">
-          <li>3 grand king bedrooms plus premium loft (sleeps up to 10 guests)</li>
-          <li>3 private en-suite bathrooms: Himalayan valley views from every window</li>
-          <li>Exclusive private apple, peach and apricot orchard yard</li>
-          <li>Stone fireplace living room: warm, private, completely secluded</li>
-          <li>Outdoor BBQ grill and bonfire pit on private lawns</li>
-          <li>150 Mbps fiber Wi-Fi throughout</li>
-          <li>Full resort services included: housekeeping, restaurant, travel desk, bonfire</li>
-          <li><strong>Best suited for:</strong> Large families, corporate retreats, honeymooners seeking complete privacy</li>
-        </ul>
 
-        <h3 className="text-xl font-bold text-[#0E2C21] mt-6 mb-3">Deluxe Skylight Suite: Couples and Honeymooners near Mukteshwar</h3>
-        <p className="text-gray-700 leading-relaxed font-light">
-          The iconic top-floor attic suite: glass skylight ceilings, cedar pine valley deck, and rain shower bathroom for the most intimate stay near Mukteshwar.
+        <h3 className="text-xl font-medium font-display text-[#0E2C21] mt-6 mb-3">Premium room with Himalayan view: Most-Booked Couples Choice</h3>
+        <p className="text-[#2C3531] leading-relaxed">
+          Cedar-panelled walls, heated queen-bed comfort, and direct 180° views of Nanda Devi and Trishul (from ₹5,500 CP / ₹6,500 MAP, ex-GST).
         </p>
-        <p className="text-sm font-semibold text-[#0E2C21] mb-2">What is included:</p>
-        <ul className="list-disc pl-6 space-y-2 text-gray-700 font-light">
-          <li>1 grand king bed plus cosy daybed (sleeps 2–3 guests)</li>
-          <li>Glass skylight ceiling panels: unobstructed night sky for star-gazing</li>
-          <li>Private cedar pine deck overlooking Bhowali-Ramgarh valley</li>
-          <li>Rain shower bathroom with mountain views</li>
-          <li>Radiator heating for winter mountain stays</li>
-          <li><strong>Best suited for:</strong> Couples, honeymooners, solo retreats</li>
-        </ul>
 
-        <h3 className="text-xl font-bold text-[#0E2C21] mt-6 mb-3">Family Twin Room: Senior-Friendly Ground Floor Access</h3>
-        <p className="text-gray-700 leading-relaxed font-light">
-          The most accessible family room at any resort near Mukteshwar: ground floor, step-free, with direct orchard lawn access.
+        <h3 className="text-xl font-medium font-display text-[#0E2C21] mt-6 mb-3">Cottage Room With Himalayan View: Private Garden Sit-Out</h3>
+        <p className="text-[#2C3531] leading-relaxed">
+          Standalone cottage-style room with its own garden sit-out, king bed, and easy access to the orchard lawns (from ₹7,500 CP / ₹8,500 MAP, ex-GST). Popular with couples, senior guests, and pet owners.
         </p>
-        <p className="text-sm font-semibold text-[#0E2C21] mb-2">What is included:</p>
-        <ul className="list-disc pl-6 space-y-2 text-gray-700 font-light">
-          <li>1 premium double bed (sleeps 2 adults plus children)</li>
-          <li>Direct step-free access to lawn and private fruit orchards</li>
-          <li>Exposed old-stone brick archways: authentic Kumaoni heritage character</li>
-          <li>Geo-heater for winter warmth</li>
-          <li><strong>Best suited for:</strong> Families with children, senior guests, pet owners</li>
-        </ul>
 
-        <h3 className="text-xl font-bold text-[#0E2C21] mt-6 mb-3">Executive Cedar Suite: Best Value near Mukteshwar</h3>
-        <p className="text-gray-700 leading-relaxed font-light">
-          Cedar wood pine finish rooms with mountain valley windows: the best group value at any resort near Mukteshwar.
+        <h3 className="text-xl font-medium font-display text-[#0E2C21] mt-6 mb-3">Family Twin-Bed Room With Himalayan View: Sleeps 4 Together</h3>
+        <p className="text-[#2C3531] leading-relaxed">
+          Twin king beds, cedar pine panels, and a private valley balcony facing Nanda Devi (from ₹10,000 CP / ₹12,000 MAP, ex-GST). Fits parents and two children in one room with no rollaway needed.
         </p>
-        <p className="text-sm font-semibold text-[#0E2C21] mb-2">What is included:</p>
-        <ul className="list-disc pl-6 space-y-2 text-gray-700 font-light">
-          <li>1 premium double bed (sleeps 2 adults)</li>
-          <li>Cedar wood interiors with mountain valley views</li>
-          <li>High-capacity heaters for winter group travel</li>
-          <li><strong>Best suited for:</strong> Group travel, extended workcation stays</li>
-        </ul>
 
         {/* Compare All Room Types Table */}
-        <h3 className="text-xl font-bold text-[#0E2C21] mt-8 mb-4">Compare All Room Types at a Glance</h3>
-        <div className="overflow-x-auto rounded-sm border border-[#EAE8E3] my-6">
-          <table className="w-full text-left text-xs sm:text-sm">
-            <thead className="bg-[#0E2C21] text-white">
+        <h3 className="text-xl font-medium font-display text-[#0E2C21] mt-8 mb-4">Compare All Four Room Categories at a Glance</h3>
+        <div className="overflow-x-auto border border-[#0E2C21]/15 my-6">
+          <table className="w-full text-left text-xs sm:text-sm tabular-nums">
+            <thead className="bg-[#0E2C21] text-[#FAF9F6]">
               <tr>
                 <th className="p-3 font-semibold">Room Category</th>
                 <th className="p-3 font-semibold">Capacity</th>
@@ -3209,37 +3070,37 @@ export const BLOG_POSTS: BlogPostData[] = [
                 <th className="p-3 font-semibold">Standout Feature</th>
               </tr>
             </thead>
-            <tbody className="divide-y divide-[#EAE8E3]">
-              <tr className="bg-yellow-50/50">
-                <td className="p-3 font-bold text-[#0E2C21]">Private Villa</td>
-                <td className="p-3">Up to 10 guests</td>
-                <td className="p-3">Families, groups, corporates</td>
-                <td className="p-3 font-medium text-emerald-800">Full resort-service alpine estate: exclusive nightly booking</td>
-              </tr>
+            <tbody className="divide-y divide-[#0E2C21]/12">
               <tr>
-                <td className="p-3 font-bold text-[#0E2C21]">Deluxe Skylight Suite</td>
-                <td className="p-3">2–3 guests</td>
+                <td className="p-3 font-semibold text-[#0E2C21]">Deluxe Rooms with Himalayan View</td>
+                <td className="p-3">Sleeps 2 (King Bed)</td>
+                <td className="p-3">Couples &amp; weekend stays</td>
+                <td className="p-3">Entry Himalayan-view tariff (₹3,500 CP)</td>
+              </tr>
+              <tr className="bg-[#FAF9F6]">
+                <td className="p-3 font-semibold text-[#0E2C21]">Premium room with Himalayan view</td>
+                <td className="p-3">Sleeps 2 (Queen Bed)</td>
                 <td className="p-3">Couples, honeymooners</td>
-                <td className="p-3">Glass skylight star-gazing ceiling</td>
-              </tr>
-              <tr className="bg-yellow-50/50">
-                <td className="p-3 font-bold text-[#0E2C21]">Family Twin Room</td>
-                <td className="p-3">2 adults + children</td>
-                <td className="p-3">Families, seniors, pets</td>
-                <td className="p-3">Step-free ground floor orchard access</td>
+                <td className="p-3">Cedar-panelled walls &amp; heated comfort (₹5,500 CP)</td>
               </tr>
               <tr>
-                <td className="p-3 font-bold text-[#0E2C21]">Executive Cedar Suite</td>
-                <td className="p-3">2 adults</td>
-                <td className="p-3">Groups, workcation</td>
-                <td className="p-3">Cedar wood pine interiors with valley views</td>
+                <td className="p-3 font-semibold text-[#0E2C21]">Cottage Room With Himalayan View</td>
+                <td className="p-3">Sleeps 2 (King Bed)</td>
+                <td className="p-3">Couples, seniors, pet owners</td>
+                <td className="p-3">Private garden sit-out on orchard lawns (₹7,500 CP)</td>
+              </tr>
+              <tr className="bg-[#FAF9F6]">
+                <td className="p-3 font-semibold text-[#0E2C21]">Family Twin-Bed Room With Himalayan View</td>
+                <td className="p-3">Sleeps 4 (Twin King Beds)</td>
+                <td className="p-3">Families of 4</td>
+                <td className="p-3">Valley balcony, one booking for all four (₹10,000 CP)</td>
               </tr>
             </tbody>
           </table>
         </div>
 
-        <div className="text-xs font-bold text-[#0E2C21] mt-2">
-          👉 <a href="/suites-cottages-ramgarh-resort/" className="text-[#B0966D] underline hover:text-[#0E2C21]">See all rooms and check availability →</a>
+        <div className="text-xs font-semibold text-[#0E2C21] mt-2">
+          <a href="/suites-cottages-ramgarh-resort/" className="text-[#7A6038] underline hover:text-[#0E2C21]">See full room photos and check availability →</a>
         </div>
 
         {/* Section 4 */}
@@ -3290,12 +3151,12 @@ export const BLOG_POSTS: BlogPostData[] = [
         </ul>
 
         {/* Section 5 */}
-        <h2 className="text-2xl font-bold text-[#0E2C21] mt-8 mb-4">Things to Do near Mukteshwar: Staying at Whispering Pines</h2>
-        <p className="text-gray-700 leading-relaxed font-light">
-          Whispering Pines serves as the ideal basecamp for everything worth experiencing near Mukteshwar. The in-house travel desk arranges cabs, guides, and day itineraries for all excursions.
+        <h2 className="text-2xl font-medium font-display text-[#0E2C21] mt-8 mb-4">Things to Do near Mukteshwar from Whispering Pines</h2>
+        <p className="text-[#2C3531] leading-relaxed">
+          Whispering Pines is a practical base for day trips across the Mukteshwar, Kainchi Dham, and Ramgarh belt. The in-house travel desk arranges cabs and early morning departures for every sight below.
         </p>
-        <div className="text-xs font-bold text-[#0E2C21] mb-4">
-          👉 <a href="/things-to-do-near-mukteshwar/" className="text-[#B0966D] underline hover:text-[#0E2C21]">See all local experiences →</a>
+        <div className="text-xs font-semibold text-[#0E2C21] mb-4">
+          <a href="/things-to-do-near-mukteshwar/" className="text-[#7A6038] underline hover:text-[#0E2C21]">See all local experiences →</a>
         </div>
 
         <h3 className="text-xl font-bold text-[#0E2C21] mt-6 mb-3">Mukteshwar Dham Temple: 25 km (45-minute Drive)</h3>
@@ -3308,7 +3169,7 @@ export const BLOG_POSTS: BlogPostData[] = [
 
         <h3 className="text-xl font-bold text-[#0E2C21] mt-6 mb-3">Kainchi Dham: Neem Karoli Baba Ashram (22 km / 45 minutes)</h3>
         <p className="text-gray-700 leading-relaxed font-light">
-          One of the most visited spiritual destinations in India: the Neem Karoli Baba Ashram at Kainchi Dham draws devotees and seekers from across the country and internationally (read our <a href="/blog/resort-stay-near-kainchi-dham/" className="text-[#0E2C21] font-semibold underline">Kainchi Dham guide</a>). Set along the Kosi riverbanks in a tranquil valley, the ashram energy is unlike anything else in the Kumaon hills.
+          One of the most visited spiritual destinations in India: the Neem Karoli Baba Ashram at Kainchi Dham draws devotees and seekers from across the country and internationally (read our <a href="/blog/resort-stay-near-kainchi-dham/" className="text-[#7A6038] font-semibold underline">Kainchi Dham guide</a>). Set along the Kosi riverbanks in a quiet valley, mornings at the ashram are peaceful before day-tripper traffic arrives.
         </p>
         <p className="text-gray-700 leading-relaxed font-light">
           Our travel desk manages the entire cab and timing coordination, including early morning arrivals before peak darshan hours. Pure vegetarian and Satvik breakfast provided before departure on request.
@@ -3385,7 +3246,7 @@ export const BLOG_POSTS: BlogPostData[] = [
               <div className="inline-flex items-center gap-2 bg-[#0E2C21] text-[#B0966D] text-xs font-bold px-3 py-1 rounded-full mb-2">
                 DAY 1: ARRIVE & SETTLE IN RAMGARH
               </div>
-              <h3 className="text-base font-bold text-[#0E2C21] mb-1">Check In, Unpack & Mountain Stillness</h3>
+              <h3 className="text-base font-bold text-[#0E2C21] mb-1">Check In, Settle Down &amp; Orchard Walk</h3>
               <p className="text-sm text-gray-700 font-light leading-relaxed">
                 Arrive at Whispering Pines by early afternoon. Settle into your cedar balcony room and take in the 180° view of Nanda Devi. Take a stroll through the peach and apricot orchards (0.5 km) and end the evening with hot Kumaoni comfort food beside an open cedar wood bonfire.
               </p>
@@ -3397,7 +3258,7 @@ export const BLOG_POSTS: BlogPostData[] = [
               </div>
               <h3 className="text-base font-bold text-[#0E2C21] mb-1">Morning Darshan at Neem Karoli Baba Ashram</h3>
               <p className="text-sm text-gray-700 font-light leading-relaxed">
-                Depart at 7:15 AM for the 22 km drive to Kainchi Dham for serene morning darshan. Spend undisturbed time by the temple riverside, collect prasad, and return to the resort by afternoon to relax on the lawns with high-speed Wi-Fi and fresh valley air.
+                Depart at 7:15 AM for the 22 km drive to Kainchi Dham for quiet morning darshan. Spend unhurried time by the temple riverside, collect prasad, and return to the resort by afternoon to relax on the lawns with 150 Mbps Wi-Fi and fresh valley air.
               </p>
             </div>
 
@@ -3413,24 +3274,24 @@ export const BLOG_POSTS: BlogPostData[] = [
           </div>
 
           {/* Packing Guide */}
-          <div className="mt-6 bg-white rounded-sm border border-[#EAE8E3] p-6 shadow-sm">
-            <h3 className="text-base font-bold text-[#0E2C21] mb-3">🎒 Essential Packing for the Ramgarh Ridge</h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs sm:text-sm text-gray-700">
-              <div className="p-3 bg-[#FAF9F6] rounded-sm border border-[#EAE8E3]/60">
-                <span className="font-bold text-[#0E2C21] block mb-1">1. Evening Warm Layer</span>
-                <span className="font-light text-gray-600">At 1,780m, temperatures drop quickly at dusk. Carry a fleece or light jacket year-round.</span>
+          <div className="mt-6 border-y border-[#0E2C21]/15 py-6">
+            <h3 className="text-lg font-medium font-display text-[#0E2C21] mb-3">Essential Packing for the Ramgarh Ridge</h3>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs sm:text-sm text-[#2C3531]">
+              <div className="border-l-2 border-[#0E2C21]/20 pl-3.5">
+                <span className="font-semibold text-[#0E2C21] block mb-0.5">1. Evening Warm Layer</span>
+                <span className="text-[#2C3531]/80">At 1,780 m, temperatures drop quickly at dusk. Carry a fleece or light jacket year-round.</span>
               </div>
-              <div className="p-3 bg-[#FAF9F6] rounded-sm border border-[#EAE8E3]/60">
-                <span className="font-bold text-[#0E2C21] block mb-1">2. Grippy Footwear</span>
-                <span className="font-light text-gray-600">The 1.5 km Bhalu Gaad waterfall path crosses river rocks. Trail sneakers prevent slips.</span>
+              <div className="border-l-2 border-[#0E2C21]/20 pl-3.5">
+                <span className="font-semibold text-[#0E2C21] block mb-0.5">2. Grippy Footwear</span>
+                <span className="text-[#2C3531]/80">The 1.5 km Bhalu Gaad waterfall path crosses river rocks. Trail sneakers prevent slips.</span>
               </div>
-              <div className="p-3 bg-[#FAF9F6] rounded-sm border border-[#EAE8E3]/60">
-                <span className="font-bold text-[#0E2C21] block mb-1">3. Modest Ashram Attire</span>
-                <span className="font-light text-gray-600">Kainchi Dham maintains traditional sanctity. Covered shoulders and knees are required.</span>
+              <div className="border-l-2 border-[#0E2C21]/20 pl-3.5">
+                <span className="font-semibold text-[#0E2C21] block mb-0.5">3. Modest Ashram Attire</span>
+                <span className="text-[#2C3531]/80">Kainchi Dham maintains traditional sanctity. Covered shoulders and knees are required.</span>
               </div>
-              <div className="p-3 bg-[#FAF9F6] rounded-sm border border-[#EAE8E3]/60">
-                <span className="font-bold text-[#0E2C21] block mb-1">4. Polarized Sunglasses</span>
-                <span className="font-light text-gray-600">High-altitude sunlight reflecting off Nanda Devi snow peaks can be bright.</span>
+              <div className="border-l-2 border-[#0E2C21]/20 pl-3.5">
+                <span className="font-semibold text-[#0E2C21] block mb-0.5">4. Polarized Sunglasses</span>
+                <span className="text-[#2C3531]/80">High-altitude sunlight reflecting off Nanda Devi snow peaks can be bright.</span>
               </div>
             </div>
           </div>
@@ -3438,50 +3299,55 @@ export const BLOG_POSTS: BlogPostData[] = [
 
         {/* Consolidated Section: 2026 Transparent Room Tariffs */}
         <section id="tariffs" className="mb-8">
-          <h2 className="text-2xl font-bold text-[#0E2C21] mt-8 mb-4">2026 Direct Room Tariffs & Direct-Only Perks</h2>
-          <p className="text-gray-700 leading-relaxed font-light mb-4">
-            Booking directly via WhatsApp (+91-7505029696) saves up to 20% over MakeMyTrip, Goibibo, and Booking.com with zero hidden platform commissions:
+          <h2 className="text-2xl font-medium font-display text-[#0E2C21] mt-8 mb-4">2026 Direct Room Tariffs &amp; Direct-Only Perks</h2>
+          <p className="text-[#2C3531] leading-relaxed mb-4">
+            Booking directly via WhatsApp (+91-7505029696) saves up to 20% over MakeMyTrip, Goibibo, and Booking.com with zero platform commission markup (rates are ex-GST and dynamic by season):
           </p>
-          <div className="overflow-x-auto rounded-sm border border-[#EAE8E3] mb-6">
-            <table className="w-full text-left text-xs sm:text-sm">
-              <thead className="bg-[#0E2C21] text-white">
+          <div className="overflow-x-auto border border-[#0E2C21]/15 mb-6">
+            <table className="w-full text-left text-xs sm:text-sm tabular-nums">
+              <thead className="bg-[#0E2C21] text-[#FAF9F6]">
                 <tr>
                   <th className="p-3 font-semibold">Room Category</th>
-                  <th className="p-3 font-semibold">Per Night incl. Breakfast (Direct)</th>
+                  <th className="p-3 font-semibold">CP (Breakfast)</th>
+                  <th className="p-3 font-semibold">MAP (Breakfast + Dinner)</th>
                   <th className="p-3 font-semibold">Key Highlights</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-[#EAE8E3]">
+              <tbody className="divide-y divide-[#0E2C21]/12">
                 <tr>
-                  <td className="p-3 font-bold text-[#0E2C21]">Executive Cedar Suite</td>
-                  <td className="p-3">₹ 3,999</td>
-                  <td className="p-3 text-gray-600 font-light">Cedar pine finish, valley view, high-speed Wi-Fi</td>
+                  <td className="p-3 font-semibold text-[#0E2C21]">Deluxe Rooms with Himalayan View</td>
+                  <td className="p-3">₹3,500</td>
+                  <td className="p-3">₹4,000</td>
+                  <td className="p-3 text-[#2C3531]/80">King bed facing snow line, radiator heating, 24/7 hot water</td>
                 </tr>
-                <tr className="bg-yellow-50/50">
-                  <td className="p-3 font-bold text-[#0E2C21]">Family Twin Room</td>
-                  <td className="p-3">₹ 4,999</td>
-                  <td className="p-3 text-gray-600 font-light">Step-free ground floor orchard access (senior- & pet-friendly)</td>
+                <tr className="bg-[#FAF9F6]">
+                  <td className="p-3 font-semibold text-[#0E2C21]">Premium room with Himalayan view</td>
+                  <td className="p-3">₹5,500</td>
+                  <td className="p-3">₹6,500</td>
+                  <td className="p-3 text-[#2C3531]/80">Cedar-panelled walls, heated queen room, 180° snow view</td>
                 </tr>
                 <tr>
-                  <td className="p-3 font-bold text-[#0E2C21]">Deluxe Skylight Suite</td>
-                  <td className="p-3">₹ 6,499</td>
-                  <td className="p-3 text-gray-600 font-light">Glass roof attic star-gazing, private deck & radiator</td>
+                  <td className="p-3 font-semibold text-[#0E2C21]">Cottage Room With Himalayan View</td>
+                  <td className="p-3">₹7,500</td>
+                  <td className="p-3">₹8,500</td>
+                  <td className="p-3 text-[#2C3531]/80">Private garden sit-out, king bed, pet-friendly (₹0 fee)</td>
                 </tr>
-                <tr className="bg-[#0E2C21]/10 font-bold">
-                  <td className="p-3 text-[#0E2C21]">Private Villa (Entire 3-BHK Estate)</td>
-                  <td className="p-3">₹ 15,999 (sleeps up to 10)</td>
-                  <td className="p-3 text-emerald-800">Stone fireplace, private orchard yard, BBQ & full resort service</td>
+                <tr className="bg-[#FAF9F6]">
+                  <td className="p-3 font-semibold text-[#0E2C21]">Family Twin-Bed Room With Himalayan View</td>
+                  <td className="p-3">₹10,000</td>
+                  <td className="p-3">₹12,000</td>
+                  <td className="p-3 text-[#2C3531]/80">Twin king beds (sleeps 4), valley balcony facing Nanda Devi</td>
                 </tr>
               </tbody>
             </table>
           </div>
-          <div className="bg-[#FAF9F6] p-4 rounded-sm border border-[#EAE8E3] flex flex-col sm:flex-row items-center justify-between gap-3">
-            <p className="text-sm text-gray-700 font-light">Rates change with the season. Check these rates for your dates.</p>
-            <a href="https://wa.me/917505029696?text=Hi%2C%20I%20saw%20your%20Mukteshwar%20resort%20guide.%20Dates%3A%20___%2C%20guests%3A%20___" target="_blank" rel="noopener noreferrer" className="shrink-0 px-5 py-2.5 bg-[#0E2C21] text-white font-bold text-xs rounded-sm hover:bg-[#1a4535] transition-colors">Check these rates for your dates</a>
+          <div className="bg-[#FAF9F6] p-4 border border-[#0E2C21]/12 flex flex-col sm:flex-row items-center justify-between gap-3">
+            <p className="text-sm text-[#2C3531]">Rates change with the season. Check current rates for your dates.</p>
+            <a href="https://wa.me/917505029696?text=Hi%2C%20I%20saw%20your%20Mukteshwar%20resort%20guide.%20Dates%3A%20___%2C%20guests%3A%20___" target="_blank" rel="noopener noreferrer" className="shrink-0 px-5 py-2.5 bg-[#0E2C21] text-[#FAF9F6] font-semibold text-xs uppercase tracking-[0.08em] rounded-[2px] hover:bg-[#7A6038] transition-colors">Check rates on WhatsApp</a>
           </div>
-          <div className="bg-[#FAF9F6] p-4 rounded-sm border border-[#EAE8E3] text-xs text-gray-600 font-light leading-relaxed">
-            ⚡ <strong>100% Power & Connectivity Guarantee:</strong> Dual silent power backup generators guarantee 24/7 electricity uptime, hot water, and continuous 150 Mbps fiber Wi-Fi throughout your stay. Planning a year-end trip? Review our verified <a href="/blog/new-year-packages-near-delhi/" className="text-[#0E2C21] font-semibold underline">festive rates and dates</a> with MAP meals and bonfire inclusions.
-          </div>
+          <p className="text-xs text-[#2C3531]/80 leading-relaxed mt-3">
+            <strong>Power &amp; Connectivity:</strong> Dual silent generators back up 24/7 electricity, hot water, and 150 Mbps fiber Wi-Fi across the estate. Planning a December trip? Check our <a href="/blog/new-year-packages-near-delhi/" className="text-[#7A6038] font-semibold underline">Christmas and New Year dates &amp; rates</a>.
+          </p>
         </section>
 
         {/* Section 6 */}
@@ -3521,37 +3387,30 @@ export const BLOG_POSTS: BlogPostData[] = [
         </section>
 
         {/* Section 7 */}
-        <h2 className="text-2xl font-bold text-[#0E2C21] mt-8 mb-4">How to Reach Whispering Pines near Mukteshwar</h2>
-        <div className="space-y-4">
-          <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
-            <h3 className="font-bold text-[#0E2C21] text-base mb-1">🚗 By Road from Delhi/NCR</h3>
-            <p className="text-sm text-gray-600 font-light leading-relaxed">
-              NH9 via Moradabad → Rampur → Haldwani → Bhowali → Ramgarh → Malla Ramgarh<br />
-              Total distance: approximately 340 km | Drive time: 6.5–7.5 hours<br />
-              Gurugram via NH48: Same route from Haldwani onwards.<br />
-              Noida and Faridabad: NH9 via Hapur and Moradabad.
+        <h2 className="text-2xl font-medium font-display text-[#0E2C21] mt-8 mb-4">How to Reach Whispering Pines near Mukteshwar</h2>
+        <div className="divide-y divide-[#0E2C21]/12 border-y border-[#0E2C21]/15 tabular-nums">
+          <div className="py-4">
+            <h3 className="font-semibold text-[#0E2C21] text-base mb-1">By Road from Delhi NCR</h3>
+            <p className="text-sm text-[#2C3531] leading-relaxed">
+              NH9 via Moradabad → Rampur → Haldwani → Bhowali → Ramgarh → Malla Ramgarh. Total distance: ~340 km (6.5–7.5 hours). Gurugram joins via NH48; Noida and Faridabad take NH9 via Hapur and Moradabad.
             </p>
           </div>
-          <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
-            <h3 className="font-bold text-[#0E2C21] text-base mb-1">🚆 By Train</h3>
-            <p className="text-sm text-gray-600 font-light leading-relaxed">
-              Nearest railhead: Kathgodam Station, approximately 43 km (~1.5 hours) from the resort.<br />
-              Key trains from Delhi: Ranikhet Express (overnight), Kathgodam Shatabdi (morning).<br />
-              Resort cab pickup from Kathgodam available on prior WhatsApp booking.
+          <div className="py-4">
+            <h3 className="font-semibold text-[#0E2C21] text-base mb-1">By Train</h3>
+            <p className="text-sm text-[#2C3531] leading-relaxed">
+              Nearest railhead: Kathgodam Station, 43 km (~1.5 hours) from the resort. Key trains from Delhi: Ranikhet Express (overnight) and Kathgodam Shatabdi (morning). Resort cab pickup available on prior WhatsApp request.
             </p>
           </div>
-          <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
-            <h3 className="font-bold text-[#0E2C21] text-base mb-1">✈️ By Air</h3>
-            <p className="text-sm text-gray-600 font-light leading-relaxed">
-              Nearest airport: Pantnagar Airport, approximately 76 km (~2.5 hours) from the resort.<br />
-              Connections from Delhi, Mumbai, and Bengaluru.<br />
-              Resort cab pickup from Pantnagar available on prior booking.
+          <div className="py-4">
+            <h3 className="font-semibold text-[#0E2C21] text-base mb-1">By Air</h3>
+            <p className="text-sm text-[#2C3531] leading-relaxed">
+              Nearest airport: Pantnagar Airport (PGH), 76 km (~2.5 hours) from the resort, with connections from Delhi. Resort cab pickup available on prior booking.
             </p>
           </div>
         </div>
-        <div className="bg-yellow-50 p-4 rounded-sm border border-[#8A6F4A]/30 text-xs text-gray-700">
-          📍 <strong>Address:</strong> Malla Ramgarh, Bhowali-Ramgarh-Mukteshwar Rd, Mukteshwar, Nainital, Uttarakhand 263137 (<a href="/contact-whispering-pines-resort-mukteshwar/" className="text-[#0E2C21] font-semibold underline">View Google Maps Location</a>)
-        </div>
+        <p className="text-xs text-[#2C3531] mt-3">
+          <strong>Address:</strong> Malla Ramgarh, Bhowali-Ramgarh-Mukteshwar Rd, Mukteshwar, Nainital, Uttarakhand 263137 (<a href="https://maps.google.com/?cid=8386667112972057918" target="_blank" rel="noopener noreferrer" className="text-[#7A6038] font-semibold underline">Google Maps</a> · <a href="/contact-whispering-pines-resort-mukteshwar/" className="text-[#7A6038] font-semibold underline">Contact &amp; Directions</a>)
+        </p>
 
         {/* Section 8 */}
         <h2 className="text-2xl font-bold text-[#0E2C21] mt-8 mb-4">Direct Booking: Up to 20% Off Direct</h2>
@@ -3590,87 +3449,41 @@ export const BLOG_POSTS: BlogPostData[] = [
             <h3 className="font-bold text-[#0E2C21] text-base mb-1">Where should I stay for a great resort experience in Mukteshwar?</h3>
             <p className="text-sm text-gray-600 font-light leading-relaxed">It depends on your trip. Mukteshwar town is closest to the temple, Dhanachuli and Sitla are quieter, and Malla Ramgarh has fruit orchards and wide Himalayan views. Whispering Pines is in Malla Ramgarh, 25 km (about 45 minutes) from Mukteshwar Dham.</p>
           </div>
-          <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
-            <h3 className="font-bold text-[#0E2C21] text-base mb-1">Which resort in Mukteshwar, Uttarakhand is good for families?</h3>
-            <p className="text-sm text-gray-600 font-light leading-relaxed">For a large family or a group of friends, the 3-BHK Private Villa at Whispering Pines sleeps up to 10 and has its own lawn. Ground-floor Family Twin Rooms have step-free lawn access for older guests.</p>
+          <div className="py-5">
+            <h3 className="font-semibold text-[#0E2C21] text-base mb-1">Which resort in Mukteshwar, Uttarakhand is good for families?</h3>
+            <p className="text-sm text-[#2C3531] leading-relaxed">Whispering Pines offers Family Twin-Bed Rooms With Himalayan View (twin king beds and a valley balcony sleeping 4 together) plus Cottage Rooms With Himalayan View for step-free garden access, alongside enclosed lawns and a kids play area.</p>
           </div>
-          <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
-            <h3 className="font-bold text-[#0E2C21] text-base mb-1">Is Whispering Pines in Mukteshwar or Ramgarh?</h3>
-            <p className="text-sm text-gray-600 font-light leading-relaxed">It&apos;s in Malla Ramgarh, on the Bhowali-Ramgarh-Mukteshwar Road, 25 km (about 45 minutes) from Mukteshwar Dham. Its postal address is Mukteshwar, Nainital 263137.</p>
+          <div className="py-5">
+            <h3 className="font-semibold text-[#0E2C21] text-base mb-1">Is Whispering Pines in Mukteshwar or Ramgarh?</h3>
+            <p className="text-sm text-[#2C3531] leading-relaxed">It&apos;s in Malla Ramgarh, on the Bhowali-Ramgarh-Mukteshwar Road, 25 km (about 45 minutes) from Mukteshwar Dham. Its postal address is Mukteshwar, Nainital 263137.</p>
           </div>
-          <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
-            <h3 className="font-bold text-[#0E2C21] text-base mb-1">Is Garhmukteshwar the same as Mukteshwar?</h3>
-            <p className="text-sm text-gray-600 font-light leading-relaxed">No. Garhmukteshwar is a town on the Ganga in Uttar Pradesh. Mukteshwar is a hill station in Nainital district, Uttarakhand. This guide covers Mukteshwar in Uttarakhand.</p>
+          <div className="py-5">
+            <h3 className="font-semibold text-[#0E2C21] text-base mb-1">Is Garhmukteshwar the same as Mukteshwar?</h3>
+            <p className="text-sm text-[#2C3531] leading-relaxed">No. Garhmukteshwar is a town on the Ganga in Uttar Pradesh. Mukteshwar is a hill station in Nainital district, Uttarakhand. This guide covers Mukteshwar in Uttarakhand.</p>
           </div>
-          <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
-            <h3 className="font-bold text-[#0E2C21] text-base mb-1">Is there a pet-friendly resort near Mukteshwar?</h3>
-            <p className="text-sm text-gray-600 font-light leading-relaxed">Yes. Whispering Pines is fully pet-friendly, with enclosed orchard lawns where dogs can run and no pet fee.</p>
+          <div className="py-5">
+            <h3 className="font-semibold text-[#0E2C21] text-base mb-1">Is there a pet-friendly resort near Mukteshwar?</h3>
+            <p className="text-sm text-[#2C3531] leading-relaxed">Yes. Whispering Pines is fully pet-friendly, with enclosed orchard lawns where dogs can run and no pet fee.</p>
           </div>
-          <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
-            <h3 className="font-bold text-[#0E2C21] text-base mb-1">How do I get the best price at Whispering Pines?</h3>
-            <p className="text-sm text-gray-600 font-light leading-relaxed">Book directly on WhatsApp or by phone. You get up to 20% off and perks you only get by booking with us: priority for Nanda Devi view rooms and flexible check-in and check-out on request.</p>
-          </div>
-        </div>
-
-        {/* Pillar & Cluster SEO Internal Link Matrix */}
-        <div className="bg-[#FAF9F6] p-6 rounded-sm border border-[#EAE8E3] space-y-4 my-8">
-          <h4 className="text-sm font-bold text-[#0E2C21] uppercase tracking-wider">Explore Whispering Pines Resort (Pillar Pages & Key Guides)</h4>
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 text-xs">
-            <a href="/" className="p-3 bg-white rounded-sm border border-[#EAE8E3] text-[#0E2C21] font-bold hover:border-[#8A6F4A] transition-colors shadow-sm">
-              🏡 Whispering Pines Home Page (Main Pillar)
-            </a>
-            <a href="/about-whispering-pines-resort-ramgarh/" className="p-3 bg-white rounded-sm border border-[#EAE8E3] text-[#0E2C21] font-semibold hover:border-[#8A6F4A] transition-colors shadow-sm">
-              🌲 About Resort & Ramgarh Ridge
-            </a>
-            <a href="/suites-cottages-ramgarh-resort/" className="p-3 bg-white rounded-sm border border-[#EAE8E3] text-[#0E2C21] font-semibold hover:border-[#8A6F4A] transition-colors shadow-sm">
-              🛏️ Rooms, Suites & Cottages
-            </a>
-            <a href="/private-villas-near-nainital/" className="p-3 bg-white rounded-sm border border-[#EAE8E3] text-[#0E2C21] font-semibold hover:border-[#8A6F4A] transition-colors shadow-sm">
-              🏡 3-BHK Private Villa Estate
-            </a>
-            <a href="/resort-amenities-mukteshwar/" className="p-3 bg-white rounded-sm border border-[#EAE8E3] text-[#0E2C21] font-semibold hover:border-[#8A6F4A] transition-colors shadow-sm">
-              🌲 Resort Amenities &amp; Orchards
-            </a>
-            <a href="/things-to-do-near-mukteshwar/" className="p-3 bg-white rounded-sm border border-[#EAE8E3] text-[#0E2C21] font-semibold hover:border-[#8A6F4A] transition-colors shadow-sm">
-              ⛰️ Mukteshwar Sightseeing Guide
-            </a>
-            <a href="/blog/best-resort-to-stay-near-mukteshwar/" className="p-3 bg-white rounded-sm border border-[#EAE8E3] text-[#0E2C21] font-semibold hover:border-[#8A6F4A] transition-colors shadow-sm">
-              📖 Resort Near Mukteshwar Guide
-            </a>
-            <a href="/blog/best-hotels-for-couples-in-mukteshwar/" className="p-3 bg-white rounded-sm border border-[#EAE8E3] text-[#0E2C21] font-semibold hover:border-[#8A6F4A] transition-colors shadow-sm">
-              💑 Best Hotels for Couples in Mukteshwar
-            </a>
-            <a href="/blog/resort-near-nainital/" className="p-3 bg-white rounded-sm border border-[#EAE8E3] text-[#0E2C21] font-semibold hover:border-[#8A6F4A] transition-colors shadow-sm">
-              📖 Resort Near Nainital Guide
-            </a>
-            <a href="/blog/resort-stay-near-kainchi-dham/" className="p-3 bg-white rounded-sm border border-[#EAE8E3] text-[#0E2C21] font-semibold hover:border-[#8A6F4A] transition-colors shadow-sm">
-              🙏 Kainchi Dham Ashram Guide
-            </a>
+          <div className="py-5">
+            <h3 className="font-semibold text-[#0E2C21] text-base mb-1">How do I get the best price at Whispering Pines?</h3>
+            <p className="text-sm text-[#2C3531] leading-relaxed">Book directly on WhatsApp or by phone. You get up to 20% off and perks you only get by booking with us: priority for Nanda Devi view rooms and flexible check-in and check-out on request.</p>
           </div>
         </div>
 
-        {/* Reserve Your Stay CTA */}
-        <div className="bg-[#0E2C21] text-white p-8 rounded-sm text-center space-y-4 my-8 shadow-md border border-[#B0966D]/30">
-          <h3 className="text-2xl font-bold text-white">Reserve Your Stay at Whispering Pines near Mukteshwar</h3>
-          <p className="text-sm text-gray-300 max-w-xl mx-auto">
-            Whether you are planning a peaceful family holiday with senior citizens, a romantic Himalayan retreat, a spiritual trip to Kainchi Dham and Mukteshwar Dham, an extended workcation in the pine forests, or a mountain escape with your dog: Whispering Pines Resort by Casa De Bello is the one address near Mukteshwar that delivers all of it without compromise.
-          </p>
-          <p className="text-sm text-gray-300 max-w-xl mx-auto">
-            25 premium rooms, a private villa sleeping 10 with full resort services, 150 Mbps fiber Wi-Fi, stone fireplace rooms, private apple and peach orchards, Kumaoni farm-to-table dining, bonfire evenings, and 180° Nanda Devi Himalayan views, all on the Bhowali-Ramgarh-Mukteshwar Road, 25 km from Mukteshwar Dham.
-          </p>
-          <div className="text-xs text-gray-400 leading-relaxed pt-2">
-            <strong>Whispering Pines Resort by Casa De Bello</strong><br />
-            Malla Ramgarh, Bhowali-Ramgarh-Mukteshwar Rd, Mukteshwar, Nainital, Uttarakhand 263137<br />
-            📞 +91-7505029696 | ✉️ booking@whisperingpinesresort.in | 🌐 whisperingpinesresort.in
+        {/* Clean Pillar Internal Links */}
+        <div className="border-t border-[#0E2C21]/15 pt-6 space-y-3 my-8">
+          <h4 className="text-xs font-bold text-[#7A6038] uppercase tracking-[0.12em]">Explore Whispering Pines</h4>
+          <div className="flex flex-wrap gap-x-6 gap-y-2 text-xs font-semibold text-[#0E2C21]">
+            <a href="/" className="underline underline-offset-4 hover:text-[#7A6038]">Home</a>
+            <a href="/book-now/" className="underline underline-offset-4 hover:text-[#7A6038]">Direct Booking &amp; Rates</a>
+            <a href="/suites-cottages-ramgarh-resort/" className="underline underline-offset-4 hover:text-[#7A6038]">Room Categories</a>
+            <a href="/resort-amenities-mukteshwar/" className="underline underline-offset-4 hover:text-[#7A6038]">Amenities &amp; Orchards</a>
+            <a href="/things-to-do-near-mukteshwar/" className="underline underline-offset-4 hover:text-[#7A6038]">Mukteshwar Sightseeing</a>
+            <a href="/blog/best-hotels-for-couples-in-mukteshwar/" className="underline underline-offset-4 hover:text-[#7A6038]">Couples Hotels Guide</a>
+            <a href="/blog/resort-near-nainital/" className="underline underline-offset-4 hover:text-[#7A6038]">Resort Near Nainital</a>
+            <a href="/blog/resort-stay-near-kainchi-dham/" className="underline underline-offset-4 hover:text-[#7A6038]">Kainchi Dham Guide</a>
           </div>
-          <a 
-            href="https://wa.me/917505029696?text=Hi!%20I'm%20interested%20in%20booking%20Whispering%20Pines%20Resort%20near%20Mukteshwar." 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            className="inline-block px-8 py-3.5 bg-[#B0966D] text-[#0E2C21] font-bold text-sm rounded-sm hover:bg-yellow-400 transition-all shadow-md transform"
-          >
-            WhatsApp +91-7505029696 | Up to 20% Off · Direct-Only Perks
-          </a>
         </div>
       </div>
     )

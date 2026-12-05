@@ -6,207 +6,131 @@ interface Props {
 }
 
 const {
-  title = "Book Direct vs Third-Party Travel Portals",
-  subtitle = "Skip third-party OTA commissions. When you book directly with Whispering Pines Resort by Casa De Bello, you get up to 20% off, priority 180° Nanda Devi view rooms, and personal host hospitality.",
+  title = "Booking Direct vs Third-Party Portals",
+  subtitle = "Booking sites add commission to the base room rate. Dealing with the Malla Ramgarh front desk directly saves up to 20% with priority Himalayan-view room allocation.",
   className = ""
 } = Astro.props;
 
 const comparisonRows = [
   {
-    feature: "Room & Villa Tariff",
-    direct: "Up to 20% Lower Tariff (Zero Middleman Markup)",
-    ota: "Inflated Base Tariffs (+18%–25% Commission Markup + Taxes)",
-    advantage: "Direct savings of ₹700 to ₹3,500 per night",
+    feature: "Room Tariff",
+    direct: "Up to 20% off direct (zero OTA markup)",
+    ota: "Base tariff plus 18%–25% portal commission and convenience fees",
+    advantage: "Direct rate from ₹3,500 CP (ex-GST)",
   },
   {
-    feature: "Peak View Allocation",
-    direct: "Priority 180° Nanda Devi & Trishul Balcony Room",
-    ota: "Standard Unassigned Room (Subject to Arrival Availability)",
-    advantage: "Priority 180° Nanda Devi view room",
+    feature: "Himalayan View Allocation",
+    direct: "Priority 180° Nanda Devi & Trishul balcony room allocation",
+    ota: "Standard unassigned allocation at check-in",
+    advantage: "Better room placement on busy weekends",
   },
   {
-    feature: "Pet Policy & Fees",
-    direct: "100% Pet-Friendly with ₹0 Pet Fee + Orchard Access",
-    ota: "Strict Portal Restrictions & Hidden ₹1,000+ Surcharges",
-    advantage: "Zero hassle traveling with furry family members",
+    feature: "Pet Policy",
+    direct: "Pet-friendly stay with ₹0 pet fee and enclosed orchard lawns",
+    ota: "Portal pet filters often add ₹1,000+ surcharges or restrictions",
+    advantage: "Bring your dog at zero extra charge",
   },
   {
-    feature: "Check-in / Check-out",
-    direct: "Priority Early Check-in (10:00 AM, subject to availability) & Late Checkout",
-    ota: "Rigid 1:00 PM Check-in / 11:00 AM Checkout Window",
-    advantage: "Travel stress reduction on mountain drives",
+    feature: "Check-in & Check-out",
+    direct: "Flexible early check-in from 10:00 AM when available",
+    ota: "Strict 1:00 PM check-in and 11:00 AM check-out",
+    advantage: "Easier timing after an early Delhi NCR drive",
   },
   {
-    feature: "Host & Local Concierge",
-    direct: "Direct WhatsApp with Gaurav Pandey & On-site Team",
-    ota: "Automated IVR / 45-minute Aggregator Call Center",
-    advantage: "Instant itinerary advice, Kainchi Dham darshan timing",
+    feature: "Local Coordination",
+    direct: "Direct WhatsApp with Gaurav Pandey and the on-site team",
+    ota: "Automated call centre with no local road or darshan visibility",
+    advantage: "Live Kainchi Dham timing and cab advice",
   },
 ];
 ---
 
-<div class={`w-full max-w-6xl mx-auto my-8 ${className}`}>
-  <div class="bg-white rounded-sm border border-[#EAE8E3] shadow-[0_4px_24px_rgba(14,44,33,0.06)] overflow-hidden transition-all duration-300 hover:shadow-[0_8px_32px_rgba(14,44,33,0.1)]">
-    
-    <!-- Header Section -->
-    <div class="bg-gradient-to-br from-[#0E2C21] via-[#133A2B] to-[#0E2C21] p-6 sm:p-8 md:p-10 text-white relative overflow-hidden">
-      <div class="absolute -top-24 -right-24 w-72 h-72 bg-[#B0966D]/15 rounded-full blur-3xl pointer-events-none" aria-hidden="true"></div>
-      
-      <div class="relative z-10 text-center max-w-2xl mx-auto space-y-3">
-        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full text-xs font-sans font-semibold uppercase tracking-wider bg-[#B0966D]/20 text-[#C4A77D] border border-[#8A6F4A]/40 backdrop-blur-sm">
-          ✦ Direct Guest Privilege
-        </span>
-        <h3 class="font-display text-2xl sm:text-3xl md:text-4xl font-bold text-[#FAF9F6] tracking-tight leading-snug">
-          {title}
-        </h3>
-        <p class="text-sm sm:text-base text-gray-200 font-sans font-light leading-relaxed">
-          {subtitle}
-        </p>
-      </div>
-    </div>
-
-    <!-- Comparison Table (Desktop & Tablet) -->
-    <div class="hidden md:block overflow-x-auto">
-      <table class="w-full text-left border-collapse">
-        <thead>
-          <tr class="border-b border-[#EAE8E3] text-xs lg:text-sm">
-            <th class="py-4 px-5 font-display font-semibold text-[#0E2C21] w-[20%] bg-[#FAF9F6]/60">
-              Comparison Feature
-            </th>
-            <th class="py-4 px-5 font-display font-bold text-white bg-[#0E2C21] w-[28%] relative shadow-sm">
-              <div class="flex items-center justify-between gap-2">
-                <span>Direct Booking (Phone / WhatsApp)</span>
-                <span class="text-[10px] font-sans uppercase bg-[#B0966D] text-[#0E2C21] px-2 py-0.5 rounded-full font-bold shrink-0">
-                  Direct Rate
-                </span>
-              </div>
-            </th>
-            <th class="py-4 px-5 font-display font-semibold text-gray-600 w-[27%] bg-[#FAF9F6]/40">
-              3rd-Party OTAs (MakeMyTrip / Goibibo / Booking.com)
-            </th>
-            <th class="py-4 px-5 font-display font-semibold text-[#0E2C21] w-[25%] bg-[#FAF9F6]/60">
-              Direct Customer Advantage
-            </th>
-          </tr>
-        </thead>
-        <tbody class="divide-y divide-[#EAE8E3] text-xs lg:text-sm">
-          {comparisonRows.map((row) => (
-            <tr class="hover:bg-[#FAF9F6]/40 transition-colors">
-              <td class="py-4 px-5 align-top">
-                <span class="font-semibold text-[#0E2C21] block text-sm lg:text-base font-display">
-                  {row.feature}
-                </span>
-              </td>
-              <td class="py-4 px-5 align-top bg-[#0E2C21]/[0.03] border-x border-[#0E2C21]/10">
-                <div class="flex items-start gap-2">
-                  <div class="w-5 h-5 rounded-full bg-[#0E2C21]/10 text-[#0E2C21] flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">
-                    ✓
-                  </div>
-                  <span class="font-bold text-[#0E2C21] block leading-snug">
-                    {row.direct}
-                  </span>
-                </div>
-              </td>
-              <td class="py-4 px-5 align-top text-gray-600 bg-white">
-                <div class="flex items-start gap-2">
-                  <div class="w-5 h-5 rounded-full bg-red-100 text-red-600 flex items-center justify-center shrink-0 mt-0.5 font-bold text-xs">
-                    ✕
-                  </div>
-                  <span class="font-medium text-gray-700 block leading-snug">
-                    {row.ota}
-                  </span>
-                </div>
-              </td>
-              <td class="py-4 px-5 align-top text-[#2C3531] bg-[#FAF9F6]/30">
-                <span class="font-medium leading-snug block">
-                  {row.advantage}
-                </span>
-              </td>
-            </tr>
-          ))}
-        </tbody>
-      </table>
-    </div>
-
-    <!-- Comparison Cards (Mobile-First View) -->
-    <div class="md:hidden divide-y divide-[#EAE8E3]">
-      {comparisonRows.map((row) => (
-        <div class="p-5 space-y-3">
-          <div class="font-display font-bold text-base text-[#0E2C21] flex items-center gap-2">
-            <span class="w-2 h-2 rounded-full bg-[#B0966D]"></span>
-            <span>{row.feature}</span>
-          </div>
-
-          <!-- Direct Advantage Card -->
-          <div class="bg-[#0E2C21]/5 border border-[#0E2C21]/15 rounded-sm p-4 relative overflow-hidden">
-            <div class="flex items-center justify-between gap-2 mb-2">
-              <span class="text-[11px] font-sans font-bold uppercase tracking-wider text-[#0E2C21] flex items-center gap-1.5">
-                <span class="text-[#0E2C21]">✓</span> Direct Booking
-              </span>
-              <span class="text-[9px] font-sans font-bold uppercase bg-[#B0966D] text-[#0E2C21] px-2 py-0.5 rounded-full">
-                Save Up to 20%
-              </span>
-            </div>
-            <p class="font-bold text-sm text-[#0E2C21] leading-snug">
-              {row.direct}
-            </p>
-            <p class="text-xs text-[#7A6038] font-medium mt-1.5">
-              Advantage: {row.advantage}
-            </p>
-          </div>
-
-          <!-- OTA Drawback Card -->
-          <div class="bg-gray-50 border border-gray-200/80 rounded-sm p-4">
-            <div class="flex items-center justify-between gap-2 mb-2">
-              <span class="text-[11px] font-sans font-semibold uppercase tracking-wider text-gray-500 flex items-center gap-1.5">
-                <span class="text-red-500 font-bold">✕</span> 3rd-Party OTAs
-              </span>
-            </div>
-            <p class="font-medium text-sm text-gray-700 leading-snug">
-              {row.ota}
-            </p>
-          </div>
-        </div>
-      ))}
-    </div>
-
-    <!-- Dual Conversion Action Bar Below Table -->
-    <div class="bg-[#FAF9F6] border-t border-[#EAE8E3] p-5 sm:p-7 md:p-8">
-      <div class="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 max-w-2xl mx-auto">
-        <!-- Button 1: WhatsApp Direct Booking -->
-        <a
-          href="https://wa.me/917505029696"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="w-full sm:w-auto flex-1 inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-[#25D366] hover:bg-[#1EBE5D] text-white font-sans font-bold text-sm sm:text-base rounded-full shadow-[0_8px_24px_rgba(37,211,102,0.35)] transition-all duration-300 transform hover:-translate-y-0.5 active:translate-y-0"
-          title="Message Gaurav Pandey & reservations desk on WhatsApp"
-        >
-          <svg class="w-5 h-5 shrink-0 fill-current text-white" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
-            <path d="M12 0C5.373 0 0 5.373 0 12c0 2.116.554 4.1 1.523 5.823L0 24l6.344-1.498A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.792 9.792 0 01-5.002-1.374l-.359-.213-3.765.889.953-3.676-.234-.376A9.794 9.794 0 012.182 12C2.182 6.574 6.574 2.182 12 2.182S21.818 6.574 21.818 12 17.426 21.818 12 21.818z"/>
-          </svg>
-          <span>WhatsApp</span>
-        </a>
-
-        <!-- Button 2: Direct Availability via WhatsApp -->
-        <a
-          href="https://wa.me/917505029696?text=Hi%20Whispering%20Pines%20Resort%21%20I%20would%20like%20to%20check%20availability%20and%20claim%20the%20up%20to%2020%25%20direct%20booking%20discount."
-          target="_blank"
-          rel="noopener noreferrer"
-          class="w-full sm:w-auto flex-1 inline-flex items-center justify-center gap-2 px-6 py-3.5 bg-[#0E2C21] hover:bg-[#193F30] text-[#B0966D] hover:text-[#C4A77D] border border-[#B0966D]/50 font-sans font-bold text-sm sm:text-base rounded-full shadow-md transition-all duration-300 transform active:translate-y-0 text-center"
-          title="Check availability on WhatsApp"
-        >
-          <span>Check Availability on WhatsApp</span>
-          <svg class="w-4 h-4 shrink-0 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
-          </svg>
-        </a>
-      </div>
-      
-      <p class="text-center text-[11px] text-gray-500 font-light mt-3">
-        Direct host confirmation • Up to 20% off direct • Zero cancellation dispute hassles
-      </p>
-    </div>
-
+<section class={`w-full my-10 border border-[#0E2C21]/15 bg-white ${className}`}>
+  <div class="bg-[#0E2C21] px-6 py-7 sm:px-8 text-[#FAF9F6] border-b border-[#B0966D]/25">
+    <p class="text-[11px] font-sans uppercase tracking-[0.18em] text-[#C4A77D] font-semibold mb-2">
+      Direct Booking Comparison
+    </p>
+    <h3 class="font-display text-2xl sm:text-3xl font-medium text-[#FAF9F6] tracking-tight leading-snug">
+      {title}
+    </h3>
+    <p class="text-sm text-[#FAF9F6]/80 font-sans font-light leading-relaxed mt-2 max-w-2xl">
+      {subtitle}
+    </p>
   </div>
-</div>
+
+  <div class="hidden md:block overflow-x-auto">
+    <table class="w-full text-left border-collapse text-sm font-sans tabular-nums">
+      <thead>
+        <tr class="border-b border-[#0E2C21]/15 bg-[#FAF9F6] text-xs uppercase tracking-[0.08em] text-[#2C3531]">
+          <th scope="col" class="py-3.5 px-5 font-semibold w-[20%]">Factor</th>
+          <th scope="col" class="py-3.5 px-5 font-semibold text-[#FAF9F6] bg-[#0E2C21] w-[28%]">Direct (Phone / WhatsApp)</th>
+          <th scope="col" class="py-3.5 px-5 font-semibold text-[#2C3531]/75 w-[27%]">OTAs (MMT / Goibibo / Booking)</th>
+          <th scope="col" class="py-3.5 px-5 font-semibold w-[25%]">Guest Advantage</th>
+        </tr>
+      </thead>
+      <tbody class="divide-y divide-[#0E2C21]/10">
+        {comparisonRows.map((row) => (
+          <tr class="hover:bg-[#FAF9F6]/60 transition-colors">
+            <th scope="row" class="py-4 px-5 align-top font-display font-medium text-base text-[#0E2C21]">
+              {row.feature}
+            </th>
+            <td class="py-4 px-5 align-top bg-[#0E2C21]/[0.03] border-x border-[#0E2C21]/10 font-medium text-[#0E2C21] leading-snug">
+              {row.direct}
+            </td>
+            <td class="py-4 px-5 align-top text-[#2C3531]/75 leading-snug">
+              {row.ota}
+            </td>
+            <td class="py-4 px-5 align-top text-[#2C3531] leading-snug">
+              {row.advantage}
+            </td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <div class="md:hidden divide-y divide-[#0E2C21]/12 text-sm font-sans tabular-nums">
+    {comparisonRows.map((row) => (
+      <div class="p-5 space-y-2.5">
+        <p class="font-display font-medium text-lg text-[#0E2C21]">{row.feature}</p>
+        <div class="border-l-2 border-[#0E2C21] pl-3.5 py-1 bg-[#FAF9F6]">
+          <span class="block text-[11px] uppercase tracking-[0.1em] font-semibold text-[#7A6038]">Direct Booking</span>
+          <p class="font-medium text-[#0E2C21] mt-0.5">{row.direct}</p>
+        </div>
+        <div class="border-l-2 border-[#2C3531]/25 pl-3.5 py-1">
+          <span class="block text-[11px] uppercase tracking-[0.1em] font-semibold text-[#2C3531]/60">OTA Portals</span>
+          <p class="text-[#2C3531]/80 mt-0.5">{row.ota}</p>
+        </div>
+      </div>
+    ))}
+  </div>
+
+  <div class="bg-[#FAF9F6] border-t border-[#0E2C21]/12 px-6 py-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+    <p class="text-xs text-[#2C3531]/75 text-center sm:text-left">
+      Direct front desk confirmation · Up to 20% off direct · 25% restaurant dining privilege
+    </p>
+    <div class="flex flex-col sm:flex-row items-center gap-3 w-full sm:w-auto">
+      <a
+        href="https://wa.me/917505029696?text=Hi%20Whispering%20Pines%20Resort!%20Please%20share%20direct%20booking%20rates%20and%20availability."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 bg-[#25D366] hover:bg-[#1EBE5D] text-white font-sans font-semibold text-xs uppercase tracking-[0.1em] rounded-[2px] transition-colors"
+      >
+        <svg class="w-4 h-4 shrink-0 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+          <path d="M12 0C5.373 0 0 5.373 0 12c0 2.116.554 4.1 1.523 5.823L0 24l6.344-1.498A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.792 9.792 0 01-5.002-1.374l-.359-.213-3.765.889.953-3.676-.234-.376A9.794 9.794 0 012.182 12C2.182 6.574 6.574 2.182 12 2.182S21.818 6.574 21.818 12 17.426 21.818 12 21.818z"/>
+        </svg>
+        <span>WhatsApp Direct</span>
+      </a>
+      <a
+        href="tel:+917505029696"
+        class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3 bg-[#0E2C21] hover:bg-[#7A6038] text-[#FAF9F6] font-sans font-semibold text-xs uppercase tracking-[0.1em] rounded-[2px] transition-colors tabular-nums"
+      >
+        <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+        </svg>
+        <span>Call 075050 29696</span>
+      </a>
+    </div>
+  </div>
+</section>

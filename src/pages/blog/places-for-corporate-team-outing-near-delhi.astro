@@ -1,14 +1,15 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import { RESORT_CONTACT, generateWhatsAppLink } from '../../data';
+import { generateWhatsAppLink } from '../../data';
 import BlogShareBar from '../../components/BlogShareBar.astro';
 import DirectVsOtaTable from '../../components/DirectVsOtaTable.astro';
+import BlogRelatedGuides from '../../components/BlogRelatedGuides.astro';
 
 const pageTitle = "Places for Corporate Team Outing Near Delhi (2026-27 Guide)";
 const pageDescription = "Shortlisting places for a corporate team outing near Delhi? Venues sorted by 1 day, 1 night & 2 nights offsites, budgets, MICE setup & team activities.";
 const canonicalUrl = "https://whisperingpinesresort.in/blog/places-for-corporate-team-outing-near-delhi/";
 const ogImageUrl = "https://whisperingpinesresort.in/images/corporate-offsite-hall-whispering-pines.webp";
-const ogAltText = "Indian corporate team conference and offsite retreat meeting with panoramic Himalayan views at Whispering Pines Resort near Delhi";
+const ogAltText = "Indian corporate team conference and offsite retreat meeting with 180-degree Himalayan views at Whispering Pines Resort near Delhi";
 
 const breadcrumbs = [
   { name: "Home", item: "https://whisperingpinesresort.in/" },
@@ -24,7 +25,7 @@ const blogPostingSchema = {
   "description": pageDescription,
   "image": { "@type": "ImageObject", "url": ogImageUrl, "width": 1200, "height": 675 },
   "datePublished": "2026-11-06T10:00:00+05:30",
-  "dateModified": "2026-11-06T10:00:00+05:30",
+  "dateModified": "2026-12-05T12:00:00+05:30",
   "author": {
     "@type": "Person",
     "name": "Gaurav Pandey",
@@ -46,7 +47,7 @@ const resortSchema = {
   "@type": ["Resort", "Hotel", "LodgingBusiness"],
   "@id": "https://whisperingpinesresort.in/#hotel",
   "name": "Whispering Pines Resort by Casa De Bello - Near Mukteshwar",
-  "description": "Premium 4-star mountain conference resort with 25 rooms, standalone 3-BHK private alpine villa, Pine View Conference Lounge (up to 80 delegates), 2,200 sq. ft. Nanda Devi lawn, 150 Mbps fiber Wi-Fi, and complete private property buyouts for corporate offsites up to 70 delegates.",
+  "description": "4-star alpine conference resort with 25 Himalayan-view rooms across four categories, Pine View Conference Lounge (up to 80 delegates), 2,200 sq. ft. Nanda Devi lawn, 150 Mbps fiber Wi-Fi, and private property buyouts for corporate offsites up to 70 delegates.",
   "url": "https://whisperingpinesresort.in",
   "telephone": "+91-7505029696",
   "email": "booking@whisperingpinesresort.in",
@@ -60,12 +61,12 @@ const resortSchema = {
   },
   "geo": { "@type": "GeoCoordinates", "latitude": "29.4260969", "longitude": "79.5506794" },
   "hasMap": "https://maps.google.com/?cid=8386667112972057918",
-  "priceRange": "₹3,999 – ₹15,999",
+  "priceRange": "₹3,500 - ₹12,000",
   "amenityFeature": [
     { "@type": "LocationFeatureSpecification", "name": "Pine View Conference Lounge (Seats up to 80 Delegates)", "value": true },
     { "@type": "LocationFeatureSpecification", "name": "150 Mbps High-Speed Enterprise Fiber Wi-Fi", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "2,200 sq. ft. Panoramic Nanda Devi Lawn for Team Building", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Alpine Villa CXO Boardroom with Natural Stone Fireplace", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "2,200 sq. ft. Nanda Devi Lawn for Team Building", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Private CXO Boardroom Lounge with Wood-Burning Fireplace", "value": true },
     { "@type": "LocationFeatureSpecification", "name": "Dual Silent DG Generator Power Backup", "value": true },
     { "@type": "LocationFeatureSpecification", "name": "Itemized GST Invoices & PO Vendor Onboarding", "value": true }
   ]
@@ -82,7 +83,7 @@ const corporateFaqs = [
   },
   {
     question: "How many delegates can Whispering Pines host for an overnight corporate retreat?",
-    answer: "We accommodate corporate groups of 20 to 70 delegates across 25 premium rooms and a standalone 3-BHK Alpine Villa. For mid-sized teams, we provide a 100% private property buyout, ensuring zero outside leisure guests share your conference halls, lawns, or dining spaces."
+    answer: "We accommodate corporate groups of 20 to 70 delegates across 25 Himalayan-view rooms (Deluxe, Premium, Cottage, and Family Twin-Bed categories) plus a private 3-bedroom residence for senior leadership. For mid-sized teams, we provide a 100% private property buyout so zero outside leisure guests share your conference halls, lawns, or dining spaces."
   },
   {
     question: "What conference and meeting AV equipment are provided on-site?",
@@ -118,20 +119,20 @@ const waCorporateLink = generateWhatsAppLink(
   <Fragment slot="head">
     <link rel="preload" as="image" href={ogImageUrl} fetchpriority="high" type="image/webp" />
     <meta property="article:published_time" content="2026-11-06T10:00:00+05:30" />
-    <meta property="article:modified_time" content="2026-11-06T10:00:00+05:30" />
-    <meta property="article:author" content="Gaurav Pandey — Managing Director & Founder, Casa De Bello Pvt Ltd" />
+    <meta property="article:modified_time" content="2026-12-05T12:00:00+05:30" />
+    <meta property="article:author" content="Gaurav Pandey, Managing Director & Founder, Casa De Bello Pvt Ltd" />
     <meta property="article:section" content="Corporate Offsites, MICE & Team Building Guides" />
     <script type="application/ld+json" set:html={JSON.stringify(blogPostingSchema)} />
     <script type="application/ld+json" set:html={JSON.stringify(resortSchema)} />
   </Fragment>
 
   <article class="bg-[#FAF9F6] text-[#0E2C21] font-sans antialiased selection:bg-[#B0966D] selection:text-[#0E2C21]">
-    {/* Breadcrumbs Navigation */}
+    {/* Breadcrumbs */}
     <nav class="pt-28 pb-4 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto" aria-label="Breadcrumb">
-      <div class="flex items-center gap-2 text-xs font-semibold text-gray-500">
+      <div class="flex items-center gap-2 text-xs font-medium text-gray-500">
         <a href="/" class="hover:text-[#0E2C21] transition-colors">Home</a>
         <span>/</span>
-        <a href="/blog/" class="hover:text-[#0E2C21] transition-colors">Blog</a>
+        <a href="/blog/" class="hover:text-[#0E2C21] transition-colors">Journal</a>
         <span>/</span>
         <span class="text-[#7A6038] truncate">Corporate Team Outing Near Delhi</span>
       </div>
@@ -154,7 +155,7 @@ const waCorporateLink = generateWhatsAppLink(
               November 6, 2026
             </span>
             <span>•</span>
-            <span>Updated November 6, 2026</span>
+            <span>Updated December 5, 2026</span>
             <span>•</span>
             <span class="inline-flex items-center gap-1">
               <svg class="w-3.5 h-3.5 text-[#B0966D]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -173,26 +174,30 @@ const waCorporateLink = generateWhatsAppLink(
             <div class="flex items-center gap-3">
               <img
                 src="/images/Gaurav-pandey-casa-de-bello.webp"
-                alt="Gaurav Pandey — Managing Director & Founder, Casa De Bello Pvt Ltd"
-                class="w-12 h-12 rounded-full object-cover border-2 border-[#B0966D] shrink-0 shadow-sm"
+                alt="Gaurav Pandey, Managing Director & Founder, Casa De Bello Pvt Ltd"
+                class="w-12 h-12 rounded-full object-cover border border-[#B0966D] shrink-0"
                 width="48"
                 height="48"
                 loading="eager"
               />
               <div>
-                <p class="text-sm font-bold text-[#0E2C21]">
-                  By Gaurav Pandey, Managing Director & Founder, Casa De Bello Pvt Ltd
+                <p class="text-sm font-semibold text-[#0E2C21]">
+                  By Gaurav Pandey, Managing Director &amp; Founder, Casa De Bello Pvt Ltd
                 </p>
                 <p class="text-xs text-gray-500 font-light">
-                  Whispering Pines Resort, Malla Ramgarh • Hosting Delhi corporate retreats, leadership offsites &amp; MICE groups
+                  Whispering Pines Resort, Malla Ramgarh · 120+ Delhi corporate retreats, leadership offsites &amp; MICE groups hosted
                 </p>
               </div>
             </div>
-            <div class="sm:ml-auto">
-              <span class="inline-block bg-[#0E2C21]/5 text-[#7A6038] text-[11px] font-semibold px-3 py-1 rounded-sm border border-[#0E2C21]/10">
-                🏢 120+ Company Groups Hosted
-              </span>
-            </div>
+            <a
+              href={waCorporateLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="sm:ml-auto shrink-0 inline-flex items-center gap-2 px-4 py-2 bg-[#25D366] hover:bg-[#1EBE5D] text-white font-semibold text-xs transition-colors"
+            >
+              <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+              <span>Request Corporate Proposal</span>
+            </a>
           </div>
         </header>
 
@@ -237,22 +242,22 @@ const waCorporateLink = generateWhatsAppLink(
           <p class="text-base text-gray-800 leading-relaxed font-light">
             <strong>For a single-day outing, stay within 100 km:</strong> Gurugram, Sohna, Damdama, or Manesar resorts keep travel under 90 minutes. <strong>For a 1-night offsite,</strong> Neemrana (heritage), Rishikesh (adventure rafting), or Jim Corbett (wildlife safaris) work best at 120 to 260 km. <strong>For a 2-night strategic offsite well away from city distractions,</strong> the Kumaon hills around Ramgarh and Mukteshwar (340 km from Delhi) provide cool mountain weather, 180° Himalayan snow peak views, 150 Mbps Wi-Fi, and complete resort buyout privacy for groups of 20 to 70 people.
           </p>
-          <div class="pt-2 flex flex-wrap gap-4 text-xs text-[#0E2C21] font-medium">
-            <span>✓ Venues Sorted by Trip Duration</span>
-            <span>✓ Complete AV, Podium &amp; MICE Setup</span>
-            <span>✓ 100% Private Resort Buyouts Up to 70 Pax</span>
-            <span>✓ GST Input-Credit &amp; PO Support</span>
+          <div class="pt-2 flex flex-wrap gap-x-5 gap-y-2 text-xs text-[#0E2C21] font-medium border-t border-[#EAE8E3]">
+            <span>Venues sorted by trip duration</span>
+            <span>Full AV, podium &amp; MICE setup</span>
+            <span>Private resort buyouts up to 70 pax</span>
+            <span>GST input-credit &amp; PO support</span>
           </div>
         </div>
 
         {/* Body Content */}
         <div class="prose prose-lg max-w-none text-[#2C3531] font-light leading-relaxed prose-headings:font-display prose-headings:text-[#0E2C21] prose-a:text-[#0E2C21] prose-a:font-semibold prose-a:underline space-y-8">
           <p class="text-lg text-gray-700 leading-relaxed">
-            If you are shortlisting places for a corporate team outing near Delhi, the single most critical filter is counting how many days your team can genuinely be away before picking a location. A Saturday day outing, an overnight bonding offsite, and a multi-day strategic leadership retreat demand fundamentally different venues. Unfortunately, most aggregator listicles online lump all three formats together.
+            If you are shortlisting places for a corporate team outing near Delhi, the most practical filter is counting how many days your team can actually be away before picking a location. A Saturday day outing, an overnight bonding offsite, and a multi-day leadership retreat call for very different venues. Most aggregator listicles lump all three formats together.
           </p>
 
           <p>
-            We manage <a href="/">Whispering Pines Resort</a> in Malla Ramgarh, Uttarakhand — 340 km from Delhi — hosting company offsites, product launch retreats, and CXO councils throughout the year. Being 6.5 hours away makes us the wrong choice for a single-day trip, but a category-defining choice for a <a href="/corporate-offsite-resort-mukteshwar/">two-night corporate offsite of 20 to 70 delegates</a>. This guide categorizes venue options strictly by distance and duration, covering external destinations alongside our own property, so you can pair your venue with the time you actually have.
+            We manage <a href="/">Whispering Pines Resort</a> in Malla Ramgarh, Uttarakhand (340 km from Delhi), hosting company offsites, product launch retreats, and CXO councils throughout the year. Being 6.5 hours away makes us the wrong choice for a single-day trip, but a strong fit for a <a href="/corporate-offsite-resort-mukteshwar/">two-night corporate offsite of 20 to 70 delegates</a>. This guide sorts venue options strictly by distance and duration, covering external destinations alongside our own property, so you can match your venue to the time you actually have.
           </p>
 
           {/* Section 1: Day Outings (<100 km) */}
@@ -307,7 +312,7 @@ const waCorporateLink = generateWhatsAppLink(
             <strong>Best For:</strong> Budget team days, sales celebrations, large 200+ employee headcounts, and teams with strict no-overnight policy.
           </p>
           <p class="text-sm text-gray-700">
-            <strong>The Realistic Limit:</strong> Everyone is back checking Slack and email by 7:00 PM. A single-day outing builds light team camaraderie, but it virtually never delivers the mental decompression needed for deep product roadmapping or leadership alignment. Furthermore, on peak weekends, you almost always share the grounds with three other noisy corporate groups.
+            <strong>The Realistic Limit:</strong> Everyone is back checking Slack and email by 7:00 PM. A single-day outing builds light team camaraderie, but it rarely gives teams the quiet headspace needed for deep product roadmapping or leadership alignment. On peak weekends, you also share the grounds with three other noisy corporate groups.
           </p>
 
           {/* Section 2: One-Night Offsites (120 to 260 km) */}
@@ -316,7 +321,7 @@ const waCorporateLink = generateWhatsAppLink(
           </h2>
 
           <p>
-            An overnight stay shifts group dynamics entirely. Colleagues dine together unhurried, linger around a late-night bonfire, and the second morning is consistently when the most valuable strategic conversations unlock. Three destinations dominate one-night NCR shortlists:
+            An overnight stay shifts group dynamics entirely. Colleagues dine together unhurried, linger around a late-night bonfire, and the second morning is consistently when the sharpest strategic conversations happen. Three destinations dominate one-night NCR shortlists:
           </p>
 
           <div class="overflow-x-auto my-6 border border-[#EAE8E3] rounded-sm bg-white shadow-xs">
@@ -370,12 +375,12 @@ const waCorporateLink = generateWhatsAppLink(
           </p>
 
           <p>
-            Perched at 1,780 metres in Malla Ramgarh along the Bhowali-Ramgarh-Mukteshwar corridor, Whispering Pines Resort maintains summer daytime temperatures between 22°C and 28°C — allowing outdoor lawn workshops even in mid-May when Delhi is sweltering at 43°C. For comprehensive on-site hospitality and logistics, review our <a href="/resort-services-ramgarh/">full resort services and guest facilities</a>.
+            Perched at 1,780 metres in Malla Ramgarh along the Bhowali-Ramgarh-Mukteshwar corridor, Whispering Pines Resort maintains summer daytime temperatures between 22°C and 28°C, allowing outdoor lawn workshops even in mid-May when Delhi sits at 43°C. For full on-site hospitality and logistics, review our <a href="/resort-services-ramgarh/">resort services and guest facilities</a>.
           </p>
 
           {/* Whispering Pines Venue Matrix */}
           <h3 class="text-lg font-bold text-[#0E2C21] pt-2">Corporate MICE Infrastructure at Whispering Pines Resort</h3>
-          <div class="overflow-x-auto my-4 border border-[#EAE8E3] rounded-sm bg-white shadow-xs">
+          <div class="overflow-x-auto my-4 border border-[#EAE8E3] bg-white">
             <table class="w-full text-left text-sm text-[#2C3531]">
               <thead class="bg-[#0E2C21] text-[#FAF9F6] text-xs uppercase font-semibold">
                 <tr>
@@ -387,25 +392,25 @@ const waCorporateLink = generateWhatsAppLink(
               </thead>
               <tbody class="divide-y divide-gray-100 text-xs sm:text-sm">
                 <tr class="hover:bg-[#FAF9F6]/60">
-                  <td class="p-3.5 font-bold text-[#0E2C21]">Pine View Conference Lounge</td>
+                  <td class="p-3.5 font-semibold text-[#0E2C21]">Pine View Conference Lounge</td>
                   <td class="p-3.5">1,400 sq. ft. heated indoor hall, natural daylight, pine views</td>
                   <td class="p-3.5 font-semibold text-[#7A6038]">Up to 80 delegates (Theater / Cluster)</td>
                   <td class="p-3.5">Plenary keynotes, quarterly business reviews, slide-heavy town halls</td>
                 </tr>
-                <tr class="hover:bg-[#FAF9F6]/60 bg-emerald-50/20">
-                  <td class="p-3.5 font-bold text-[#0E2C21]">Panoramic Nanda Devi Lawn</td>
+                <tr class="hover:bg-[#FAF9F6]/60 bg-[#FAF9F6]">
+                  <td class="p-3.5 font-semibold text-[#0E2C21]">Nanda Devi Lawn</td>
                   <td class="p-3.5">2,200 sq. ft. open manicured lawn facing 180° snow peaks</td>
                   <td class="p-3.5 font-semibold text-emerald-800">Up to 100 delegates</td>
                   <td class="p-3.5">Morning stand-ups, outdoor team challenges, gala dinners &amp; awards nights</td>
                 </tr>
                 <tr class="hover:bg-[#FAF9F6]/60">
-                  <td class="p-3.5 font-bold text-[#0E2C21]">Pine Orchard Terrace</td>
+                  <td class="p-3.5 font-semibold text-[#0E2C21]">Pine Orchard Terrace</td>
                   <td class="p-3.5">800 sq. ft. shaded wooden deck under native cedar trees</td>
                   <td class="p-3.5 font-semibold text-[#7A6038]">30 to 50 delegates</td>
-                  <td class="p-3.5">Design thinking sprints, breakout groups, cocktail networking</td>
+                  <td class="p-3.5">Design thinking sprints, breakout groups, evening networking</td>
                 </tr>
-                <tr class="hover:bg-[#FAF9F6]/60 bg-amber-50/20">
-                  <td class="p-3.5 font-bold text-[#0E2C21]">Alpine Villa CXO Boardroom</td>
+                <tr class="hover:bg-[#FAF9F6]/60 bg-[#FAF9F6]">
+                  <td class="p-3.5 font-semibold text-[#0E2C21]">Private CXO Boardroom Lounge</td>
                   <td class="p-3.5">550 sq. ft. private living hall with wood-burning fireplace</td>
                   <td class="p-3.5 font-semibold text-[#7A6038]">12 to 18 delegates (Boardroom)</td>
                   <td class="p-3.5">Confidential founder sessions, investor pitches, CXO strategy retreats</td>
@@ -415,14 +420,14 @@ const waCorporateLink = generateWhatsAppLink(
           </div>
 
           <p class="text-sm text-gray-700">
-            For private CXO and leadership groups wanting standalone luxury, explore our <a href="/private-villas-near-nainital/">3-BHK Private Alpine Villa</a>, featuring its own lawn, stone fireplace, and private pantry.
+            For small founder or CXO groups wanting a private unit alongside our 25 Himalayan-view resort rooms, explore our <a href="/private-villas-near-nainital/">3-bedroom mountain residence</a> with its own lawn, fireplace, and pantry.
           </p>
 
           {/* Real Host Narrative */}
-          <div class="bg-amber-50/50 p-6 rounded-sm border border-amber-200/60 my-6 space-y-2">
-            <span class="text-xs font-bold text-[#7A6038] uppercase tracking-wider block">Host Operational Insight — Gaurav Pandey:</span>
+          <div class="bg-[#FAF9F6] p-6 border-l-2 border-[#8A6F4A] my-6 space-y-2">
+            <span class="text-[11px] font-semibold text-[#7A6038] uppercase tracking-[0.18em] block">Host Operational Insight · Gaurav Pandey</span>
             <p class="text-sm text-gray-800 font-light italic leading-relaxed">
-              "When company groups arrive from Delhi after the drive, the first thing delegates do is drop their laptops, step onto the Nanda Devi lawn, and exhale. In October and March, morning sunlight hits the snow crest of Nanda Devi around 6:15 AM, creating a brilliant golden reflection. For sessions, we found that 90-minute morning strategy stand-ups on the lawn work brilliantly, but slide-heavy afternoon reviews need the climate-controlled indoor Pine View Lounge. After an early group experienced an afternoon chill during a November sunset, our operations manager Anand Bisht introduced outdoor patio heaters and hot Kumaoni spiced ginger tea stations, which have become a signature winter offsite favorite."
+              "When company groups arrive from Delhi after the drive, the first thing delegates do is drop their laptops, step onto the Nanda Devi lawn, and exhale. In October and March, morning sunlight hits the snow crest of Nanda Devi around 6:15 AM, creating a clear golden reflection. For sessions, we found that 90-minute morning strategy stand-ups on the lawn work well, while slide-heavy afternoon reviews need the climate-controlled indoor Pine View Lounge. After an early group felt an afternoon chill during a November sunset, our operations manager Anand Bisht introduced outdoor patio heaters and hot Kumaoni spiced ginger tea stations, which have become a winter offsite favourite."
             </p>
           </div>
 
@@ -431,28 +436,28 @@ const waCorporateLink = generateWhatsAppLink(
             Meeting Equipment, AV Infrastructure &amp; Dedicated Corporate Dining
           </h2>
 
-          <div class="grid grid-cols-1 md:grid-cols-2 gap-6 my-6 text-sm">
-            <div class="bg-white p-5 rounded-sm border border-[#EAE8E3] shadow-xs space-y-2">
-              <h3 class="text-base font-bold text-[#0E2C21]">Complete Presentation &amp; Audio-Visual Kit</h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 border-t border-b border-[#EAE8E3] py-6 my-6 text-sm">
+            <div class="space-y-2.5">
+              <h3 class="text-base font-semibold text-[#0E2C21]">Complete Presentation &amp; Audio-Visual Kit</h3>
               <ul class="text-gray-600 space-y-1.5 font-light">
                 <li>• Speaker podium with gooseneck microphone and active JBL sound PA system</li>
                 <li>• Ceiling-mounted HD projection with motorized wide screen and wireless casting</li>
                 <li>• Wireless collar and handheld microphones for interactive Q&amp;A sessions</li>
-                <li>• Flip charts, magnetic whiteboards, markers, and full delegate stationery kits</li>
+                <li>• Flip charts, magnetic whiteboards, markers, and delegate stationery kits</li>
                 <li>• 150 Mbps enterprise fiber Wi-Fi backed by dual silent automatic DG generators</li>
                 <li>• Mobile outdoor presentation kits for open-air lawn breakout sessions</li>
               </ul>
             </div>
 
-            <div class="bg-white p-5 rounded-sm border border-[#EAE8E3] shadow-xs space-y-2">
-              <h3 class="text-base font-bold text-[#0E2C21]">Dedicated Corporate Dining &amp; Catering</h3>
+            <div class="md:border-l md:border-[#EAE8E3] md:pl-8 space-y-2.5">
+              <h3 class="text-base font-semibold text-[#0E2C21]">Dedicated Corporate Dining &amp; Catering</h3>
               <ul class="text-gray-600 space-y-1.5 font-light">
-                <li>• Cedar Dining Hall seating up to 80 delegates, completely separated from leisure guests</li>
+                <li>• Cedar Dining Hall seating up to 80 delegates, separated from leisure guests</li>
                 <li>• Custom buffet spreads timed strictly around your working agenda</li>
-                <li>• 100% pure vegetarian, Jain (no onion/garlic), and regional Kumaoni menu curation</li>
+                <li>• 100% pure vegetarian, Jain (no onion/garlic), and regional Kumaoni menu planning</li>
                 <li>• Nightly wood-fired barbecues with live grill counters and bonfires on the lawn</li>
-                <li>• All-day running herbal tea, Kumaoni single-estate coffee, and healthy snack stations</li>
-                <li>• Detailed in-room dining menus for late-night leadership catchups</li>
+                <li>• All-day running herbal tea, Kumaoni single-estate coffee, and snack stations</li>
+                <li>• In-room dining menus for late-night leadership catchups</li>
               </ul>
             </div>
           </div>
@@ -522,7 +527,7 @@ const waCorporateLink = generateWhatsAppLink(
           </div>
 
           <p class="text-sm text-gray-700">
-            For additional team activities and local excursions, check our curated guide to <a href="/things-to-do-near-mukteshwar/">things to do near Mukteshwar</a> and our master <a href="/blog/nainital-itinerary/">3-Day Nainital Itinerary</a>.
+            For additional team activities and local excursions, check our full guide to <a href="/things-to-do-near-mukteshwar/">things to do near Mukteshwar</a> and our master <a href="/blog/nainital-itinerary/">3-Day Nainital Itinerary</a>.
           </p>
 
           {/* Section 6: Sample 2-Night Schedule */}
@@ -530,25 +535,25 @@ const waCorporateLink = generateWhatsAppLink(
             Proven 2-Night Corporate Retreat Flow from Delhi NCR
           </h2>
 
-          <div class="space-y-4 my-6">
-            <div class="bg-white p-5 rounded-sm border border-[#EAE8E3] shadow-xs">
-              <h3 class="text-base font-bold text-[#0E2C21]">Day 1 — Transit, Unpack &amp; Executive Icebreaker</h3>
+          <div class="divide-y divide-[#EAE8E3] border-t border-b border-[#EAE8E3] my-6">
+            <div class="py-4">
+              <h3 class="text-base font-semibold text-[#0E2C21]">Day 1: Transit, Check-In &amp; Executive Icebreaker</h3>
               <p class="text-sm text-gray-600 font-light mt-1">
-                Depart Delhi NCR by 6:00 AM via NH 9. Smooth highway breakfast stop at Shiva Tourist Dhaba Gajraula. Ascend Kathgodam hills and arrive at Whispering Pines Resort by 1:30 PM. Buffet welcome lunch, room allocations, and a 2-hour opening keynote in the heated Pine View Lounge. Evening wood-fired bonfire with live barbecue skewers and acoustic music on the lawn.
+                Depart Delhi NCR by 6:00 AM via NH 9. Highway breakfast stop at Shiva Tourist Dhaba Gajraula. Ascend Kathgodam hills and arrive at Whispering Pines Resort by 1:30 PM. Buffet welcome lunch, room allocations, and a 2-hour opening keynote in the heated Pine View Lounge. Evening wood-fired bonfire with live barbecue skewers and acoustic music on the lawn.
               </p>
             </div>
 
-            <div class="bg-white p-5 rounded-sm border border-[#EAE8E3] shadow-xs">
-              <h3 class="text-base font-bold text-[#0E2C21]">Day 2 — Deep Strategy Blocks, Team Challenges &amp; Awards Night</h3>
+            <div class="py-4">
+              <h3 class="text-base font-semibold text-[#0E2C21]">Day 2: Deep Strategy Blocks, Team Challenges &amp; Awards Night</h3>
               <p class="text-sm text-gray-600 font-light mt-1">
-                7:00 AM guided sunrise pine forest walk. 8:30 AM hot breakfast buffet. Morning Work Block (9:30 AM – 1:00 PM) in conference lounge. Working buffet lunch. Afternoon Outdoor Team Challenge (2:30 PM – 4:30 PM) on the Nanda Devi lawn. Evening Annual Awards &amp; Gala Dinner under starlit Himalayan skies.
+                7:00 AM guided sunrise pine forest walk. 8:30 AM hot breakfast buffet. Morning Work Block (9:30 AM - 1:00 PM) in the conference lounge. Working buffet lunch. Afternoon Outdoor Team Challenge (2:30 PM - 4:30 PM) on the Nanda Devi lawn. Evening Annual Awards &amp; Gala Dinner under clear Himalayan skies.
               </p>
             </div>
 
-            <div class="bg-white p-5 rounded-sm border border-[#EAE8E3] shadow-xs">
-              <h3 class="text-base font-bold text-[#0E2C21]">Day 3 — Town Hall Wrap-Up &amp; Smooth Daytime Descent</h3>
+            <div class="py-4">
+              <h3 class="text-base font-semibold text-[#0E2C21]">Day 3: Town Hall Wrap-Up &amp; Smooth Daytime Descent</h3>
               <p class="text-sm text-gray-600 font-light mt-1">
-                8:00 AM leisurely breakfast. 9:00 AM closing town hall &amp; action plan commitments on the lawn facing Nanda Devi. Check-out by 11:00 AM. Reach Kathgodam by 12:30 PM or cruise along NH 9 to reach Delhi NCR by early Sunday evening.
+                8:00 AM unhurried breakfast. 9:00 AM closing town hall &amp; action plan commitments on the lawn facing Nanda Devi. Check-out by 11:00 AM. Reach Kathgodam by 12:30 PM or cruise along NH 9 to reach Delhi NCR by early Sunday evening.
               </p>
             </div>
           </div>
@@ -574,15 +579,15 @@ const waCorporateLink = generateWhatsAppLink(
             </li>
             <li class="flex items-start gap-2">
               <span class="text-[#7A6038] font-bold">• Maximum Capacity is 70 Overnight Delegates:</span>
-              <span>We sleep up to 70 guests across 25 rooms and our Alpine Villa. If you are planning a 200-person company-wide convention, we are not the right fit. We specialize in intimate leadership retreats, department offsites, and high-trust leadership summits.</span>
+              <span>We sleep up to 70 guests across 25 Himalayan-view rooms and a 10-guest private residence. If you are planning a 200-person company-wide convention, we are not the right fit. We specialize in leadership retreats, department offsites, and focused leadership summits.</span>
             </li>
             <li class="flex items-start gap-2">
               <span class="text-[#7A6038] font-bold">• No White-Water Rafting or Safaris:</span>
-              <span>Those belong to Rishikesh and Corbett. What we offer instead is crisp silence, crystal-clear 180° Himalayan snow peak panoramas, and uncompromised retreat privacy.</span>
+              <span>Those belong to Rishikesh and Corbett. What we offer instead is crisp silence, clear 180° Himalayan snow peak views, and complete retreat privacy.</span>
             </li>
             <li class="flex items-start gap-2">
               <span class="text-[#7A6038] font-bold">• Cold Winter Evenings at 1,780m:</span>
-              <span>From December through February, nighttime temperatures drop to 2°C–6°C. While our conference lounge and suites are well-heated, outdoor lawn sessions must wrap up by sunset.</span>
+              <span>From December through February, nighttime temperatures drop to 2°C-6°C. While our conference lounge and rooms are heated, outdoor lawn sessions wrap up by sunset.</span>
             </li>
           </ul>
 
@@ -591,67 +596,68 @@ const waCorporateLink = generateWhatsAppLink(
             Frequently Asked Questions by Corporate Organizers
           </h2>
 
-          <div class="space-y-4 my-6">
+          <div class="divide-y divide-[#EAE8E3] border-t border-b border-[#EAE8E3] my-6">
             {corporateFaqs.map((faq, index) => (
-              <div class="bg-white p-5 rounded-sm border border-[#EAE8E3] shadow-xs space-y-2">
-                <h3 class="text-base font-bold text-[#0E2C21] flex items-start gap-2">
-                  <span class="text-[#7A6038]">Q{index + 1}:</span>
+              <div class="py-5 space-y-2">
+                <h3 class="text-base font-semibold text-[#0E2C21] flex items-start gap-2">
+                  <span class="text-[#7A6038] text-xs font-semibold uppercase tracking-wider mt-1">Q{index + 1}</span>
                   <span>{faq.question}</span>
                 </h3>
-                <p class="text-sm text-gray-700 font-light leading-relaxed pl-6">
+                <p class="text-sm text-gray-700 font-light leading-relaxed pl-7">
                   {faq.answer}
                 </p>
               </div>
             ))}
           </div>
 
-          {/* Direct CTA Box */}
-          <div class="bg-[#0E2C21] text-white p-8 sm:p-10 rounded-sm shadow-md my-8 space-y-4 text-center">
-            <span class="text-xs font-bold uppercase tracking-wider text-[#B0966D] block">
-              Direct Corporate Privileges • Fast 2-Hour Proposal Turnaround
+          {/* Direct Corporate CTA */}
+          <div class="bg-[#0E2C21] text-white p-8 sm:p-10 border-l-2 border-[#B0966D] my-8 space-y-4">
+            <span class="text-[11px] font-semibold uppercase tracking-[0.2em] text-[#D4BC96] block">
+              Direct Corporate Desk · 2-Hour Proposal Turnaround
             </span>
-            <h3 class="text-2xl sm:text-3xl font-bold font-display text-white">
+            <h3 class="text-2xl sm:text-3xl font-semibold font-display text-white">
               Planning Your Company Team Offsite?
             </h3>
-            <p class="text-sm sm:text-base text-gray-200 font-light max-w-2xl mx-auto">
-              Share your approximate headcount, dates, and session goals. Our corporate desk will return an itemized quote, GST breakdown, and customized MICE retreat itinerary within 2 hours.
+            <p class="text-sm sm:text-base text-white/80 font-light max-w-2xl">
+              Share your approximate headcount, dates, and session goals. Our corporate desk will return an itemized quote, GST breakdown, and MICE retreat schedule within 2 hours.
             </p>
-            <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
+            <div class="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
               <a
                 href={waCorporateLink}
                 target="_blank"
                 rel="noopener noreferrer"
-                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 bg-[#25D366] hover:bg-[#1EBE5D] text-white font-bold text-sm rounded-sm shadow-md transition-all duration-300"
+                class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-[#25D366] hover:bg-[#1EBE5D] text-white font-semibold text-sm transition-colors"
               >
-                <span>💬 WhatsApp Corporate Desk (+91-7505029696)</span>
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                <span>WhatsApp Corporate Desk (+91-7505029696)</span>
               </a>
               <a
                 href="/corporate-offsite-resort-mukteshwar/"
-                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 bg-[#B0966D] hover:bg-[#C4A77D] text-[#0E2C21] font-bold text-sm rounded-sm shadow-sm transition-all duration-300"
+                class="inline-flex items-center justify-center gap-2 px-6 py-3 border border-white/25 hover:border-[#B0966D] text-white font-medium text-sm transition-colors"
               >
-                <span>Corporate Offsite Resort in Mukteshwar &amp; MICE Proposal</span>
+                <span>Corporate Offsite Resort &amp; MICE Proposal</span>
               </a>
             </div>
-            <p class="text-xs text-gray-300 font-light pt-2">
-              ⚡ Itemized GST Invoices • Direct Company Billing • Vendor Onboarding &amp; PO Support
+            <p class="text-xs text-white/65 font-light pt-1">
+              Itemized GST Invoices · Direct Company Billing · Vendor Onboarding &amp; PO Support
             </p>
           </div>
 
           {/* Author Bio */}
-          <div class="bg-white p-6 sm:p-8 rounded-sm border border-[#EAE8E3] shadow-xs flex flex-col sm:flex-row items-start sm:items-center gap-5 my-8">
+          <div class="border-t border-[#EAE8E3] pt-8 flex flex-col sm:flex-row items-start sm:items-center gap-5 my-8">
             <img
               src="/images/Gaurav-pandey-casa-de-bello.webp"
-              alt="Gaurav Pandey — Managing Director & Founder, Casa De Bello Pvt Ltd"
-              class="w-16 h-16 rounded-full object-cover border-2 border-[#B0966D] shrink-0"
+              alt="Gaurav Pandey, Managing Director & Founder, Casa De Bello Pvt Ltd"
+              class="w-16 h-16 rounded-full object-cover border border-[#B0966D] shrink-0"
               width="64"
               height="64"
               loading="lazy"
             />
             <div class="space-y-1.5">
-              <span class="text-[11px] font-bold uppercase tracking-wider text-[#7A6038] block">About the Author &amp; Managing Director</span>
-              <h4 class="text-lg font-bold text-[#0E2C21]">Gaurav Pandey</h4>
+              <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#7A6038] block">About the Author &amp; Managing Director</span>
+              <h4 class="text-lg font-semibold text-[#0E2C21]">Gaurav Pandey</h4>
               <p class="text-xs sm:text-sm text-gray-600 font-light leading-relaxed">
-                Gaurav Pandey is the Managing Director &amp; Founder of <a href="https://casadebello.com/" target="_blank" rel="noopener noreferrer" class="text-[#7A6038] underline font-semibold">Casa De Bello Pvt Ltd</a>, overseeing Whispering Pines Resort in Malla Ramgarh. Having curated offsites for over 120+ multinational leadership teams, high-growth tech startups, and enterprise business units, Gaurav consults corporate event planners on productive agendas, hill logistics, and high-impact mountain buyouts. Read our complete story on the <a href="/about-whispering-pines-resort-ramgarh/" class="text-[#7A6038] underline font-semibold">About Us page</a>.
+                Gaurav Pandey is the Managing Director &amp; Founder of <a href="https://casadebello.com/" target="_blank" rel="noopener noreferrer" class="text-[#7A6038] underline font-semibold">Casa De Bello Pvt Ltd</a>, overseeing Whispering Pines Resort in Malla Ramgarh. Having hosted offsites for over 120+ multinational leadership teams, high-growth tech startups, and enterprise business units, Gaurav advises corporate event planners on productive agendas, hill logistics, and full-resort mountain buyouts. Read our complete story on the <a href="/about-whispering-pines-resort-ramgarh/" class="text-[#7A6038] underline font-semibold">About Us page</a>.
               </p>
             </div>
           </div>
@@ -665,6 +671,8 @@ const waCorporateLink = generateWhatsAppLink(
           label="Found this corporate outing guide helpful? Share it with your HR or leadership committee"
           className="mt-8 mb-4"
         />
+
+        <BlogRelatedGuides currentSlug="places-for-corporate-team-outing-near-delhi" />
       </div>
     </div>
   </article>

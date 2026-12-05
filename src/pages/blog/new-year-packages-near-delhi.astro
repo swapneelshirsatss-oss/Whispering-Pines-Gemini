@@ -1,8 +1,9 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import { RESORT_CONTACT, generateWhatsAppLink } from '../../data';
+import { generateWhatsAppLink } from '../../data';
 import BlogShareBar from '../../components/BlogShareBar.astro';
 import DirectVsOtaTable from '../../components/DirectVsOtaTable.astro';
+import BlogRelatedGuides from '../../components/BlogRelatedGuides.astro';
 
 const pageTitle = "New Year Packages Near Delhi: 2 Nights for Two at Rs 16,000";
 const pageDescription = "New Year near Delhi: ₹16,000 for 2 guests, 2 nights (31 Dec–2 Jan) with fireworks & live music at 1,780 m. Christmas ₹6,000/room/night. WhatsApp dates.";
@@ -24,7 +25,7 @@ const blogPostingSchema = {
   "description": pageDescription,
   "image": { "@type": "ImageObject", "url": ogImageUrl, "width": 1200, "height": 675 },
   "datePublished": "2026-11-17T10:00:00+05:30",
-  "dateModified": "2026-11-17T10:00:00+05:30",
+  "dateModified": "2026-12-05T12:00:00+05:30",
   "author": {
     "@type": "Person",
     "name": "Gaurav Pandey",
@@ -47,7 +48,7 @@ const resortSchema = {
   "@type": ["Resort", "Hotel", "LodgingBusiness"],
   "@id": "https://whisperingpinesresort.in/#hotel",
   "name": "Whispering Pines Resort by Casa De Bello - Near Mukteshwar",
-  "description": "Boutique 4-star mountain resort at 1,780m on the Bhowali-Ramgarh-Mukteshwar Road with 25 heated premium rooms, a standalone 3-BHK alpine villa sleeping 10, a 2,200 sq ft bonfire lawn facing Nanda Devi, and 180 degree Himalayan views from all rooms.",
+  "description": "4-star alpine resort at 1,780m on the Bhowali-Ramgarh-Mukteshwar Road with 25 heated Himalayan-view rooms across four categories, a 2,200 sq ft bonfire lawn facing Nanda Devi, and 180 degree snow-peak views from all rooms.",
   "url": "https://whisperingpinesresort.in",
   "telephone": "+91-7505029696",
   "email": "booking@whisperingpinesresort.in",
@@ -61,10 +62,10 @@ const resortSchema = {
   },
   "geo": { "@type": "GeoCoordinates", "latitude": "29.4260969", "longitude": "79.5506794" },
   "hasMap": "https://maps.google.com/?cid=8386667112972057918",
-  "priceRange": "Rs 3,999 - Rs 15,999",
+  "priceRange": "₹3,500 - ₹12,000",
   "starRating": { "@type": "Rating", "ratingValue": "4" },
   "petsAllowed": true,
-  "numberOfRooms": "26"
+  "numberOfRooms": "25"
 };
 
 // Client-approved festive prices (21 Nov 2026); taxes extra.
@@ -121,7 +122,7 @@ const festiveFaqs = [
     answer: "Possibly, and nobody can promise it for a given date. Snow at 1,780 m is realistic from late December through February. What is reliable in this window is the clearest air of the year, with Nanda Devi and Trishul visible for days at a stretch. Treat snow as a bonus."
   },
   {
-    question: "Is Nainital worth visiting in December?",
+    question: "Should you visit Nainital in December?",
     answer: "Yes on weekdays and ordinary weekends, when the air is clear and the lake is quiet. Over Christmas and New Year it is busy, with heavy Mall Road traffic and parking restrictions. Many guests drive in for a day from the ridge instead of staying in town."
   },
   {
@@ -134,7 +135,7 @@ const festiveFaqs = [
   },
   {
     question: "Can we book the whole property for a family group?",
-    answer: "Yes. There are 25 premium rooms plus a standalone 3-BHK alpine villa sleeping 10, for 70 guests in total, with a conference hall and group dining area each seating 80. WhatsApp +91-7505029696 with your dates and headcount for a buyout quote."
+    answer: "Yes. Whispering Pines accommodates up to 70 residential guests across 25 Himalayan-view rooms plus a private 3-bedroom residence for 10 guests, with a conference hall and group dining area each seating 80. WhatsApp +91-7505029696 with your dates and headcount for a buyout quote."
   }
 ];
 
@@ -154,7 +155,7 @@ const waFestiveLink = generateWhatsAppLink(
   <Fragment slot="head">
     <link rel="preload" as="image" href={ogImageUrl} fetchpriority="high" type="image/webp" />
     <meta property="article:published_time" content="2026-11-17T10:00:00+05:30" />
-    <meta property="article:modified_time" content="2026-11-17T10:00:00+05:30" />
+    <meta property="article:modified_time" content="2026-12-05T12:00:00+05:30" />
     <meta property="article:author" content="Gaurav Pandey, Managing Director & Founder, Casa De Bello Pvt Ltd" />
     <meta property="article:section" content="Festive and Seasonal Stay Guides" />
     <script type="application/ld+json" set:html={JSON.stringify(blogPostingSchema)} />
@@ -183,7 +184,7 @@ const waFestiveLink = generateWhatsAppLink(
             <span>&bull;</span>
             <span>November 17, 2026</span>
             <span>&bull;</span>
-            <span>Updated November 17, 2026</span>
+            <span>Updated December 5, 2026</span>
             <span>&bull;</span>
             <span>7 min read</span>
           </div>
@@ -192,41 +193,32 @@ const waFestiveLink = generateWhatsAppLink(
             New Year Packages Near Delhi: What Rs 16,000 for Two Nights Includes
           </h1>
 
-          <div class="pt-4 flex items-center gap-3 border-t border-gray-100">
-            <img
-              src="/images/Gaurav-pandey-casa-de-bello.webp"
-              alt="Gaurav Pandey, Managing Director & Founder, Casa De Bello Pvt Ltd"
-              class="w-12 h-12 rounded-full object-cover border-2 border-[#B0966D] shrink-0 shadow-sm"
-              width="48" height="48" loading="eager"
-            />
-            <div>
-              <p class="text-sm font-bold text-[#0E2C21]">By Gaurav Pandey, Managing Director & Founder, Casa De Bello Pvt Ltd</p>
-              <p class="text-xs text-gray-500 font-light">
-                Whispering Pines Resort, Malla Ramgarh &bull; Hosting Delhi families through 10+ Himalayan New Years &bull; Reviewed 17 November 2026
-              </p>
+          <div class="pt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-gray-100">
+            <div class="flex items-center gap-3">
+              <img
+                src="/images/Gaurav-pandey-casa-de-bello.webp"
+                alt="Gaurav Pandey, Managing Director & Founder, Casa De Bello Pvt Ltd"
+                class="w-12 h-12 rounded-full object-cover border border-[#B0966D] shrink-0"
+                width="48" height="48" loading="eager"
+              />
+              <div>
+                <p class="text-sm font-semibold text-[#0E2C21]">By Gaurav Pandey, Managing Director &amp; Founder, Casa De Bello Pvt Ltd</p>
+                <p class="text-xs text-gray-500 font-light">
+                  Whispering Pines Resort, Malla Ramgarh &bull; 4.6 stars from 440 Google reviews &bull; Reviewed December 5, 2026
+                </p>
+              </div>
             </div>
+            <a href={waFestiveLink} target="_blank" rel="noopener noreferrer"
+              class="shrink-0 inline-flex items-center gap-2 px-4 py-2 bg-[#25D366] hover:bg-[#1EBE5D] text-white font-semibold text-xs transition-colors">
+              <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+              <span>Check Festive Dates</span>
+            </a>
           </div>
         </header>
 
-        <div class="w-full h-64 sm:h-96 md:h-[460px] overflow-hidden rounded-sm border border-gray-100 shadow-sm bg-gray-100">
+        <div class="w-full h-64 sm:h-96 md:h-[460px] overflow-hidden border border-gray-100 bg-gray-100">
           <img src={ogImageUrl} alt={ogAltText} width="1200" height="675"
             class="w-full h-full object-cover" loading="eager" fetchpriority="high" decoding="async" />
-        </div>
-
-        <div class="bg-[#FAF9F6] p-4 sm:p-5 rounded-sm border border-[#EAE8E3] flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div class="flex items-center gap-3.5">
-            <img src="/images/Gaurav-pandey-casa-de-bello.webp" alt="Gaurav Pandey"
-              class="w-11 h-11 rounded-full object-cover border-2 border-[#8A6F4A] shrink-0" width="44" height="44" loading="lazy" />
-            <div>
-              <span class="text-[11px] font-bold uppercase tracking-wider text-[#7A6038] block">On-site host</span>
-              <p class="text-xs sm:text-sm font-bold text-[#0E2C21]">Gaurav Pandey, Managing Director & Founder, Casa De Bello</p>
-              <p class="text-xs text-gray-600 font-light">Malla Ramgarh, Bhowali-Ramgarh-Mukteshwar Rd, Mukteshwar 263137 &bull; 4.6 stars from 440 Google reviews &bull; WhatsApp +91 75050 29696</p>
-            </div>
-          </div>
-          <a href={waFestiveLink} target="_blank" rel="noopener noreferrer"
-            class="shrink-0 inline-flex items-center gap-1.5 px-4 py-2.5 bg-[#25D366] hover:bg-[#1EBE5D] text-white font-bold text-xs rounded-sm shadow-sm transition-all">
-            <span>Check Festive Dates</span>
-          </a>
         </div>
 
         <BlogShareBar title={pageTitle} url={canonicalUrl} description={pageDescription}
@@ -261,14 +253,14 @@ const waFestiveLink = generateWhatsAppLink(
 
           <p>Christmas is Rs 6,000 per room per night and New Year is Rs 16,000 for two guests over two nights. Taxes are extra. A festive stay includes:</p>
 
-          <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-gray-700 my-4">
-            <li class="bg-white p-3 border border-gray-100 rounded-sm">Heated premium room, 180 degree Nanda Devi and Trishul view</li>
-            <li class="bg-white p-3 border border-gray-100 rounded-sm">Christmas: breakfast, dinner and the bonfire</li>
-            <li class="bg-white p-3 border border-gray-100 rounded-sm">New Year: fireworks and live music</li>
-            <li class="bg-white p-3 border border-gray-100 rounded-sm">Wood-fired bonfire nightly on the 2,200 sq ft lawn</li>
-            <li class="bg-white p-3 border border-gray-100 rounded-sm">24-hour hot water and dual DG power backup</li>
-            <li class="bg-white p-3 border border-gray-100 rounded-sm">150 Mbps fibre Wi-Fi</li>
-            <li class="bg-white p-3 border border-gray-100 rounded-sm">Gated parking, and pets at no surcharge</li>
+          <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 divide-y sm:divide-y-0 border-t border-b border-[#EAE8E3] py-3 text-sm text-gray-700 my-4">
+            <li class="py-2.5 sm:border-b sm:border-[#EAE8E3]">Heated Himalayan-view room with 180 degree Nanda Devi and Trishul view</li>
+            <li class="py-2.5 sm:border-b sm:border-[#EAE8E3]">Christmas: breakfast, dinner and the bonfire</li>
+            <li class="py-2.5 sm:border-b sm:border-[#EAE8E3]">New Year: fireworks and live music</li>
+            <li class="py-2.5 sm:border-b sm:border-[#EAE8E3]">Wood-fired bonfire nightly on the 2,200 sq ft lawn</li>
+            <li class="py-2.5 sm:border-b sm:border-[#EAE8E3]">24-hour hot water and dual DG power backup</li>
+            <li class="py-2.5 sm:border-b sm:border-[#EAE8E3]">150 Mbps fibre Wi-Fi</li>
+            <li class="py-2.5">Gated parking, and pets at no surcharge</li>
           </ul>
 
           <p>
@@ -302,7 +294,7 @@ const waFestiveLink = generateWhatsAppLink(
                 <tr><td class="px-4 py-3 font-semibold text-[#0E2C21]">Nainital</td><td class="px-4 py-3">26 km</td><td class="px-4 py-3">45 min</td><td class="px-4 py-3">Vehicle entry restricted 30 Dec to 1 Jan in recent years</td></tr>
                 <tr><td class="px-4 py-3 font-semibold text-[#0E2C21]">Mukteshwar Dham</td><td class="px-4 py-3">25 km</td><td class="px-4 py-3">45 min</td><td class="px-4 py-3">Quietest before 10 AM</td></tr>
                 <tr><td class="px-4 py-3 font-semibold text-[#0E2C21]">Kainchi Dham</td><td class="px-4 py-3">22 km</td><td class="px-4 py-3">45 min</td><td class="px-4 py-3">Morning darshan, go early</td></tr>
-                <tr><td class="px-4 py-3 font-semibold text-[#0E2C21]">Kathgodam railhead</td><td class="px-4 py-3">60 km</td><td class="px-4 py-3">2 hrs</td><td class="px-4 py-3">Book the cab before you travel over the holidays</td></tr>
+                <tr><td class="px-4 py-3 font-semibold text-[#0E2C21]">Kathgodam railhead</td><td class="px-4 py-3">43 km</td><td class="px-4 py-3">~1.5 hrs</td><td class="px-4 py-3">Book the cab before you travel over the holidays</td></tr>
               </tbody>
             </table>
           </div>
@@ -357,7 +349,7 @@ const waFestiveLink = generateWhatsAppLink(
           <p>
             Rs 6,000 a night at Christmas and Rs 16,000 for two over New Year are our direct rates. Booking with us rather
             than through MakeMyTrip, Goibibo or Booking.com also puts you first in line for the 180
-            degree view room upgrades, which over these dates is the thing worth having.
+            degree view room upgrades, which matter most over these dates.
           </p>
 
           <DirectVsOtaTable />
@@ -366,48 +358,24 @@ const waFestiveLink = generateWhatsAppLink(
             New Year packages near Delhi: Frequently Asked Questions
           </h2>
 
-          <div class="space-y-4 my-6">
+          <div class="divide-y divide-[#EAE8E3] border-t border-b border-[#EAE8E3] my-6">
             {festiveFaqs.map((faq, index) => (
-              <div class="bg-white p-5 rounded-sm border border-[#EAE8E3] shadow-xs space-y-2">
-                <h3 class="text-base font-bold text-[#0E2C21] flex items-start gap-2">
-                  <span class="text-[#7A6038]">Q{index + 1}:</span>
+              <div class="py-5 space-y-2">
+                <h3 class="text-base font-semibold text-[#0E2C21] flex items-start gap-2">
+                  <span class="text-[#7A6038] text-xs font-semibold uppercase tracking-wider mt-1">Q{index + 1}</span>
                   <span>{faq.question}</span>
                 </h3>
-                <p class="text-sm text-gray-700 font-light leading-relaxed pl-6">{faq.answer}</p>
+                <p class="text-sm text-gray-700 font-light leading-relaxed pl-7">{faq.answer}</p>
               </div>
             ))}
           </div>
 
-          <div class="bg-[#0E2C21] text-white p-8 sm:p-10 rounded-sm shadow-md my-8 space-y-4 text-center">
-            <span class="text-xs font-bold uppercase tracking-wider text-[#B0966D] block">
-              Christmas From Rs 6,000 &bull; New Year Rs 16,000 for Two, 2 Nights
-            </span>
-            <h3 class="text-2xl sm:text-3xl font-bold font-display text-white">
-              Check what is left for Christmas and New Year
-            </h3>
-            <p class="text-sm sm:text-base text-gray-200 font-light max-w-2xl mx-auto">
-              Send your dates and group size. You get back what is actually available, the full
-              inclusions, the minimum nights for those dates and the cancellation terms, in one
-              message from the property rather than a call centre.
-            </p>
-            <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
-              <a href={waFestiveLink} target="_blank" rel="noopener noreferrer"
-                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 bg-[#25D366] hover:bg-[#1EBE5D] text-white font-bold text-sm rounded-sm shadow-md transition-all duration-300">
-                <span>WhatsApp +91-7505029696</span>
-              </a>
-              <a href="/book-now/"
-                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 bg-[#B0966D] hover:bg-[#C4A77D] text-[#0E2C21] font-bold text-sm rounded-sm transition-all duration-300 shadow-sm">
-                <span>Check Rates and Book Direct</span>
-              </a>
-            </div>
-          </div>
-
-          <div class="bg-white p-6 sm:p-8 rounded-sm border border-[#EAE8E3] shadow-xs flex flex-col sm:flex-row items-start sm:items-center gap-5 my-8">
+          <div class="border-t border-[#EAE8E3] pt-8 flex flex-col sm:flex-row items-start sm:items-center gap-5 my-8">
             <img src="/images/Gaurav-pandey-casa-de-bello.webp" alt="Gaurav Pandey, Managing Director & Founder, Casa De Bello Pvt Ltd"
-              class="w-16 h-16 rounded-full object-cover border-2 border-[#B0966D] shrink-0" width="64" height="64" loading="lazy" />
+              class="w-16 h-16 rounded-full object-cover border border-[#B0966D] shrink-0" width="64" height="64" loading="lazy" />
             <div class="space-y-1.5">
-              <span class="text-[11px] font-bold uppercase tracking-wider text-[#7A6038] block">About the Author and On-Site Host</span>
-              <h4 class="text-lg font-bold text-[#0E2C21]">Gaurav Pandey</h4>
+              <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#7A6038] block">About the Author and On-Site Host</span>
+              <h4 class="text-lg font-semibold text-[#0E2C21]">Gaurav Pandey</h4>
               <p class="text-xs sm:text-sm text-gray-600 font-light leading-relaxed">
                 Gaurav Pandey is the Managing Director &amp; Founder of <a href="https://casadebello.com/" target="_blank" rel="noopener noreferrer" class="text-[#7A6038] underline font-semibold">Casa De Bello Pvt Ltd</a>
                 and heads Whispering Pines Resort at Malla Ramgarh on the Bhowali-Ramgarh-Mukteshwar
@@ -422,6 +390,8 @@ const waFestiveLink = generateWhatsAppLink(
 
         <BlogShareBar title={pageTitle} url={canonicalUrl} description={pageDescription}
           label="Planning the festive trip with family? Send them this" className="mt-8 mb-4" />
+
+        <BlogRelatedGuides currentSlug="new-year-packages-near-delhi" />
       </div>
     </div>
   </article>

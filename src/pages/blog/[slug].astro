@@ -3,6 +3,7 @@ import Layout from '../../layouts/Layout.astro';
 import BlogContent from "../../components/BlogContent";
 import BlogShareBar from "../../components/BlogShareBar.astro";
 import DirectVsOtaTable from "../../components/DirectVsOtaTable.astro";
+import BlogRelatedGuides from "../../components/BlogRelatedGuides.astro";
 import { BLOG_POSTS } from '../../data/blogPosts.tsx';
 
 export async function getStaticPaths() {
@@ -18,7 +19,7 @@ if (!post) {
   throw new Error(`Blog post not found for slug: ${slug}`);
 }
 
-const relatedPosts = BLOG_POSTS.filter((p) => p.slug !== slug).slice(0, 3);
+const canonicalUrl = `https://whisperingpinesresort.in/blog/${post.slug}/`;
 
 const schemaData = [
   {
@@ -26,14 +27,14 @@ const schemaData = [
     "@type": "BlogPosting",
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": `https://whisperingpinesresort.in/blog/${post.slug}/`
+      "@id": canonicalUrl
     },
     "headline": post.title,
     "image": [post.imageUrl.startsWith("http") ? post.imageUrl : `https://whisperingpinesresort.in${post.imageUrl}`],
     "datePublished": new Date(post.date).toISOString(),
     "dateModified": new Date(post.updatedDate ?? post.date).toISOString(),
     "description": post.excerpt,
-    "url": `https://whisperingpinesresort.in/blog/${post.slug}/`,
+    "url": canonicalUrl,
     "author": {
       "@type": "Person",
       "name": "Gaurav Pandey",
@@ -63,7 +64,7 @@ const schemaData = [
     "telephone": "+91-7505029696",
     "url": "https://whisperingpinesresort.in/",
     "petsAllowed": true,
-    "priceRange": "₹3999 - ₹15999",
+    "priceRange": "₹3,500 - ₹12,000",
     "hasMap": "https://maps.google.com/?cid=8386667112972057918",
     "geo": {
       "@type": "GeoCoordinates",
@@ -83,8 +84,8 @@ const schemaData = [
       "https://maps.google.com/?cid=8386667112972057918",
       "https://www.google.com/travel/hotels/entity/ChgIvvqZseCp27F0GgwvZy8xaGR6ejNrcDcQAQ",
       "https://casadebello.com/",
-      "https://www.instagram.com/casadebello/",
-      "https://www.facebook.com/casadebello/"
+      "https://www.instagram.com/whisperingpines.casa",
+      "https://facebook.com/whisperingpinesbycasadebello"
     ]
   },
   ...(post.faqSchema ? [post.faqSchema] : []),
@@ -92,10 +93,11 @@ const schemaData = [
 ];
 ---
 
-<Layout 
+<Layout
   title={post.seoTitle ?? `${post.title} | Whispering Pines Resort Mukteshwar`}
   description={post.seoDescription ?? post.excerpt}
   image={post.imageUrl}
+  canonical={canonicalUrl}
 >
   <Fragment slot="head">
     <link rel="preload" as="image" href={post.imageUrl} fetchpriority="high" />
@@ -106,73 +108,77 @@ const schemaData = [
   </Fragment>
 
   <div class="relative w-full bg-[#FAF9F6] text-[#0E2C21] overflow-x-hidden selection:bg-[#B0966D] selection:text-[#0E2C21]">
+    <div class="pt-28 pb-20 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
 
-    <div class="pt-28 pb-20 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto space-y-12">
-      {/* Back Button */}
-      <a 
-        href="/blog/"
-        class="inline-flex items-center gap-2 text-xs font-bold text-[#0E2C21] hover:text-[#7A6038] focus:outline-none focus:ring-2 focus:ring-[#7A6038] transition-colors group bg-white px-4 py-2 rounded-full border border-[#EAE8E3] shadow-sm"
-        aria-label="Back to All Blog Articles"
-      >
-        <svg class="w-4 h-4 transform group-hover:-translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
-          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
-        </svg>
-        Back to All Articles
-      </a>
+      <nav aria-label="Breadcrumb" class="mb-8 flex flex-wrap items-center gap-2 text-xs font-sans text-[#2C3531]/70">
+        <a href="/" class="hover:text-[#0E2C21] transition-colors">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="/blog/" class="hover:text-[#0E2C21] transition-colors">Travel Guides</a>
+        <span aria-hidden="true">/</span>
+        <span class="text-[#0E2C21] font-medium truncate max-w-[260px] sm:max-w-md">{post.title}</span>
+      </nav>
 
-      {/* Article Header */}
-      <article class="bg-white p-6 sm:p-10 md:p-12 rounded-sm shadow-sm border border-[#EAE8E3] space-y-8">
-        <div class="space-y-4">
-          <div class="flex flex-wrap items-center gap-3 text-xs font-medium text-gray-500">
-            <span class="bg-[#0E2C21] text-[#B0966D] text-[11px] font-semibold uppercase px-3 py-1 rounded-full shadow-sm">
-              Himalayan Guide
+      <article class="space-y-8">
+        <header class="space-y-5 pb-7 border-b border-[#0E2C21]/15">
+          <div class="flex flex-wrap items-center gap-x-3 gap-y-1 text-xs font-sans tabular-nums">
+            <span class="uppercase tracking-[0.14em] text-[#7A6038] font-semibold">
+              {post.category ?? 'Travel Guide'}
             </span>
-            <span class="inline-flex items-center gap-1">
-              <svg class="w-3.5 h-3.5 text-[#B0966D]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
-              </svg>
-              {post.date}
-            </span>
-            {post.updatedDate && (
+            <span class="text-[#0E2C21]/30" aria-hidden="true">·</span>
+            <span class="text-[#2C3531]/75">{post.date}</span>
+            {post.updatedDate && post.updatedDate !== post.date && (
               <>
-                <span>•</span>
-                <span>Updated {post.updatedDate}</span>
+                <span class="text-[#0E2C21]/30" aria-hidden="true">·</span>
+                <span class="text-[#2C3531]/75">Updated {post.updatedDate}</span>
               </>
             )}
-            <span>•</span>
-            <span class="inline-flex items-center gap-1">
-              <svg class="w-3.5 h-3.5 text-[#B0966D]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-              </svg>
-              {post.readTime}
-            </span>
+            <span class="text-[#0E2C21]/30" aria-hidden="true">·</span>
+            <span class="text-[#2C3531]/75">{post.readTime}</span>
           </div>
 
-          <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold font-display text-[#0E2C21] leading-tight">
+          <h1 class="text-3xl sm:text-4xl md:text-[44px] font-medium font-display text-[#0E2C21] leading-[1.12] tracking-[-0.02em] text-balance">
             {post.title}
           </h1>
 
-          <div class="pt-4 flex items-center gap-3 border-t border-gray-100">
-            <img
-              src="/images/Gaurav-pandey-casa-de-bello.webp"
-              alt="Gaurav Pandey"
-              class="w-10 h-10 rounded-full object-cover border border-[#B0966D] shrink-0 shadow-sm"
-              width="40"
-              height="40"
-              loading="lazy"
-            />
-            <div>
-              <p class="text-xs font-bold text-[#0E2C21]">Written by Gaurav Pandey</p>
-              <p class="text-[11px] text-gray-500 font-light">Managing Director & Founder, Casa De Bello Pvt Ltd • Malla Ramgarh</p>
+          {/* Single unified E-E-A-T host byline */}
+          <div class="pt-2 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+              <img
+                src="/images/Gaurav-pandey-casa-de-bello.webp"
+                alt="Gaurav Pandey, Managing Director and Founder, Casa De Bello Pvt Ltd"
+                class="w-11 h-11 rounded-full object-cover border border-[#8A6F4A] shrink-0"
+                width="44"
+                height="44"
+                loading="lazy"
+              />
+              <div class="text-xs leading-snug">
+                <p class="font-semibold text-[#0E2C21]">Gaurav Pandey</p>
+                <p class="text-[#2C3531]/75">
+                  Managing Director &amp; Founder, Casa De Bello Pvt Ltd · <a href="https://maps.google.com/?cid=8386667112972057918" target="_blank" rel="noopener noreferrer" class="text-[#7A6038] underline underline-offset-2 hover:text-[#0E2C21]">Malla Ramgarh (4.6★, 440 reviews)</a>
+                </p>
+              </div>
             </div>
+
+            <a
+              href="https://wa.me/917505029696?text=Hi%20Gaurav!%20I%20am%20reading%20your%20travel%20guide%20and%20would%20like%20direct%20room%20rates."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="shrink-0 inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-[#25D366] hover:bg-[#1EBE5D] text-white font-semibold text-xs uppercase tracking-[0.08em] rounded-[2px] transition-colors"
+            >
+              <svg class="w-4 h-4 shrink-0 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+                <path d="M12 0C5.373 0 0 5.373 0 12c0 2.116.554 4.1 1.523 5.823L0 24l6.344-1.498A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.792 9.792 0 01-5.002-1.374l-.359-.213-3.765.889.953-3.676-.234-.376A9.794 9.794 0 012.182 12C2.182 6.574 6.574 2.182 12 2.182S21.818 6.574 21.818 12 17.426 21.818 12 21.818z"/>
+              </svg>
+              <span>Ask Host</span>
+            </a>
           </div>
-        </div>
+        </header>
 
         {/* Feature Hero Image */}
-        <div class="w-full overflow-hidden rounded-sm border border-gray-100 shadow-sm bg-[#0E2C21]">
-          <img 
-            src={post.imageUrl} 
-            alt={post.imageAlt ?? post.title} 
+        <figure class="w-full overflow-hidden border border-[#0E2C21]/10 bg-[#0E2C21]">
+          <img
+            src={post.imageUrl}
+            alt={post.imageAlt ?? post.title}
             width="1200"
             height="675"
             class="w-full h-auto block"
@@ -180,121 +186,27 @@ const schemaData = [
             fetchpriority="high"
             decoding="async"
           />
-        </div>
+        </figure>
 
-        {/* Share Bar Top */}
-        <BlogShareBar
-          title={post.title}
-          url={`https://whisperingpinesresort.in/blog/${post.slug}/`}
-          description={post.excerpt}
-          label="Planning a trip? Share this guide with your travel group"
-          className="my-6"
-        />
-
-        {/* Verified Host E-E-A-T Attribution Bar */}
-        <div class="bg-[#FAF9F6] p-4 sm:p-5 rounded-sm border border-[#EAE8E3] flex flex-col sm:flex-row items-center justify-between gap-4 my-6">
-          <div class="flex items-center gap-3.5">
-            <img
-              src="/images/Gaurav-pandey-casa-de-bello.webp"
-              alt="Gaurav Pandey — Managing Director & Founder, Casa De Bello"
-              class="w-12 h-12 rounded-full object-cover border-2 border-[#8A6F4A] shrink-0 shadow-xs"
-              width="48"
-              height="48"
-              loading="lazy"
-            />
-            <div>
-              <span class="text-[11px] font-bold uppercase tracking-wider text-[#7A6038] block">On-site host &amp; reviewer</span>
-              <p class="text-xs sm:text-sm font-bold text-[#0E2C21]">Reviewed by Gaurav Pandey — Managing Director & Founder, Casa De Bello</p>
-              <p class="text-xs text-gray-600 font-light">1,780m Malla Ramgarh Ridge • 180° Nanda Devi View From All Rooms • Direct WhatsApp: +91 75050 29696</p>
-            </div>
-          </div>
-          <a
-            href="https://wa.me/917505029696?text=Hi%20Gaurav!%20I'm%20reading%20your%20travel%20guide%20and%20would%20like%20to%20claim%20the%20up%20to%2020%25%20Direct%20Booking%20Discount."
-            target="_blank"
-            rel="noopener noreferrer"
-            class="shrink-0 inline-flex items-center gap-1.5 px-4 py-2 bg-[#25D366] hover:bg-[#1EBE5D] text-white font-bold text-xs rounded-sm shadow-xs transition-all"
-          >
-            <span>💬 Ask Host on WhatsApp</span>
-          </a>
-        </div>
-
-        {/* Direct vs OTA Table */}
-        <DirectVsOtaTable className="my-6" />
-
-        {/* Body Content */}
-        <div class="prose prose-lg max-w-none text-[#2C3531] font-light leading-relaxed prose-headings:font-display prose-headings:text-[#0E2C21] prose-a:text-[#0E2C21] prose-a:font-semibold prose-a:underline">
+        {/* Body Content leads directly below hero image (no boilerplate blocking the answer) */}
+        <div class="prose prose-lg max-w-none text-[#2C3531] font-sans leading-[1.7] prose-headings:font-display prose-headings:font-medium prose-headings:text-[#0E2C21] prose-a:text-[#7A6038] prose-a:font-semibold prose-a:underline prose-a:underline-offset-4 hover:prose-a:text-[#0E2C21]">
           <BlogContent content={post.content} excerpt={post.excerpt} />
         </div>
 
-        {/* Share Bar Bottom */}
+        {/* Direct vs OTA Comparison placed after article prose */}
+        <DirectVsOtaTable />
+
+        {/* Share Bar */}
         <BlogShareBar
           title={post.title}
-          url={`https://whisperingpinesresort.in/blog/${post.slug}/`}
+          url={canonicalUrl}
           description={post.excerpt}
-          label="Found this guide helpful? Share it with your friends or family"
-          className="mt-8 mb-4"
+          label="Share this Kumaon guide with your travel group"
+          className="pt-4"
         />
       </article>
 
-      {/* Related Articles Section */}
-      {relatedPosts.length > 0 && (
-        <section class="space-y-6 pt-6">
-          <h2 class="text-2xl font-bold font-display text-[#0E2C21]">
-            Explore More Himalayan Guides
-          </h2>
-          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {relatedPosts.map((rel) => {
-              const relUrl = rel.customUrl || `/blog/${rel.slug}/`;
-              return (
-                <a 
-                  href={relUrl}
-                  class="bg-white rounded-sm border border-[#EAE8E3] p-5 shadow-sm hover:shadow-md hover:border-[#8A6F4A]/30 transition-all duration-300 flex flex-col justify-between group"
-                >
-                  <div class="space-y-3">
-                    <div class="h-36 w-full rounded-sm overflow-hidden mb-3">
-                      <img src={rel.imageUrl} alt={rel.title} class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-                    </div>
-                    <span class="text-[10px] text-gray-500 font-medium">{rel.readTime}</span>
-                    <h3 class="text-sm font-bold text-[#0E2C21] group-hover:text-[#7A6038] transition-colors line-clamp-2 leading-snug">
-                      {rel.title}
-                    </h3>
-                  </div>
-                  <span class="text-xs font-semibold text-[#0E2C21] group-hover:text-[#7A6038] transition-colors mt-4 flex items-center gap-1">
-                    Read Guide →
-                  </span>
-                </a>
-              );
-            })}
-          </div>
-        </section>
-      )}
-
-      {/* Callout Card */}
-      <section class="bg-gradient-to-br from-[#0E2C21] to-[#133A2B] text-white rounded-sm p-8 border border-[#8A6F4A]/30 text-center space-y-4">
-        <h3 class="text-2xl font-bold font-display text-white">Experience Whispering Pines Resort</h3>
-        <p class="text-sm text-gray-300 font-light max-w-xl mx-auto">
-          Book your luxury stay with 180° Himalayan valley views from every room in Malla Ramgarh near Mukteshwar.
-        </p>
-        <div class="pt-2 flex flex-col sm:flex-row items-center justify-center gap-4">
-          <a
-            href="https://wa.me/917505029696?text=Hi!%20I%20want%20to%20claim%20the%20up%20to%2020%25%20Direct%20Booking%20Discount%20at%20Whispering%20Pines%20Resort."
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-flex flex-col items-center justify-center bg-[#25D366] hover:bg-[#1EBE5D] text-white font-bold text-xs px-6 py-3 rounded-full shadow-md transition-all duration-300"
-          >
-            <span class="uppercase tracking-wider">💬 Book Direct on WhatsApp (+91 75050 29696)</span>
-            <span class="text-[11px] font-medium text-white/95 mt-0.5">Save Up to 20% Direct • ⚡ &lt; 5m reply</span>
-          </a>
-          <a
-            href="https://url.bookingjini.com/be/8811"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="inline-block bg-[#B0966D] hover:bg-[#C4A77D] text-[#0E2C21] font-bold text-xs px-6 py-3.5 rounded-full shadow-md uppercase tracking-wider transition-all duration-300"
-          >
-            Check Rates &amp; Availability
-          </a>
-        </div>
-      </section>
+      <BlogRelatedGuides currentSlug={post.slug} />
     </div>
   </div>
 </Layout>
