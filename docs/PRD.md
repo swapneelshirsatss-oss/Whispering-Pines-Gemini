@@ -16,7 +16,6 @@ Direct bookings and WhatsApp/phone enquiries instead of OTA bookings.
 - /things-to-do-near-mukteshwar/
 - /destination-wedding-uttarakhand/
 - /corporate-offsite-resort-mukteshwar/
-- /clarks-exotica-resort-ramgarh-mukteshwar/
 - /contact-whispering-pines-resort-mukteshwar/
 - /gallery/
 - /reviews/

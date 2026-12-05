@@ -41,8 +41,8 @@ export const RESORT_CONTACT = {
   rating: {
     value: "4.6",
     ratingValue: 4.6,
-    reviewCount: "433",
-    reviewCountNumeric: 433,
+    reviewCount: "440",
+    reviewCountNumeric: 440,
     source: "Google Reviews",
     ratingUrl: "https://maps.google.com/?cid=8386667112972057918"
   },
@@ -601,8 +601,8 @@ export const CONTACT_FAQS: FAQItem[] = [
   },
   {
     category: "Rooms & Villa",
-    question: "What is the difference between the Private Villa and the Deluxe Suites at Whispering Pines?",
-    answer: "The Private Villa at Whispering Pines is an entire standalone stone and cedar estate sleeping up to 10 guests across 3 king bedrooms, a premium loft, 3 en-suite bathrooms, a private fireplace living room and an exclusive orchard yard with outdoor BBQ — ideal for large families and groups who want complete privacy. The Deluxe Skylight Suite is a top-floor attic suite for 2 to 3 guests featuring glass skylight ceilings for star-gazing, a cedar pine valley-view deck and rain shower bathroom — ideal for couples and honeymooners seeking an intimate mountain escape."
+    question: "What room categories are available at Whispering Pines Resort?",
+    answer: "Whispering Pines offers four Himalayan-view room categories matching our official booking engine: Deluxe Rooms with Himalayan View (king bed, sleeps 2), Premium room with Himalayan view (cedar-panelled queen room, sleeps 2), Cottage Room With Himalayan View (private garden sit-out, sleeps 2), and Family Twin-Bed Room With Himalayan View (twin king beds and valley balcony, sleeps 4). For larger family groups of up to 10 guests, the standalone 3-BHK Private Villa is also available."
   },
   {
     category: "Booking & Pricing",
@@ -657,7 +657,7 @@ export const CONTACT_FAQS: FAQItem[] = [
   {
     category: "Rooms & Villa",
     question: "What room type at Whispering Pines is best for a honeymoon couple?",
-    answer: "The Deluxe Skylight Suite is the most popular room choice for honeymooning couples at Whispering Pines Resort. It features glass skylight ceilings for intimate star-gazing nights, a private cedar pine deck overlooking the Bhowali-Ramgarh valley, a rain shower bathroom and direct orchard garden views. For couples seeking maximum privacy, the Private Villa with its standalone stone fireplace living room, private orchard yard and BBQ terrace offers a completely secluded honeymoon experience with 180 degree Nanda Devi Himalayan panoramas."
+    answer: "Our Premium room with Himalayan view (cedar-panelled heated room facing the snow peaks) and Cottage Room With Himalayan View (with its own private garden sit-out and king bed) are the most popular choices for couples and honeymooners at Whispering Pines Resort. Both enjoy unobstructed 180 degree Nanda Devi and Trishul Himalayan views, 24/7 hot water, and quiet privacy in Malla Ramgarh."
   },
   {
     category: "Rooms & Villa",

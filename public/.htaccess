@@ -33,9 +33,6 @@ ErrorDocument 404 /404.html
   RewriteRule ^why-ramgarh-is-the-fruit-bowl-of-kumaon/?$ https://whisperingpinesresort.in/blog/ramgarh-fruit-bowl-of-kumaon/ [R=301,L]
   RewriteRule ^blog/why-ramgarh-is-the-fruit-bowl-of-kumaon/?$ https://whisperingpinesresort.in/blog/ramgarh-fruit-bowl-of-kumaon/ [R=301,L]
   RewriteRule ^ramgarh-fruit-bowl-of-kumaon/?$ https://whisperingpinesresort.in/blog/ramgarh-fruit-bowl-of-kumaon/ [R=301,L]
-  RewriteRule ^blog/clarks-exotica-resort-ramgarh-mukteshwar/?$ https://whisperingpinesresort.in/about-whispering-pines-resort-ramgarh/ [R=301,L]
-  RewriteRule ^clarks-exotica-resort-ramgarh-mukteshwar/?$ https://whisperingpinesresort.in/about-whispering-pines-resort-ramgarh/ [R=301,L]
-  RewriteRule ^blog/clarks-exotica-transition/?$ https://whisperingpinesresort.in/about-whispering-pines-resort-ramgarh/ [R=301,L]
 
   # Legacy WordPress & short alias pages
   RewriteRule ^about/?$ https://whisperingpinesresort.in/about-whispering-pines-resort-ramgarh/ [R=301,L]

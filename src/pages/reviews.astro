@@ -7,10 +7,10 @@ import RecentBookingNotification from "../components/RecentBookingNotification";
 ---
 
 <Layout 
-  title="Guest Reviews (4.6★ / 433+) | Whispering Pines Mukteshwar" 
-  description="Read 433+ verified guest reviews for Whispering Pines Resort near Mukteshwar (Malla Ramgarh). See why families, couples, and groups rate our 180° views 4.6★."
+  title="Guest Reviews (4.6★ / 440+) | Whispering Pines Mukteshwar" 
+  description="Read 440+ verified Google reviews (4.6★) for Whispering Pines Resort near Mukteshwar (Malla Ramgarh): 180° views, Kumaoni food, service & family stays."
 >
-  {/* No page-level schema: Layout prints the sitewide #hotel with the 4.6 / 433 Google rating. Self-serving
+  {/* No page-level schema: Layout prints the sitewide #hotel with the 4.6 / 440 Google rating. Self-serving
      Review markup was removed 28 Nov 2026 (Google ignores it; the three names were not in TESTIMONIALS). */}
 
   <div class="relative w-full bg-[#FAF9F6] text-[#0E2C21] overflow-x-hidden selection:bg-[#B0966D] selection:text-[#0E2C21]">
@@ -23,6 +23,71 @@ import RecentBookingNotification from "../components/RecentBookingNotification";
         <TestimonialList layout="grid" client:visible />
       </div>
     </div>
+
+    {/* SSR Guest Feedback Themes & Verified Property Facts (improves crawlable review depth) */}
+    <section class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-10 text-[#2C3531]">
+      <div class="space-y-3">
+        <span class="text-xs font-bold uppercase tracking-widest text-[#7A6038] block">Verified Google Feedback Summary</span>
+        <h2 class="text-2xl sm:text-3xl font-display font-bold text-[#0E2C21]">
+          What Guests Highlight Across 440+ Verified Google Reviews
+        </h2>
+        <p class="text-base text-gray-700 font-light leading-relaxed">
+          Whispering Pines Resort by Casa De Bello holds a <strong>4.6★ rating across 440+ verified reviews on Google</strong> (view live reviews on <a href="https://maps.google.com/?cid=8386667112972057918" target="_blank" rel="noopener noreferrer" class="text-[#0E2C21] font-semibold underline">Google Maps</a>). Guests visiting Malla Ramgarh from Delhi NCR, Noida, Gurugram, and across India consistently call out four strengths: unobstructed 180° Himalayan views from every room, warm Kumaoni staff hospitality, freshly cooked food, and quiet fruit-orchard grounds away from Nainital Mall Road crowds.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div class="bg-white p-6 rounded-sm border border-[#EAE8E3] space-y-2.5">
+          <h2 class="text-xl font-display font-bold text-[#0E2C21]">
+            What Families &amp; Kainchi Dham Pilgrims Mention
+          </h2>
+          <p class="text-sm text-gray-700 font-light leading-relaxed">
+            Multi-generational families and devotees visiting Neem Karoli Baba Ashram (22 km / ~45 min drive via Bhowali) highlight clean, spacious rooms, step-free ground-floor access for elderly parents, pure-veg and Satvik meals on request, and gated on-site parking for 25+ cars. Pet parents also note our enclosed fruit orchard lawns and ₹0 pet surcharge.
+          </p>
+          <p class="text-xs text-gray-600">
+            Planning a darshan trip? Read our <a href="/blog/resort-stay-near-kainchi-dham/" class="text-[#0E2C21] font-semibold underline">resort near Kainchi Dham</a> guide or compare our <a href="/suites-cottages-ramgarh-resort/" class="text-[#0E2C21] font-semibold underline">Himalayan-view rooms in Mukteshwar near Nainital</a>.
+          </p>
+        </div>
+
+        <div class="bg-white p-6 rounded-sm border border-[#EAE8E3] space-y-2.5">
+          <h2 class="text-xl font-display font-bold text-[#0E2C21]">
+            What Couples &amp; Weekend Travellers Love Most
+          </h2>
+          <p class="text-sm text-gray-700 font-light leading-relaxed">
+            Couples and Delhi weekenders frequently praise sunrise views of Nanda Devi and Trishul directly from their balconies, crisp mountain air at 1,780 metres, nightly wood-fired bonfires, and hearty Kumaoni and multi-cuisine meals. Reliable room heating, 24/7 hot water, dual generator backup, and 150 Mbps fiber Wi-Fi keep every season comfortable.
+          </p>
+          <p class="text-xs text-gray-600">
+            Ready to plan your dates? <a href="/book-now/" class="text-[#0E2C21] font-semibold underline">Book Whispering Pines direct (up to 20% off)</a> or call our Malla Ramgarh desk on <a href="tel:+917505029696" class="text-[#0E2C21] font-semibold underline">075050 29696</a>.
+          </p>
+        </div>
+      </div>
+
+      <div class="bg-[#0E2C21] text-[#FAF9F6] p-6 sm:p-8 rounded-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div class="space-y-1">
+          <h2 class="text-xl font-display font-bold text-white">Read Live Guest Reviews or Check Direct Rates</h2>
+          <p class="text-xs sm:text-sm text-white/80 font-light">
+            Check-in 1:00 PM • Check-out 11:00 AM • 24-hour front desk • Operated by Casa De Bello Pvt Ltd, Malla Ramgarh (263137)
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-3 shrink-0">
+          <a
+            href="https://maps.google.com/?cid=8386667112972057918"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-4 py-2.5 bg-white/10 hover:bg-white/20 border border-white/25 text-white text-xs font-bold rounded-sm transition-colors"
+          >
+            View 440+ Reviews on Google Maps
+          </a>
+          <a
+            href="/book-now/"
+            class="px-4 py-2.5 bg-[#25D366] hover:bg-[#1EBE5D] text-white text-xs font-bold rounded-sm transition-colors"
+          >
+            Book Direct (Up to 20% Off) →
+          </a>
+        </div>
+      </div>
+    </section>
+
     <RecentBookingNotification client:idle />
   </div>
 </Layout>
