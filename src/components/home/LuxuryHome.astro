@@ -3,16 +3,17 @@
 // no React, no carousel library, CSS scroll-snap slider, Astro-optimised images.
 // Data comes from src/data.ts so rooms, reviews and contact stay in one place.
 import { Image, getImage } from 'astro:assets';
-import { ROOMS_INVENTORY, TESTIMONIALS, RESORT_CONTACT } from '../../data';
+import { TESTIMONIALS, RESORT_CONTACT } from '../../data';
 import hero1 from '../../assets/images/Whispering-pines-balcony-view-nanital.avif';
 import hero2 from '../../assets/images/lounge-area-inwhispering-pines-resort-by-casa-de-bello.avif';
 import hero3 from '../../assets/images/outside-view-from-resort-hotel.avif';
 import heroBalcony from '../../assets/images/whispering-pines-balcony-valley-view.jpg';
 import heroCloudSea from '../../assets/images/view-from-resort-cloud-sea.jpg';
-import villaImg from '../../assets/images/villa_in_nanital.avif';
-import skylightImg from '../../assets/images/Delux_room_Whispering_pines_mukteshwar.avif';
-import familyImg from '../../assets/images/Family_Twin_Room_Near_nainital.avif';
-import cedarImg from '../../assets/images/Group_booking_nainital_resort.avif';
+// Room photography & names matched 1-to-1 with /book-now/ (BookingJini categories).
+import deluxeRoomImg from '../../assets/images/rooms/Deluxe-Rooms-with-Himalayan-View.avif';
+import premiumRoomImg from '../../assets/images/rooms/Premium-room-with-Himalayan-view.avif';
+import cottageRoomImg from '../../assets/images/rooms/Cottage-Room-With-Himalayan-View.avif';
+import familyRoomImg from '../../assets/images/rooms/Family-Twin-Bed-Room-With-Himalayan-View.avif';
 import diningImg from '../../assets/images/Restaurant-cafe-ramgarh.avif';
 import band1 from '../../assets/images/Private-Dining-Area-resort-near-mukteshwar.avif';
 import band2 from '../../assets/images/Premiuam-villa-room.avif';
@@ -30,11 +31,37 @@ const heroSlides = [
 const mobileSrc = await Promise.all(heroSlides.map((s) =>
   getImage({ src: s.mobile, widths: [480, 750, 1080], format: 'webp', quality: 70 })));
 
-const roomImg: Record<string, ImageMetadata> = {
-  'entire-cottage': villaImg, 'delux-room': skylightImg, 'orchard-room': familyImg, 'cedar-room': cedarImg,
-};
-// Room names in data.ts carry SEO tails ("Private Villa — The Ultimate..."); cards show the short name.
-const rooms = ROOMS_INVENTORY.map((r) => ({ ...r, short: r.name.split(' — ')[0], img: roomImg[r.id] }));
+// Exact 4 room names & photos matched with /book-now/ (BookingJini engine).
+const rooms = [
+  {
+    id: 'deluxe',
+    name: 'Deluxe Rooms with Himalayan View',
+    meta: 'King Bed · Sleeps 2',
+    img: deluxeRoomImg,
+    alt: 'Deluxe Rooms with Himalayan View at Whispering Pines Resort, Malla Ramgarh, Mukteshwar',
+  },
+  {
+    id: 'premium',
+    name: 'Premium room with Himalayan view',
+    meta: 'Queen Bed · Sleeps 2',
+    img: premiumRoomImg,
+    alt: 'Premium room with Himalayan view at Whispering Pines Resort, Mukteshwar',
+  },
+  {
+    id: 'cottage',
+    name: 'Cottage Room With Himalayan View',
+    meta: 'Garden Sit-out · Sleeps 2',
+    img: cottageRoomImg,
+    alt: 'Cottage Room With Himalayan View at Whispering Pines Resort, Mukteshwar',
+  },
+  {
+    id: 'familysuite',
+    name: 'Family Twin-Bed Room With Himalayan View',
+    meta: 'Twin King Beds · Sleeps 4 Guests',
+    img: familyRoomImg,
+    alt: 'Family Twin-Bed Room With Himalayan View at Whispering Pines Resort, Mukteshwar',
+  },
+];
 
 const perks = [
   { title: 'Up to 20% off direct', text: 'No MakeMyTrip or Booking.com commission added to your rate.' },
@@ -117,15 +144,15 @@ const rating = RESORT_CONTACT.rating;
 <section class="lx-section" id="rooms">
   <div class="lx-wrap">
     <header class="lx-head lx-reveal">
-      <h2>Rooms, suites and a private villa</h2>
+      <h2>Deluxe, Premium, Cottage &amp; Family Rooms</h2>
       <p>Every room has the 180° view. Pick by how many of you are coming.</p>
     </header>
     <div class="lx-grid4 lx-swipe">
       {rooms.map((r) => (
         <a class="lx-room lx-reveal" href="/suites-cottages-ramgarh-resort/">
-          <Image src={r.img} alt={`${r.short} at Whispering Pines Resort, Mukteshwar`} widths={[480, 800]} sizes="(max-width: 559px) 82vw, (max-width: 1000px) 50vw, 300px" quality={72} format="webp" />
-          <h3>{r.short}</h3>
-          <p class="lx-meta">{r.sizeSqFt && `${r.sizeSqFt.toLocaleString('en-IN')} sq ft · `}up to {r.maxOccupancy} guests</p>
+          <Image src={r.img} alt={r.alt} widths={[480, 800]} sizes="(max-width: 559px) 82vw, (max-width: 1000px) 50vw, 300px" quality={72} format="webp" />
+          <h3>{r.name}</h3>
+          <p class="lx-meta">{r.meta}</p>
           <p class="lx-more">View room →</p>
         </a>
       ))}

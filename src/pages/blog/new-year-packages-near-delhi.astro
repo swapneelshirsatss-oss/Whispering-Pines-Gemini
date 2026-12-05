@@ -5,7 +5,7 @@ import BlogShareBar from '../../components/BlogShareBar.astro';
 import DirectVsOtaTable from '../../components/DirectVsOtaTable.astro';
 
 const pageTitle = "New Year Packages Near Delhi: 2 Nights for Two at Rs 16,000";
-const pageDescription = "New Year near Delhi: Rs 16,000 for two, 2 nights (31 Dec to 2 Jan), with fireworks and live music at 1,780m. Christmas from Rs 6,000 a night. WhatsApp for dates.";
+const pageDescription = "New Year near Delhi: ₹16,000 for 2 guests, 2 nights (31 Dec–2 Jan) with fireworks & live music at 1,780 m. Christmas ₹6,000/room/night. WhatsApp dates.";
 const canonicalUrl = "https://whisperingpinesresort.in/blog/new-year-packages-near-delhi/";
 const ogImageUrl = "https://whisperingpinesresort.in/images/2027-new-year-in-the-himalayan-foothills.webp";
 const ogAltText = "2027 New Year in the Himalayan Foothills: bonfire lawn and festive stay at Whispering Pines Resort near Delhi";
@@ -174,8 +174,8 @@ const waFestiveLink = generateWhatsAppLink(
     </nav>
 
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pb-20 space-y-12">
-      <header class="bg-white p-6 sm:p-10 md:p-12 rounded-sm shadow-sm border border-[#EAE8E3] space-y-6">
-        <div class="space-y-4">
+      <div class="bg-white p-6 sm:p-10 md:p-12 rounded-sm shadow-sm border border-[#EAE8E3] space-y-6">
+        <header class="space-y-4">
           <div class="flex flex-wrap items-center gap-3 text-xs font-medium text-gray-500">
             <span class="bg-[#0E2C21] text-[#B0966D] text-[11px] font-semibold uppercase px-3 py-1 rounded-full shadow-xs">
               Festive Stay Guide
@@ -206,7 +206,7 @@ const waFestiveLink = generateWhatsAppLink(
               </p>
             </div>
           </div>
-        </div>
+        </header>
 
         <div class="w-full h-64 sm:h-96 md:h-[460px] overflow-hidden rounded-sm border border-gray-100 shadow-sm bg-gray-100">
           <img src={ogImageUrl} alt={ogAltText} width="1200" height="675"
@@ -220,7 +220,7 @@ const waFestiveLink = generateWhatsAppLink(
             <div>
               <span class="text-[11px] font-bold uppercase tracking-wider text-[#7A6038] block">On-site host</span>
               <p class="text-xs sm:text-sm font-bold text-[#0E2C21]">Gaurav Pandey, Managing Director & Founder, Casa De Bello</p>
-              <p class="text-xs text-gray-600 font-light">Malla Ramgarh, Bhowali-Ramgarh-Mukteshwar Rd, Mukteshwar 263137 &bull; 4.6 stars from 433 Google reviews &bull; WhatsApp +91 75050 29696</p>
+              <p class="text-xs text-gray-600 font-light">Malla Ramgarh, Bhowali-Ramgarh-Mukteshwar Rd, Mukteshwar 263137 &bull; 4.6 stars from 440 Google reviews &bull; WhatsApp +91 75050 29696</p>
             </div>
           </div>
           <a href={waFestiveLink} target="_blank" rel="noopener noreferrer"
@@ -422,7 +422,7 @@ const waFestiveLink = generateWhatsAppLink(
 
         <BlogShareBar title={pageTitle} url={canonicalUrl} description={pageDescription}
           label="Planning the festive trip with family? Send them this" className="mt-8 mb-4" />
-      </header>
+      </div>
     </div>
   </article>
 </Layout>

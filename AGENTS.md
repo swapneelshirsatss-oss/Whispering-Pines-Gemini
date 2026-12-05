@@ -67,7 +67,7 @@ Whenever designing landing pages, writing travel guides, or updating navigation/
   - **Leisure & Wellness Travelers**: Focus on slow living, crisp mountain air, orchard walks, pine forest tranquility, and unwinding.
   - **Pet Owners**: Highlight private enclosed orchard lawns and pet-welcoming cottage rooms.
   - **Weekend Escapes**: Target 6.5–7.5 hour drive searches from Delhi NCR.
-  - **Legacy Guests**: Target former brand keywords (*"Clarks Exotica Ramgarh"*) highlighting upgraded Casa De Bello hospitality.
+  - **Zero Third-Party Brands (5 Dec 2026 Ads Compliance)**: NEVER mention any former or third-party hotel brand anywhere on site, URLs, redirects, schema, `llms.txt`, metadata, or ads.
 - **Primary Drive-To Corridor (6–8h)**: Delhi/South Delhi, Gurugram, Noida, Ghaziabad, Faridabad, Meerut, Agra, Lucknow, Kanpur, Chandigarh.
 - **Secondary Metro Hubs**: Mumbai, Bengaluru, Kolkata, Pune, Ahmedabad, Surat (connecting via Pantnagar Airport PGH, IGI Airport DEL, Kathgodam KGM).
 - **Distance & Transit Matrix**: Maintain verified route data in `src/data/transitMatrix.ts` and embed `DistanceTransitMatrix.astro` across location-sensitive landing pages.
@@ -159,9 +159,9 @@ All copy, metadata, structured data, calculator models, and LLM text files must 
 - **Canonical Address**: `Malla Ramgarh, Bhowali-Ramgarh-Mukteshwar Rd, Mukteshwar, Nainital, Uttarakhand 263137`
 - **Direct Booking Offer**: "Up to 20% off direct + direct-only perks" (rates are dynamic; never "flat 25%", never "Best Rate Guaranteed" or any price guarantee). The separate 25% dining privilege at the restaurant is real.
 - **Official Booking Engines**: `https://casadebello-book.whisperingpinesresort.in/` (whitelabel) / `https://whisperingpinesresort.bookingjini.in/`
-- **Google Verified Rating**: `4.6★ (428 verified Google reviews)` (check the client profile before changing)
+- **Google Verified Rating**: `4.6★ (440 verified Google reviews)` (check the client profile before changing)
 - **Total Capacity & Inventory**: `25 premium rooms` + `1 standalone 3-BHK private alpine villa` (Sleeps up to 70 residential guests; outdoor lawn events & weddings up to 100 guests)
-- **Room Categories**: `3-BHK Private Alpine Villa`, `Deluxe Skylight Suite`, `Family Twin Room`, `Executive Cedar Suite` (Avoid calling them "stone cottages" or "homestays")
+- **Room Categories (confirmed 5 Dec 2026 — match `/book-now/` & BookingJini)**: `Deluxe Rooms with Himalayan View`, `Premium room with Himalayan view`, `Cottage Room With Himalayan View`, `Family Twin-Bed Room With Himalayan View` (never "stone cottages")
 - **Wi-Fi**: Dedicated `150 Mbps Enterprise Fiber Wi-Fi` across all rooms, lawns, and desks (Never say "ambient Wi-Fi")
 - **Amenities**: 2,200 sq ft Nanda Devi Lawn at 1,780m, working organic fruit orchards, wood-fired fireplaces, bonfire pits, pet-friendly lawns (**STRICT RULE [Neel, 18 Nov 2026]: The resort has NO swimming pool available. Never mention a pool in any copy, title, meta, schema, or ad.**)
 - **Key Distances & Transit Times**:
@@ -198,16 +198,13 @@ Whenever maintaining or refactoring bottom conversion bars or global tracking:
 ## Git & Version Control Rules
 
 - **No Auto-Commit or Auto-Push**: Do NOT perform automatic git commits or git pushes (`git commit`, `git push`). Make all code edits directly in project files and present them for review. Only commit or push to Git when explicitly requested by the user.
+- **GitHub-Only Deploy (5 Dec 2026)**: Always push/merge Whispering Pines via GitHub `main` (never Hostinger MCP). Benign `Deploy to GitHub Pages` fail (`✗ 1/2`) can be ignored; only `build` matters. If Hostinger fails to clone, click **Redeploy** in hPanel, then verify live `Last-Modified`.
 - **Windows PowerShell Command Chaining**: In Windows PowerShell (PS 5.1), avoid `&&` token chaining as it triggers syntax parse errors. Chain multiple terminal statements using `;` or execute them as distinct commands.
-
-
-
-
 
 ## GrowGuest standard: read first (added 2026-11-16)
 
 1. Client profile: `D:\AI-Skills-Vault\shared-context\client-profiles\whispering-pines.md`. This is the ground truth for name, address, phone, Maps ID, rooms and offers. If the profile and the website disagree, the profile wins. Ask before changing either.
-2. Project rules: the sections above in this `AGENTS.md`, plus `CLAUDE.md` and `.agents/AGENTS.md`.
+2. Project rules: the sections above in this `AGENTS.md` plus `CLAUDE.md`.
 3. `STATE.md`: where the last session stopped and what is open.
 4. `DESIGN.md`, then `docs/PRD.md`, `docs/ARCHITECTURE.md`, `docs/SEO_MARKETING.md`, `docs/TESTING.md`.
 

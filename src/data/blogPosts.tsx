@@ -27,7 +27,7 @@ export const BLOG_POSTS: BlogPostData[] = [
     slug: "best-hotels-for-couples-in-mukteshwar",
     title: "5 Best Hotels for Couples in Mukteshwar & Nearby",
     seoTitle: "5 Best Hotels for Couples in Mukteshwar & Nearby",
-    seoDescription: "Best hotels for couples in Mukteshwar compared: 5 stays in town, Dhanachuli and Malla Ramgarh, with rooms, dining, policies and what to check before booking.",
+    seoDescription: "Compare 5 romantic hotels for couples in Mukteshwar, Dhanachuli & Malla Ramgarh: snow-peak balconies, Skylight Suites (₹6,499), bonfires & direct rates.",
     excerpt: "Best hotels for couples in Mukteshwar compared: 5 stays in town, Dhanachuli and Malla Ramgarh, with rooms, dining, policies and what to check before booking.",
     date: "November 21, 2026",
     updatedDate: "November 21, 2026",
@@ -129,7 +129,7 @@ export const BLOG_POSTS: BlogPostData[] = [
           </a>{" "}
           (rated{" "}
           <a href="/reviews/" className="text-[#0E2C21] font-semibold underline">
-            4.6★ across 433 Google reviews
+            4.6★ across 440 Google reviews
           </a>
           ), which appears first. Compare the locations, facilities, and current rates to choose the stay that suits your trip.
         </blockquote>
@@ -1567,7 +1567,7 @@ export const BLOG_POSTS: BlogPostData[] = [
           "name": "Is Whispering Pines a good resort near Nainital for families, couples and tourists?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Rated 4.6★ from 433 verified Google reviews, Whispering Pines Resort by Casa De Bello in Malla Ramgarh offers 25 premium rooms and 1 standalone 3-BHK Private Alpine Villa with 180° Nanda Devi views from every room, 150 Mbps fiber Wi-Fi, and pet-friendly fruit orchards."
+            "text": "Yes. Rated 4.6★ from 440 verified Google reviews, Whispering Pines Resort by Casa De Bello in Malla Ramgarh offers 25 premium rooms and 1 standalone 3-BHK Private Alpine Villa with 180° Nanda Devi views from every room, 150 Mbps fiber Wi-Fi, and pet-friendly fruit orchards."
           }
         },
         {
@@ -1613,7 +1613,7 @@ export const BLOG_POSTS: BlogPostData[] = [
         <div className="aeo-direct-answer bg-[#FAF9F6] p-6 rounded-sm border-l-4 border-[#8A6F4A] shadow-sm space-y-2">
           <div className="text-xs font-bold text-[#7A6038] uppercase tracking-widest">Quick Answer: Where to Stay Near Mukteshwar</div>
           <p className="text-sm sm:text-base text-gray-700 leading-relaxed font-light">
-            <strong>Whispering Pines Resort by Casa De Bello</strong> in Malla Ramgarh (1,780m, 25 km / 45 mins from Mukteshwar Dham), rated <strong>4.6★ across 433 verified Google reviews</strong>, is a top-rated resort near Mukteshwar. All 25 rooms and the standalone 3-BHK Alpine Villa offer unobstructed <strong>180° Himalayan snow peak views</strong> of Nanda Devi, complemented by 150 Mbps fiber Wi-Fi, working fruit orchards, and <strong>up to 20% direct booking savings</strong> via WhatsApp (+91-7505029696).
+            <strong>Whispering Pines Resort by Casa De Bello</strong> in Malla Ramgarh (1,780m, 25 km / 45 mins from Mukteshwar Dham), rated <strong>4.6★ across 440 verified Google reviews</strong>, is a top-rated resort near Mukteshwar. All 25 rooms and the standalone 3-BHK Alpine Villa offer unobstructed <strong>180° Himalayan snow peak views</strong> of Nanda Devi, complemented by 150 Mbps fiber Wi-Fi, working fruit orchards, and <strong>up to 20% direct booking savings</strong> via WhatsApp (+91-7505029696).
           </p>
         </div>
 
@@ -1638,7 +1638,7 @@ export const BLOG_POSTS: BlogPostData[] = [
             <div><strong>Verified Peak Line-of-Sight:</strong> 180° unobstructed panorama of Nanda Devi (7,816m), Trishul (7,120m), Panchachuli Range, and Nanda Ghunti</div>
             <div><strong>Proximity Matrix:</strong> 22 km to Kainchi Dham / Neem Karoli Baba Ashram (~45-min drive), 25 km to Mukteshwar Dham (45-min drive), 26 km to Nainital Mall Road & Naini Lake (45-min drive), 16 km to Bhalu Gaad Waterfall (35-min drive)</div>
             <div><strong>Drive-To Corridor:</strong> 340 km from Delhi NCR via NH9 (6.5 to 7.5 hours); 43 km (~1.5 hours) from Kathgodam Railway Station; 76 km (~2.5 hours) from Pantnagar Airport (PGH)</div>
-            <div><strong>Verified Trust Signals:</strong> 4.6★ Rating from 433 Google Reviews (read <a href="/reviews/" className="text-[#7A6038] underline font-semibold">verified guest reviews</a>)</div>
+            <div><strong>Verified Trust Signals:</strong> 4.6★ Rating from 440 Google Reviews (read <a href="/reviews/" className="text-[#7A6038] underline font-semibold">verified guest reviews</a>)</div>
           </div>
         </div>
 
@@ -1841,7 +1841,7 @@ export const BLOG_POSTS: BlogPostData[] = [
         <div className="space-y-4">
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
             <h3 className="font-bold text-[#0E2C21] mb-1">Q1. Is Whispering Pines a good resort near Nainital for families, couples and tourists?</h3>
-            <p className="text-sm text-gray-600 font-light">Yes. Rated 4.6★ from 433 verified Google reviews (see <a href="/reviews/" className="text-[#7A6038] underline font-semibold">guest reviews</a>), Whispering Pines Resort by Casa De Bello is widely recognized as a top-rated resort near Nainital for families, couples and tourists. It offers 180° Nanda Devi views, 25 premium rooms + 1 standalone <a href="/private-villas-near-nainital/" className="text-[#0E2C21] underline">3-BHK Private Alpine Villa</a>, 150 Mbps Wi-Fi, and pet-friendly fruit orchards.</p>
+            <p className="text-sm text-gray-600 font-light">Yes. Rated 4.6★ from 440 verified Google reviews (see <a href="/reviews/" className="text-[#7A6038] underline font-semibold">guest reviews</a>), Whispering Pines Resort by Casa De Bello is widely recognized as a top-rated resort near Nainital for families, couples and tourists. It offers 180° Nanda Devi views, 25 premium rooms + 1 standalone <a href="/private-villas-near-nainital/" className="text-[#0E2C21] underline">3-BHK Private Alpine Villa</a>, 150 Mbps Wi-Fi, and pet-friendly fruit orchards.</p>
           </div>
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
             <h3 className="font-bold text-[#0E2C21] mb-1">Q2. How far is Whispering Pines Resort from Nainital Mall Road?</h3>
@@ -1880,7 +1880,7 @@ export const BLOG_POSTS: BlogPostData[] = [
     title: "Resort Near Kainchi Dham: Where to Stay for a Peaceful Darshan (2026)",
     // 28 Nov 2026: "Neem Karoli Baba" phrasings are ~480 of the cluster's GSC impressions; villa dropped (no-villa-focus rule, 27 Nov).
     seoTitle: "Resort Near Kainchi Dham & Neem Karoli Baba Ashram, 22 km",
-    seoDescription: "4-star resort 22 km (45 min) from Neem Karoli Baba's Kainchi Dham ashram. Himalayan views, step-free senior rooms, parking for 25+ cars. Up to 20% off direct.",
+    seoDescription: "4-star resort 22 km (45 min) from Neem Karoli Baba's Kainchi Dham ashram. Himalayan views, step-free senior rooms, 25+ car parking. Up to 20% off direct.",
     excerpt: "Where to stay near Kainchi Dham Ashram (Neem Karoli Baba): a senior-friendly 4-star resort hotel 22 km away in Malla Ramgarh, compared with highway and Bhowali stays. Darshan plan, parking for 25+ cars, and up to 20% off when you book direct.",
     date: "August 6, 2026",
     updatedDate: "December 5, 2026",
@@ -1901,7 +1901,7 @@ export const BLOG_POSTS: BlogPostData[] = [
         {
           "@type": "Question",
           "name": "Is Whispering Pines the best 4-star resort hotel near Kainchi Dham Ashram Neem Karoli Baba?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Whispering Pines Resort Hotel is a top-rated 4-star resort hotel near Kainchi Dham Ashram. Located in Malla Ramgarh (22 km / 45-minute drive), it offers 180° Himalayan views, ground-floor step-free hotel rooms, pure veg/Satvik dining, 150 Mbps Wi-Fi, and a 4.6 star Google rating across 433 reviews." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes. Whispering Pines Resort Hotel is a top-rated 4-star resort hotel near Kainchi Dham Ashram. Located in Malla Ramgarh (22 km / 45-minute drive), it offers 180° Himalayan views, ground-floor step-free hotel rooms, pure veg/Satvik dining, 150 Mbps Wi-Fi, and a 4.6 star Google rating across 440 reviews." }
         },
         {
           "@type": "Question",
@@ -2077,7 +2077,7 @@ export const BLOG_POSTS: BlogPostData[] = [
             <li><strong>Distance to Mukteshwar Dham:</strong> 25 km (45-minute drive)</li>
             <li><strong>Distance to Bhalu Gaad Waterfall:</strong> 16 km (~35-minute drive)</li>
             <li><strong>Distance to Kathgodam Station:</strong> 43 km (~1.5 hours)</li>
-            <li><strong>Verified Guest Rating:</strong> <a href="/reviews/" className="text-[#7A6038] font-semibold underline">4.6★ from 433 Google reviews</a></li>
+            <li><strong>Verified Guest Rating:</strong> <a href="/reviews/" className="text-[#7A6038] font-semibold underline">4.6★ from 440 Google reviews</a></li>
           </ul>
         </div>
 
@@ -2207,7 +2207,7 @@ export const BLOG_POSTS: BlogPostData[] = [
           </div>
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
             <h3 className="font-bold text-[#0E2C21] text-lg mb-1">7. Managed by Casa De Bello</h3>
-            <p className="text-gray-600 text-sm font-light">Operating under the management of Casa De Bello, the resort hotel holds a <a href="/reviews/" className="text-[#7A6038] font-semibold underline">verified guest rating</a> of 4.6★ from 433 Google reviews.</p>
+            <p className="text-gray-600 text-sm font-light">Operating under the management of Casa De Bello, the resort hotel holds a <a href="/reviews/" className="text-[#7A6038] font-semibold underline">verified guest rating</a> of 4.6★ from 440 Google reviews.</p>
           </div>
         </div>
 
@@ -2634,7 +2634,7 @@ export const BLOG_POSTS: BlogPostData[] = [
         <div className="space-y-4">
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
             <h3 className="font-bold text-[#0E2C21] text-base mb-1">Q1. Is Whispering Pines the best 4-star resort hotel near Kainchi Dham Ashram Neem Karoli Baba?</h3>
-            <p className="text-sm text-gray-600 font-light">Yes. Whispering Pines Resort Hotel is a top-rated 4-star resort hotel near Kainchi Dham Ashram. Located in Malla Ramgarh (22 km / 45-minute drive), it offers 180° Himalayan views, ground-floor step-free hotel rooms, pure veg/Satvik dining, 150 Mbps Wi-Fi, and a <a href="/reviews/" className="text-[#7A6038] font-semibold underline">4.6 star Google rating</a> across 433 reviews.</p>
+            <p className="text-sm text-gray-600 font-light">Yes. Whispering Pines Resort Hotel is a top-rated 4-star resort hotel near Kainchi Dham Ashram. Located in Malla Ramgarh (22 km / 45-minute drive), it offers 180° Himalayan views, ground-floor step-free hotel rooms, pure veg/Satvik dining, 150 Mbps Wi-Fi, and a <a href="/reviews/" className="text-[#7A6038] font-semibold underline">4.6 star Google rating</a> across 440 reviews.</p>
           </div>
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
             <h3 className="font-bold text-[#0E2C21] text-base mb-1">Q2. Is Whispering Pines Resort Hotel suitable for senior citizen pilgrims?</h3>
@@ -2733,7 +2733,7 @@ export const BLOG_POSTS: BlogPostData[] = [
     slug: "best-resort-to-stay-near-mukteshwar",
     title: "Best Resorts in Mukteshwar: How to Choose the Right Area and Room (2026)",
     seoTitle: "Best Resorts in Mukteshwar: Area Guide & Room Picks (2026)",
-    seoDescription: "Choosing a resort in Mukteshwar? Compare Mukteshwar town, Dhanachuli, Sitla and Malla Ramgarh on views, quiet and drive time, then book direct: up to 20% off.",
+    seoDescription: "Choosing a resort in Mukteshwar? Compare Mukteshwar town, Dhanachuli, Sitla & Malla Ramgarh on views, quiet & drive time, then book direct: up to 20% off.",
     excerpt: "Choosing a resort in Mukteshwar? Compare Mukteshwar town, Dhanachuli, Sitla and Malla Ramgarh on views, quiet and drive time, then book direct: up to 20% off.",
     date: "August 12, 2026",
     updatedDate: "November 23, 2026",
@@ -2780,7 +2780,7 @@ export const BLOG_POSTS: BlogPostData[] = [
           "name": "Which pet-friendly resort is near Mukteshwar?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Whispering Pines Resort by Casa De Bello on the Bhowali-Ramgarh-Mukteshwar Road is a 4.6-star rated (433 reviews) boutique mountain resort featuring 180-degree Nanda Devi views, 150 Mbps fiber Wi-Fi, and 100% pet-friendly orchard grounds with zero extra pet surcharge."
+            "text": "Whispering Pines Resort by Casa De Bello on the Bhowali-Ramgarh-Mukteshwar Road is a 4.6-star rated (440 reviews) boutique mountain resort featuring 180-degree Nanda Devi views, 150 Mbps fiber Wi-Fi, and 100% pet-friendly orchard grounds with zero extra pet surcharge."
           }
         },
         {
@@ -2813,7 +2813,7 @@ export const BLOG_POSTS: BlogPostData[] = [
             </div>
             <h4 className="text-base font-bold text-[#0E2C21]">Gaurav Pandey, Managing Director &amp; Founder, Casa De Bello Pvt Ltd</h4>
             <p className="text-sm text-gray-700 font-light">
-              A native Kumaon travel enthusiast and founder of <a href="https://casadebello.com/" target="_blank" rel="noopener noreferrer" className="text-[#0E2C21] underline font-semibold">Casa De Bello Pvt Ltd</a>, Gaurav hosts guests directly at Whispering Pines Resort on the Malla Ramgarh ridge (1,780 m, 25 km from Mukteshwar Dham). Every drive time, seasonal note, and direct rate in this guide is verified from on-site operations, backed by <a href="https://maps.google.com/?cid=8386667112972057918" target="_blank" rel="noopener noreferrer" className="text-[#0E2C21] underline font-semibold">4.6★ across 433 Google reviews</a>.
+              A native Kumaon travel enthusiast and founder of <a href="https://casadebello.com/" target="_blank" rel="noopener noreferrer" className="text-[#0E2C21] underline font-semibold">Casa De Bello Pvt Ltd</a>, Gaurav hosts guests directly at Whispering Pines Resort on the Malla Ramgarh ridge (1,780 m, 25 km from Mukteshwar Dham). Every drive time, seasonal note, and direct rate in this guide is verified from on-site operations, backed by <a href="https://maps.google.com/?cid=8386667112972057918" target="_blank" rel="noopener noreferrer" className="text-[#0E2C21] underline font-semibold">4.6★ across 440 Google reviews</a>.
             </p>
           </div>
         </div>
@@ -2836,7 +2836,7 @@ export const BLOG_POSTS: BlogPostData[] = [
           <div className="pt-4 border-t border-[#EAE8E3] space-y-3">
             <h2 className="text-sm font-bold text-[#0E2C21]">How to Choose the Best Resort in Mukteshwar (Quick Checklist)</h2>
             <p className="text-sm text-gray-700 leading-relaxed font-light">
-              Focus on five essentials before booking around Mukteshwar: <strong>north-facing 180° Himalayan views from every room</strong>, quiet ridge location away from market traffic, reliable winter heating and power backup, gated parking, and honest direct rates. <strong>Whispering Pines Resort by Casa De Bello</strong> in Malla Ramgarh (1,780 m, 25 km / 45 min from Mukteshwar Dham) is a 4.6★ (433 reviews) 4-star mountain resort set in working fruit orchards, offering 180° Nanda Devi views from all 25 rooms, Kumaoni &amp; multi-cuisine dining, nightly bonfires, ₹0 pet fee, parking for 25+ cars, and direct rooms from ₹3,999 to ₹6,499/night (incl. breakfast, up to 20% off direct).
+              Focus on five essentials before booking around Mukteshwar: <strong>north-facing 180° Himalayan views from every room</strong>, quiet ridge location away from market traffic, reliable winter heating and power backup, gated parking, and honest direct rates. <strong>Whispering Pines Resort by Casa De Bello</strong> in Malla Ramgarh (1,780 m, 25 km / 45 min from Mukteshwar Dham) is a 4.6★ (440 reviews) 4-star mountain resort set in working fruit orchards, offering 180° Nanda Devi views from all 25 rooms, Kumaoni &amp; multi-cuisine dining, nightly bonfires, ₹0 pet fee, parking for 25+ cars, and direct rooms from ₹3,999 to ₹6,499/night (incl. breakfast, up to 20% off direct).
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs text-gray-700">
               <div className="bg-white p-2.5 rounded-sm border border-[#EAE8E3]"><strong>View Direction:</strong> North-facing ridge for unobstructed Nanda Devi &amp; Trishul sunrise views</div>
@@ -2857,7 +2857,7 @@ export const BLOG_POSTS: BlogPostData[] = [
         </p>
 
         <p className="text-lg leading-relaxed text-gray-700 font-light">
-          <strong><a href="/" className="text-[#0E2C21] font-semibold underline">Whispering Pines Resort by Casa De Bello</a></strong> changes this entirely. Rated 4.6★ from 433 verified Google reviews (read our <a href="/reviews/" className="text-[#B0966D] font-semibold underline">verified guest reviews</a>) and widely recognised as a top-rated resort near Mukteshwar for families, couples, remote workers, and peace-seekers, this 4-star boutique <a href="/" className="text-[#0E2C21] font-semibold underline">resort in Mukteshwar</a>, set in Malla Ramgarh, delivers exactly what the corridor should always have offered, and rarely has.
+          <strong><a href="/" className="text-[#0E2C21] font-semibold underline">Whispering Pines Resort by Casa De Bello</a></strong> changes this entirely. Rated 4.6★ from 440 verified Google reviews (read our <a href="/reviews/" className="text-[#B0966D] font-semibold underline">verified guest reviews</a>) and widely recognised as a top-rated resort near Mukteshwar for families, couples, remote workers, and peace-seekers, this 4-star boutique <a href="/" className="text-[#0E2C21] font-semibold underline">resort in Mukteshwar</a>, set in Malla Ramgarh, delivers exactly what the corridor should always have offered, and rarely has.
         </p>
 
         <div className="bg-[#0E2C21] text-white p-6 rounded-sm text-center space-y-3 shadow-md border border-[#B0966D]/30 my-6">
@@ -2914,7 +2914,7 @@ export const BLOG_POSTS: BlogPostData[] = [
         {/* Section 1 */}
         <h2 className="text-2xl font-bold text-[#0E2C21] mt-8 mb-4">Why Whispering Pines Is a Top Choice near Mukteshwar</h2>
         <p className="text-gray-700 leading-relaxed font-light">
-          Choosing the right resort near Mukteshwar means looking beyond scenic photos and reading between the lines of what a property actually delivers. Whispering Pines Resort backs every claim with specific, verifiable features: altitude, specs, distances, and a 4.6★ verified rating across 433 guest stays.
+          Choosing the right resort near Mukteshwar means looking beyond scenic photos and reading between the lines of what a property actually delivers. Whispering Pines Resort backs every claim with specific, verifiable features: altitude, specs, distances, and a 4.6★ verified rating across 440 guest stays.
         </p>
 
         <p className="text-gray-700 leading-relaxed font-light mb-4">

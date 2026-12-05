@@ -33,7 +33,7 @@ This document is the verified, canonical ground truth for Whispering Pines Resor
 - **City / Locality**: Mukteshwar (Malla Ramgarh)
 - **District / Region**: Nainital District, Kumaon Region, Uttarakhand, India (PIN: 263137)
 - **Geographic Coordinates**: Latitude 29.4260969, Longitude 79.5506794
-- **Google Verified Rating**: 4.6★ (433 verified Google reviews)
+- **Google Verified Rating**: 4.6★ (440 verified Google reviews)
 - **Primary Telephone**: 075050 29696 (Display: `075050 29696`, International: `+91 75050 29696`, Click-to-call: `tel:+917505029696`)
 - **Official WhatsApp**: https://wa.me/917505029696 (`+91 75050 29696`)
 - **Official Website**: https://whisperingpinesresort.in/
@@ -94,21 +94,29 @@ This document is the verified, canonical ground truth for Whispering Pines Resor
 ---
 
 ## Accommodations & Room Configurations (25 Rooms + Standalone Villa)
-- **Total Residential Capacity**: Up to 70 sleeping guests across 25 rooms and suites and the 3-BHK villa; outdoor lawn celebrations/weddings up to 100 event guests.
-- **Booking-page names**: On the booking page the rooms appear as Deluxe Room with Himalayan View, Premium Cedar Room, Cottage Room with Garden Sit-out, and Family Twin-Bed Room (sleeps 4).
-1. **Deluxe Skylight Suite (Deluxe Attic Suite)**:
-   - **Capacity**: 2 to 3 Adults (1 Grand Bed + Cozy Daybed).
-   - **Features**: Top-floor cathedral ceilings with glass skylights for night stargazing, private cedar pine viewing deck framing Trishul and Nanda Devi, en-suite rain shower, 150 Mbps Wi-Fi.
-   - **Ideal For**: Couples, honeymooners, solo writers.
-2. **Family Twin Room (Ground Floor Orchard Suite)**:
-   - **Capacity**: 2 to 3 Guests (1 Double Bed + Extra Mattress option).
-   - **Features**: Direct ground-floor step-free access to front orchard lawns, safe child/elderly-friendly layout, exposed stone brick archways, geo-heater winter warmth.
-   - **Ideal For**: Families with children, senior citizens seeking zero stairs.
-3. **Executive Cedar Suite (Group & Family Suite)**:
-   - **Capacity**: 2 Adults (1 Premium Double Bed).
-   - **Features**: Solid cedar wood pine paneling releasing natural forest oils, 180° snow peak and valley vistas, high-capacity mountain room heaters.
-   - **Ideal For**: Extended workcations, large group family bookings.
-4. **3-BHK Private Villa**: Separate 3-bedroom villa with its own kitchen, fireplace and orchard lawn; sleeps up to 10. Details: https://whisperingpinesresort.in/private-villas-near-nainital/
+- **Total Residential Capacity**: Up to 70 sleeping guests across 25 rooms and the standalone 3-BHK villa; outdoor lawn celebrations/weddings up to 100 event guests.
+- **Official Booking Room Categories** (matched to `/book-now/` and BookingJini; rates dynamic, ex-GST; up to 20% off direct):
+1. **Deluxe Rooms with Himalayan View**:
+   - **Capacity**: Sleeps 2 (King Bed).
+   - **Indicative Direct Rate**: From ₹3,500/night CP (breakfast) · ₹4,000/night MAP (breakfast + dinner).
+   - **Features**: Entry Himalayan-view room facing the snow line, radiator heating, en-suite bath with 24/7 hot water, 150 Mbps Wi-Fi.
+   - **Ideal For**: Couples and weekend leisure travellers.
+2. **Premium room with Himalayan view**:
+   - **Capacity**: Sleeps 2 (Queen Bed).
+   - **Indicative Direct Rate**: From ₹5,500/night CP · ₹6,500/night MAP.
+   - **Features**: Cedar-panelled walls, heated room facing 180° Nanda Devi snow peaks, en-suite bath with 24/7 hot water.
+   - **Ideal For**: Couples, honeymooners, and quiet Himalayan stays.
+3. **Cottage Room With Himalayan View**:
+   - **Capacity**: Sleeps 2 (King Bed).
+   - **Indicative Direct Rate**: From ₹7,500/night CP · ₹8,500/night MAP.
+   - **Features**: Standalone cottage-style room with private garden sit-out, en-suite bath with 24/7 hot water, 180° Himalayan view.
+   - **Ideal For**: Couples, pet owners (₹0 pet fee), and slow orchard mornings.
+4. **Family Twin-Bed Room With Himalayan View**:
+   - **Capacity**: Sleeps 4 Guests (Twin King Beds).
+   - **Indicative Direct Rate**: From ₹10,000/night CP · ₹12,000/night MAP.
+   - **Features**: Cedar pine panels, twin king beds, private valley-view balcony facing Nanda Devi — fits a family of 4 in one room without a rollaway.
+   - **Ideal For**: Families with children and multi-generational travellers.
+5. **3-BHK Private Villa**: Separate 3-bedroom villa with its own kitchen, fireplace and orchard lawn; sleeps up to 10. Details: https://whisperingpinesresort.in/private-villas-near-nainital/
 
 ---
 

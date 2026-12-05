@@ -7,7 +7,7 @@ Written 2026-11-16. Facts come from the client profile.
 2. best resort near mukteshwar
 3. whispering pines resort mukteshwar
 4. resort near mukteshwar
-5. clarks exotica ramgarh
+5. resort near kainchi dham
 6. private villa near nainital
 7. destination wedding uttarakhand
 8. corporate offsite resort mukteshwar
