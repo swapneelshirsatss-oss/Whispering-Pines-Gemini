@@ -3,19 +3,19 @@ import Layout from "../../layouts/Layout.astro";
 import Breadcrumbs from "../../components/Breadcrumbs";
 import { BLOG_POSTS } from "../../data/blogPosts.tsx";
 
-const pageTitle = "Himalayan Travel Blog & Guides | Whispering Pines Resort";
-const pageDescription = "Explore insider Kumaon travel guides, Himalayan itineraries, Kainchi Dham tips, and seasonal updates from Whispering Pines Resort in Malla Ramgarh.";
+const pageTitle = "Kumaon & Mukteshwar Travel Guides | Whispering Pines";
+const pageDescription = "First-hand Mukteshwar, Nainital, Ramgarh and Kainchi Dham travel guides written by host Gaurav Pandey at Whispering Pines Resort (1,780 m).";
 const canonicalUrl = "https://whisperingpinesresort.in/blog/";
 
 const breadcrumbs = [
   { name: "Home", item: "https://whisperingpinesresort.in/" },
-  { name: "Blog & Travel Guides", item: canonicalUrl },
+  { name: "Travel Guides", item: canonicalUrl },
 ];
 
 const schemaData = {
   "@context": "https://schema.org",
   "@type": "Blog",
-  name: "Whispering Pines Resort Himalayan Travel Blog",
+  name: "Whispering Pines Resort Kumaon Travel Guides",
   description: pageDescription,
   url: canonicalUrl,
   publisher: {
@@ -32,6 +32,7 @@ const schemaData = {
     headline: post.title,
     description: post.excerpt,
     datePublished: new Date(post.date).toISOString(),
+    dateModified: new Date(post.updatedDate ?? post.date).toISOString(),
     url: `https://whisperingpinesresort.in${post.customUrl || `/blog/${post.slug}/`}`,
     image: `https://whisperingpinesresort.in${post.imageUrl}`,
     author: {
@@ -43,8 +44,21 @@ const schemaData = {
   })),
 };
 
-const featuredPost = BLOG_POSTS[0];
-const remainingPosts = BLOG_POSTS.slice(1);
+const featuredPost =
+  BLOG_POSTS.find((p) => p.slug === "best-resort-to-stay-near-mukteshwar") ?? BLOG_POSTS[0];
+
+const remainingPosts = BLOG_POSTS.filter((p) => p.slug !== featuredPost.slug).sort(
+  (a, b) => new Date(b.updatedDate ?? b.date).getTime() - new Date(a.updatedDate ?? a.date).getTime()
+);
+
+const categories = [
+  "All",
+  "Mukteshwar",
+  "Kainchi Dham",
+  "Nainital",
+  "Winter & Festivals",
+  "Weddings & Offsites",
+];
 ---
 
 <Layout
@@ -54,227 +68,215 @@ const remainingPosts = BLOG_POSTS.slice(1);
   breadcrumbs={breadcrumbs}
 >
   <Fragment slot="head">
-    {/* JSON-LD Schema for SEO */}
     <script
       type="application/ld+json"
       set:html={JSON.stringify(schemaData)}
     />
   </Fragment>
 
-  <div
-    class="relative w-full bg-[#FAF9F6] text-[#0E2C21] overflow-x-hidden selection:bg-[#B0966D] selection:text-[#0E2C21]"
-  >
+  <div class="relative w-full bg-[#FAF9F6] text-[#0E2C21] overflow-x-hidden selection:bg-[#B0966D] selection:text-[#0E2C21]">
     <Breadcrumbs />
 
-    {/* Hero Header Banner */}
-    <header class="relative bg-[#0E2C21] text-white pt-32 pb-20 px-4 sm:px-6 lg:px-8 border-b border-[#B0966D]/20 overflow-hidden">
-      <div class="absolute inset-0 z-0 opacity-20">
-        <img
-          src="/images/Whispering-pines-balcony-view-nanital.avif"
-          alt="Whispering Pines Resort Mukteshwar Blog & Travel Guides"
-          class="w-full h-full object-cover"
-          loading="eager"
-          width="1400"
-          height="800"
-        />
-      </div>
-      {/* Multi-layered dark forest scrims for supreme typography legibility */}
-      <div class="absolute inset-0 scrim-caption pointer-events-none" />
-      <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-[#0E2C21]/80 via-[#0E2C21]/50 to-[#0E2C21]/90 pointer-events-none" />
-
-      <div class="relative z-10 max-w-4xl mx-auto text-center space-y-4">
-        <span class="text-xs font-sans text-[#B0966D] uppercase tracking-[0.1em] font-semibold block">
-          Himalayan Journal & Travel Guides
-        </span>
-        <h1 class="text-4xl md:text-6xl font-bold font-display tracking-tight text-white drop-shadow-[0_2px_14px_rgba(0,0,0,0.7)]">
-          Stories, Guides & Insights
-        </h1>
-        <p class="text-base md:text-xl text-gray-200 font-light max-w-2xl mx-auto leading-relaxed drop-shadow-[0_1px_6px_rgba(0,0,0,0.5)]">
-          Discover Himalayan travel itineraries, resort heritage stories, seasonal fruit orchard updates, and insider tips from Malla Ramgarh near Mukteshwar.
-        </p>
+    {/* Quiet-Luxury Editorial Masthead aligned with LuxuryHome */}
+    <header class="bg-[#0E2C21] text-[#FAF9F6] pt-32 pb-16 sm:pb-20 px-4 sm:px-6 lg:px-8 border-b border-[#B0966D]/25">
+      <div class="max-w-6xl mx-auto">
+        <div class="max-w-3xl space-y-4">
+          <p class="text-xs font-sans text-[#C4A77D] uppercase tracking-[0.18em] font-semibold">
+            Malla Ramgarh · 1,780 m · Field Notes
+          </p>
+          <h1 class="text-4xl sm:text-5xl md:text-6xl font-medium font-display tracking-[-0.025em] leading-[1.08] text-[#FAF9F6] text-balance">
+            Kumaon &amp; Mukteshwar Travel Guides
+          </h1>
+          <p class="text-base sm:text-lg text-[#FAF9F6]/80 font-light leading-relaxed max-w-2xl text-pretty">
+            Road distances, winter snow odds, Kainchi Dham darshan timings, and honest area trade-offs written from the ground by host Gaurav Pandey.
+          </p>
+        </div>
       </div>
     </header>
 
-    <div class="py-20 lg:py-28 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto space-y-16">
+    <div class="py-14 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto space-y-16">
 
-      {/* Featured Article Spotlight Card */}
+      {/* Featured Pillar Guide — Asymmetric Editorial Spread */}
       {featuredPost && (
-        <section class="bg-white rounded-sm border border-[#EAE8E3] shadow-md overflow-hidden hover:shadow-md transition-all duration-300 group">
-          <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
-            <div class="lg:col-span-7 relative h-72 sm:h-96 lg:h-full overflow-hidden min-h-[320px]">
-              <img
-                src={featuredPost.imageUrl}
-                alt={featuredPost.title}
-                class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700"
-                loading="eager"
-                fetchpriority="high"
-              />
-              <div class="absolute top-4 left-4">
-                <span class="bg-[#0E2C21] text-[#B0966D] text-xs font-semibold uppercase px-3 py-1.5 rounded-full shadow-md border border-[#B0966D]/30">
-                  ★ Featured Guide
+        <section aria-label="Featured Pillar Guide" class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center pb-14 border-b border-[#0E2C21]/15">
+          <a
+            href={featuredPost.customUrl || `/blog/${featuredPost.slug}/`}
+            class="lg:col-span-7 block overflow-hidden bg-[#E6E0D6] aspect-[16/10] group"
+          >
+            <img
+              src={featuredPost.imageUrl}
+              alt={featuredPost.imageAlt ?? featuredPost.title}
+              width="1200"
+              height="750"
+              class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700"
+              loading="eager"
+              fetchpriority="high"
+            />
+          </a>
+
+          <div class="lg:col-span-5 flex flex-col justify-between space-y-5">
+            <div class="space-y-3">
+              <div class="flex flex-wrap items-center gap-2 text-xs font-sans tabular-nums">
+                <span class="uppercase tracking-[0.14em] font-semibold text-[#7A6038]">
+                  Pillar Guide · {featuredPost.category ?? 'Mukteshwar'}
                 </span>
+                <span class="text-[#0E2C21]/30" aria-hidden="true">·</span>
+                <span class="text-[#2C3531]/75">{featuredPost.readTime}</span>
               </div>
+
+              <a href={featuredPost.customUrl || `/blog/${featuredPost.slug}/`} class="block group">
+                <h2 class="text-3xl sm:text-4xl font-medium font-display text-[#0E2C21] leading-[1.15] tracking-[-0.02em] group-hover:text-[#7A6038] transition-colors">
+                  {featuredPost.title}
+                </h2>
+              </a>
+
+              <p class="text-[#2C3531]/85 font-sans text-base leading-relaxed">
+                {featuredPost.excerpt}
+              </p>
             </div>
-            <div class="lg:col-span-5 p-8 sm:p-10 flex flex-col justify-between bg-white">
-              <div class="space-y-4">
-                <div class="flex items-center gap-3 text-xs text-gray-500 font-medium">
-                  <span class="inline-flex items-center gap-1.5 text-[#0E2C21]">
-                    <svg class="w-3.5 h-3.5 text-[#7A6038]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
-                    </svg>
-                    {featuredPost.date}
-                  </span>
-                  <span>•</span>
-                  <span class="inline-flex items-center gap-1 text-gray-500">
-                    <svg class="w-3.5 h-3.5 text-[#7A6038]" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-                    </svg>
-                    {featuredPost.readTime}
-                  </span>
+
+            <div class="pt-5 border-t border-[#0E2C21]/12 flex items-center justify-between gap-4">
+              <div class="flex items-center gap-3">
+                <img
+                  src="/images/Gaurav-pandey-casa-de-bello.webp"
+                  alt="Gaurav Pandey, Managing Director and Founder, Casa De Bello Pvt Ltd"
+                  class="w-10 h-10 rounded-full object-cover border border-[#8A6F4A] shrink-0"
+                  width="40"
+                  height="40"
+                  loading="lazy"
+                />
+                <div class="text-xs leading-snug">
+                  <p class="font-semibold text-[#0E2C21]">Gaurav Pandey</p>
+                  <p class="text-[#2C3531]/70">Managing Director &amp; Founder, Casa De Bello</p>
                 </div>
-
-                <a href={featuredPost.customUrl || `/blog/${featuredPost.slug}/`} class="block group/title">
-                  <h2 class="text-2xl sm:text-3xl font-bold font-display text-[#0E2C21] leading-tight group-hover/title:text-[#7A6038] transition-colors">
-                    {featuredPost.title}
-                  </h2>
-                </a>
-
-                <p class="text-gray-600 font-light text-base leading-relaxed line-clamp-4">
-                  {featuredPost.excerpt}
-                </p>
               </div>
 
-              <div class="pt-6 mt-6 border-t border-gray-100 flex items-center justify-between">
-                <div class="flex items-center gap-3">
-                  <img
-                    src="/images/Gaurav-pandey-casa-de-bello.webp"
-                    alt="Gaurav Pandey"
-                    class="w-9 h-9 rounded-full object-cover border border-[#8A6F4A] shrink-0"
-                    width="36"
-                    height="36"
-                    loading="lazy"
-                  />
-                  <div class="text-xs">
-                    <p class="font-bold text-[#0E2C21]">Gaurav Pandey</p>
-                    <p class="text-gray-500 font-light">Casa De Bello Host</p>
-                  </div>
-                </div>
-
-                <a
-                  href={featuredPost.customUrl || `/blog/${featuredPost.slug}/`}
-                  class="inline-flex items-center gap-2 bg-[#0E2C21] text-[#B0966D] hover:bg-[#B0966D] hover:text-[#0E2C21] font-semibold text-xs px-5 py-2.5 rounded-full transition-all duration-300 shadow-sm"
-                >
-                  Read Complete Guide
-                  <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
-                  </svg>
-                </a>
-              </div>
+              <a
+                href={featuredPost.customUrl || `/blog/${featuredPost.slug}/`}
+                class="inline-flex items-center gap-2 bg-[#0E2C21] hover:bg-[#7A6038] text-[#FAF9F6] font-semibold text-xs uppercase tracking-[0.1em] px-5 py-3 rounded-[2px] transition-colors shrink-0"
+              >
+                Read guide →
+              </a>
             </div>
           </div>
         </section>
       )}
 
-      {/* Grid of Remaining Articles */}
-      <div class="space-y-6">
-        <div class="flex items-center justify-between border-b border-gray-200 pb-4">
-          <h2 class="text-2xl font-bold font-display text-[#0E2C21]">
-            Latest Articles & Travel Guides
-          </h2>
-          <span class="text-xs text-gray-500 font-medium">{remainingPosts.length} Articles</span>
+      {/* Filterable Editorial Index */}
+      <section class="space-y-8" aria-label="All travel guides">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 pb-5 border-b border-[#0E2C21]/15">
+          <div>
+            <h2 class="text-2xl sm:text-3xl font-medium font-display text-[#0E2C21] tracking-tight">
+              All Travel Guides
+            </h2>
+            <p class="text-sm text-[#2C3531]/75 mt-1 tabular-nums">
+              <span id="blog-visible-count">{remainingPosts.length}</span> practical guides across Mukteshwar, Nainital, Ramgarh and Kainchi Dham
+            </p>
+          </div>
+
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter guides by topic">
+            {categories.map((cat, idx) => (
+              <button
+                type="button"
+                data-blog-filter={cat}
+                aria-pressed={idx === 0 ? "true" : "false"}
+                class={`px-3.5 py-2 text-xs font-sans font-semibold uppercase tracking-[0.08em] rounded-[2px] border transition-colors cursor-pointer ${
+                  idx === 0
+                    ? "bg-[#0E2C21] text-[#FAF9F6] border-[#0E2C21]"
+                    : "bg-transparent text-[#0E2C21] border-[#0E2C21]/20 hover:border-[#7A6038] hover:text-[#7A6038]"
+                }`}
+              >
+                {cat}
+              </button>
+            ))}
+          </div>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div id="blog-posts-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
           {remainingPosts.map((post) => {
             const articleUrl = post.customUrl || `/blog/${post.slug}/`;
+            const cat = post.category ?? "Mukteshwar";
             return (
-              <article class="bg-white rounded-sm border border-[#EAE8E3] overflow-hidden hover:shadow-md hover:border-[#8A6F4A]/30 transition-all duration-300 flex flex-col group">
-                <a
-                  href={articleUrl}
-                  class="h-52 w-full overflow-hidden block relative"
-                >
-                  <img
-                    src={post.imageUrl}
-                    alt={post.title}
-                    class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
-                    loading="lazy"
-                  />
-                  <div class="absolute bottom-3 left-3">
-                    <span class="bg-[#0E2C21]/90 backdrop-blur-md text-[#B0966D] text-[10px] uppercase tracking-wider font-semibold px-2.5 py-1 rounded-sm border border-[#B0966D]/20">
-                      Himalayan Guide
-                    </span>
+              <article
+                data-blog-category={cat}
+                class="flex flex-col justify-between border-t border-[#0E2C21]/15 pt-6 group"
+              >
+                <div class="space-y-4">
+                  <a href={articleUrl} class="block aspect-[16/10] w-full overflow-hidden bg-[#E6E0D6]">
+                    <img
+                      src={post.imageUrl}
+                      alt={post.imageAlt ?? post.title}
+                      width="640"
+                      height="400"
+                      class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </a>
+
+                  <div class="flex items-center gap-2 text-[11px] font-sans tabular-nums">
+                    <span class="uppercase tracking-[0.12em] font-semibold text-[#7A6038]">{cat}</span>
+                    <span class="text-[#0E2C21]/30" aria-hidden="true">·</span>
+                    <span class="text-[#2C3531]/70">{post.updatedDate ?? post.date}</span>
+                    <span class="text-[#0E2C21]/30" aria-hidden="true">·</span>
+                    <span class="text-[#2C3531]/70">{post.readTime}</span>
                   </div>
-                </a>
-                <div class="p-6 flex-1 flex flex-col justify-between">
-                  <div class="space-y-3">
-                    <div class="flex items-center gap-3 text-xs text-gray-500 font-medium">
-                      <span>{post.date}</span>
-                      <span>•</span>
-                      <span>{post.readTime}</span>
-                    </div>
-                    <a href={articleUrl} class="group/title block">
-                      <h3 class="text-lg font-bold font-display text-[#0E2C21] leading-snug group-hover/title:text-[#B0966D] transition-colors line-clamp-2">
-                        {post.title}
-                      </h3>
-                    </a>
-                    <p class="text-sm text-gray-600 font-light leading-relaxed line-clamp-3">
-                      {post.excerpt}
-                    </p>
-                  </div>
-                  <div class="pt-4 mt-6 border-t border-gray-100 flex items-center justify-between">
-                    <a
-                      href={articleUrl}
-                      class="text-[#0E2C21] font-semibold text-xs group-hover:text-[#B0966D] transition-colors flex items-center gap-1.5"
-                    >
-                      Read Article
-                      <svg
-                        class="w-3.5 h-3.5 transform group-hover:translate-x-1 transition-transform"
-                        fill="none"
-                        viewBox="0 0 24 24"
-                        stroke="currentColor"
-                      >
-                        <path
-                          stroke-linecap="round"
-                          stroke-linejoin="round"
-                          stroke-width="2"
-                          d="M14 5l7 7m0 0l-7 7m7-7H3"
-                        />
-                      </svg>
-                    </a>
-                  </div>
+
+                  <a href={articleUrl} class="block">
+                    <h3 class="text-xl font-medium font-display text-[#0E2C21] leading-snug group-hover:text-[#7A6038] transition-colors">
+                      {post.title}
+                    </h3>
+                  </a>
+
+                  <p class="text-sm text-[#2C3531]/80 font-sans leading-relaxed line-clamp-3">
+                    {post.excerpt}
+                  </p>
+                </div>
+
+                <div class="pt-5 mt-5 border-t border-[#0E2C21]/10">
+                  <a
+                    href={articleUrl}
+                    class="text-[#7A6038] group-hover:text-[#0E2C21] font-semibold text-xs uppercase tracking-[0.1em] transition-colors inline-flex items-center gap-1.5"
+                  >
+                    Read guide →
+                  </a>
                 </div>
               </article>
             );
           })}
         </div>
-      </div>
+      </section>
 
-      {/* Luxury Resort Direct Booking Callout Card */}
-      <section class="bg-gradient-to-br from-[#0E2C21] via-[#133A2B] to-[#0E2C21] text-white rounded-sm p-8 sm:p-12 border border-[#B0966D]/30 shadow-md relative overflow-hidden text-center space-y-6">
-        <div class="relative z-10 max-w-2xl mx-auto space-y-4">
-          <span class="text-xs font-sans text-[#B0966D] uppercase tracking-[0.2em] font-semibold block">
-            Plan Your Mountain Escape
-          </span>
-          <h2 class="text-3xl sm:text-4xl font-bold font-display text-white">
-            Experience Whispering Pines Resort
-          </h2>
-          <p class="text-gray-300 font-light text-sm sm:text-base leading-relaxed">
-            180° Himalayan valley views, 4-star luxury suites, private 3-BHK villa, and fruit orchards in Malla Ramgarh near Mukteshwar.
+      {/* Restrained Pine Direct Booking Band (Zero gradients, zero villa focus) */}
+      <section class="bg-[#0E2C21] text-[#FAF9F6] p-8 sm:p-12 border border-[#B0966D]/25 text-center space-y-5">
+        <div class="max-w-2xl mx-auto space-y-3">
+          <p class="text-xs font-sans text-[#C4A77D] uppercase tracking-[0.18em] font-semibold">
+            Whispering Pines Resort · Malla Ramgarh
           </p>
-          <div class="pt-4 flex flex-wrap items-center justify-center gap-4">
+          <h2 class="text-3xl sm:text-4xl font-medium font-display text-[#FAF9F6] leading-tight text-balance">
+            Stay Where Every Room Faces Nanda Devi
+          </h2>
+          <p class="text-[#FAF9F6]/80 font-light text-sm sm:text-base leading-relaxed">
+            Four Himalayan-view room categories starting from ₹3,500/night (CP, ex-GST), orchard lawns, Kumaoni dining, and ₹0 pet fee. Direct bookings save up to 20% over OTAs.
+          </p>
+          <div class="pt-3 flex flex-col sm:flex-row items-center justify-center gap-3">
             <a
-              href="https://url.bookingjini.com/be/8811"
+              href="https://wa.me/917505029696?text=Hi%20Whispering%20Pines%20Resort!%20I%20would%20like%20to%20check%20direct%20room%20rates%20and%20availability."
               target="_blank"
               rel="noopener noreferrer"
-              class="bg-[#B0966D] hover:bg-[#C4A77D] text-[#0E2C21] font-bold text-xs sm:text-sm px-6 py-3.5 rounded-full transition-all duration-300 shadow-md uppercase tracking-wider"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1EBE5D] text-white font-semibold text-xs uppercase tracking-[0.12em] px-6 py-3.5 rounded-[2px] transition-colors"
             >
-              Book Direct: Up to 20% Off
+              <svg class="w-4 h-4 shrink-0 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+                <path d="M12 0C5.373 0 0 5.373 0 12c0 2.116.554 4.1 1.523 5.823L0 24l6.344-1.498A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.792 9.792 0 01-5.002-1.374l-.359-.213-3.765.889.953-3.676-.234-.376A9.794 9.794 0 012.182 12C2.182 6.574 6.574 2.182 12 2.182S21.818 6.574 21.818 12 17.426 21.818 12 21.818z"/>
+              </svg>
+              <span>WhatsApp Direct: Up to 20% Off</span>
             </a>
             <a
-              href="/contact-whispering-pines-resort-mukteshwar/"
-              class="bg-white/10 hover:bg-white/20 text-white font-semibold text-xs sm:text-sm px-6 py-3.5 rounded-full border border-white/20 transition-all duration-300"
+              href="/book-now/"
+              class="w-full sm:w-auto inline-flex items-center justify-center bg-[#B0966D] hover:bg-[#FAF9F6] text-[#0E2C21] font-semibold text-xs uppercase tracking-[0.12em] px-6 py-3.5 rounded-[2px] transition-colors"
             >
-              Contact Resort Host
+              View Rooms &amp; Direct Rates
             </a>
           </div>
         </div>
@@ -282,3 +284,31 @@ const remainingPosts = BLOG_POSTS.slice(1);
     </div>
   </div>
 </Layout>
+
+<script>
+  const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-blog-filter]')];
+  const cards = [...document.querySelectorAll<HTMLElement>('[data-blog-category]')];
+  const countEl = document.getElementById('blog-visible-count');
+
+  const activeCls = ['bg-[#0E2C21]', 'text-[#FAF9F6]', 'border-[#0E2C21]'];
+  const idleCls = ['bg-transparent', 'text-[#0E2C21]', 'border-[#0E2C21]/20', 'hover:border-[#7A6038]', 'hover:text-[#7A6038]'];
+
+  buttons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const selected = btn.dataset.blogFilter || 'All';
+      buttons.forEach((b) => {
+        const isOn = b === btn;
+        b.setAttribute('aria-pressed', String(isOn));
+        b.classList.remove(...(isOn ? idleCls : activeCls));
+        b.classList.add(...(isOn ? activeCls : idleCls));
+      });
+      let visible = 0;
+      cards.forEach((card) => {
+        const show = selected === 'All' || card.dataset.blogCategory === selected;
+        card.classList.toggle('hidden', !show);
+        if (show) visible++;
+      });
+      if (countEl) countEl.textContent = String(visible);
+    });
+  });
+</script>

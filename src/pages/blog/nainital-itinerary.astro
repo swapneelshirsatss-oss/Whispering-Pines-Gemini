@@ -1,8 +1,9 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import { RESORT_CONTACT, generateWhatsAppLink } from '../../data';
+import { generateWhatsAppLink } from '../../data';
 import BlogShareBar from '../../components/BlogShareBar.astro';
 import DirectVsOtaTable from '../../components/DirectVsOtaTable.astro';
+import BlogRelatedGuides from '../../components/BlogRelatedGuides.astro';
 
 const pageTitle = "3-Day Nainital Itinerary with Kainchi Dham & Lakes (2026)";
 const pageDescription = "3-day Nainital itinerary from Delhi with Kainchi Dham, Lake Circuit (Bhimtal/Sattal) & Mukteshwar. Morning-to-evening plan, family pacing, costs & base.";
@@ -46,7 +47,7 @@ const resortSchema = {
   "@type": ["Resort", "Hotel", "LodgingBusiness"],
   "@id": "https://whisperingpinesresort.in/#hotel",
   "name": "Whispering Pines Resort by Casa De Bello - Near Mukteshwar",
-  "description": "Boutique 4-star mountain resort with 25 rooms, standalone 3-BHK private alpine villa, heated suites, farm-to-table dining, and 180° Himalayan views at 1,780m in Malla Ramgarh, situated centrally between Nainital (26 km), Kainchi Dham (22 km), and Mukteshwar (25 km).",
+  "description": "4-star alpine resort with 25 Himalayan-view rooms across four categories, farm-to-table dining, and 180° Nanda Devi views at 1,780m in Malla Ramgarh, situated centrally between Nainital (26 km), Kainchi Dham (22 km), and Mukteshwar (25 km).",
   "url": "https://whisperingpinesresort.in",
   "telephone": "+91-7505029696",
   "email": "booking@whisperingpinesresort.in",
@@ -60,10 +61,10 @@ const resortSchema = {
   },
   "geo": { "@type": "GeoCoordinates", "latitude": "29.4260969", "longitude": "79.5506794" },
   "hasMap": "https://maps.google.com/?cid=8386667112972057918",
-  "priceRange": "₹3,999 – ₹15,999",
+  "priceRange": "₹3,500 - ₹12,000",
   "amenityFeature": [
     { "@type": "LocationFeatureSpecification", "name": "Central Hub to Nainital (26 km), Kainchi Dham (22 km) & Mukteshwar (25 km)", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "180° Himalayan Views — Nanda Devi & Trishul from All Rooms", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "180° Himalayan Views of Nanda Devi & Trishul from All Rooms", "value": true },
     { "@type": "LocationFeatureSpecification", "name": "Dedicated Satvik & Pure Veg Dining Options on Request", "value": true },
     { "@type": "LocationFeatureSpecification", "name": "Free Gated Parking for 25+ Vehicles", "value": true },
     { "@type": "LocationFeatureSpecification", "name": "150 Mbps High-Speed Fiber Wi-Fi", "value": true }
@@ -93,12 +94,12 @@ const itineraryFaqs = [
   },
   {
     question: "How much does a 3-day Nainital trip cost for two adults?",
-    answer: "Excluding fuel and meals, a comfortable 3-day trip costs approximately ₹8,500 to ₹14,000 for two. Whispering Pines Resort direct room rates start from ₹3,999/night (Executive Cedar Suite) with direct booking savings of up to 20%, Naini Lake boating is ₹250–₹350, Snow View ropeway is ~₹300/adult, and Kainchi Dham darshan is completely free."
+    answer: "Excluding fuel and meals, a comfortable 3-day trip costs approximately ₹8,000 to ₹14,000 for two. Whispering Pines Resort direct room rates start from ₹3,500/night CP (ex-GST) for Deluxe Rooms with Himalayan View with direct booking savings of up to 20%, Naini Lake boating is ₹250-₹350, Snow View ropeway is ~₹300/adult, and Kainchi Dham darshan is completely free."
   }
 ];
 
 const waItineraryLink = generateWhatsAppLink(
-  "Hi Gaurav! 3-day Nainital plan — Dates: ___ Family of: ___. Please share the itinerary tips and today's direct room rate (up to 20% off) at Whispering Pines Resort."
+  "Hi Gaurav! 3-day Nainital plan (Dates: ___, Family of: ___). Please share the itinerary tips and today's direct room rate (up to 20% off) at Whispering Pines Resort."
 );
 ---
 
@@ -114,19 +115,19 @@ const waItineraryLink = generateWhatsAppLink(
     <link rel="preload" as="image" href={ogImageUrl} fetchpriority="high" type="image/avif" />
     <meta property="article:published_time" content="2026-11-05T10:00:00+05:30" />
     <meta property="article:modified_time" content="2026-12-05T12:00:00+05:30" />
-    <meta property="article:author" content="Gaurav Pandey — Managing Director & Founder, Casa De Bello Pvt Ltd" />
+    <meta property="article:author" content="Gaurav Pandey, Managing Director & Founder, Casa De Bello Pvt Ltd" />
     <meta property="article:section" content="Nainital Travel Itineraries & Hill Circuits" />
     <script type="application/ld+json" set:html={JSON.stringify(blogPostingSchema)} />
     <script type="application/ld+json" set:html={JSON.stringify(resortSchema)} />
   </Fragment>
 
   <article class="bg-[#FAF9F6] text-[#0E2C21] font-sans antialiased selection:bg-[#B0966D] selection:text-[#0E2C21]">
-    {/* Breadcrumbs Navigation */}
+    {/* Breadcrumbs */}
     <nav class="pt-28 pb-4 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto" aria-label="Breadcrumb">
-      <div class="flex items-center gap-2 text-xs font-semibold text-gray-500">
+      <div class="flex items-center gap-2 text-xs font-medium text-gray-500">
         <a href="/" class="hover:text-[#0E2C21] transition-colors">Home</a>
         <span>/</span>
-        <a href="/blog/" class="hover:text-[#0E2C21] transition-colors">Blog</a>
+        <a href="/blog/" class="hover:text-[#0E2C21] transition-colors">Journal</a>
         <span>/</span>
         <span class="text-[#7A6038] truncate">Nainital 3-Day Itinerary (2026)</span>
       </div>
@@ -164,35 +165,39 @@ const waItineraryLink = generateWhatsAppLink(
           </h1>
 
           {/* Author Byline & Host Verification */}
-          <div class="pt-4 flex flex-col sm:flex-row sm:items-center gap-4 border-t border-gray-100">
+          <div class="pt-4 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-t border-gray-100">
             <div class="flex items-center gap-3">
               <img
                 src="/images/Gaurav-pandey-casa-de-bello.webp"
-                alt="Gaurav Pandey — Managing Director & Founder, Casa De Bello Pvt Ltd"
-                class="w-12 h-12 rounded-full object-cover border-2 border-[#B0966D] shrink-0 shadow-sm"
+                alt="Gaurav Pandey, Managing Director & Founder, Casa De Bello Pvt Ltd"
+                class="w-12 h-12 rounded-full object-cover border border-[#B0966D] shrink-0"
                 width="48"
                 height="48"
                 loading="eager"
               />
               <div>
-                <p class="text-sm font-bold text-[#0E2C21]">
-                  By Gaurav Pandey, Managing Director & Founder, Casa De Bello Pvt Ltd
+                <p class="text-sm font-semibold text-[#0E2C21]">
+                  By Gaurav Pandey, Managing Director &amp; Founder, Casa De Bello Pvt Ltd
                 </p>
                 <p class="text-xs text-gray-500 font-light">
-                  Route verified by Anand Bisht, Operations Manager • Whispering Pines Resort, Malla Ramgarh
+                  Route verified by Anand Bisht, Operations Manager · Malla Ramgarh (26 km Nainital · 22 km Kainchi Dham · 25 km Mukteshwar)
                 </p>
               </div>
             </div>
-            <div class="sm:ml-auto">
-              <span class="inline-block bg-[#0E2C21]/5 text-[#7A6038] text-[11px] font-semibold px-3 py-1 rounded-sm border border-[#0E2C21]/10">
-                ⭐ 10+ Years Hosting Delhi Weekenders
-              </span>
-            </div>
+            <a
+              href={waItineraryLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="shrink-0 inline-flex items-center gap-2 px-4 py-2 bg-[#25D366] hover:bg-[#1EBE5D] text-white font-semibold text-xs transition-colors"
+            >
+              <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+              <span>Ask Host for Route Timing</span>
+            </a>
           </div>
         </header>
 
         {/* Hero Image */}
-        <div class="w-full h-64 sm:h-96 md:h-[460px] overflow-hidden rounded-sm border border-gray-100 shadow-sm bg-gray-100">
+        <div class="w-full h-64 sm:h-96 md:h-[460px] overflow-hidden border border-gray-100 bg-gray-100">
           <img
             src={ogImageUrl}
             alt={ogAltText}
@@ -205,33 +210,6 @@ const waItineraryLink = generateWhatsAppLink(
           />
         </div>
 
-        {/* Verified Host Attribution Card */}
-        <div class="bg-[#FAF9F6] p-4 sm:p-5 rounded-sm border border-[#EAE8E3] flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div class="flex items-center gap-3.5">
-            <img
-              src="/images/Gaurav-pandey-casa-de-bello.webp"
-              alt="Gaurav Pandey"
-              class="w-11 h-11 rounded-full object-cover border-2 border-[#8A6F4A] shrink-0"
-              width="44"
-              height="44"
-              loading="lazy"
-            />
-            <div>
-              <span class="text-[11px] font-bold uppercase tracking-wider text-[#7A6038] block">The host's route plan</span>
-              <p class="text-xs sm:text-sm font-bold text-[#0E2C21]">Designed by Gaurav Pandey — Managing Director & Founder, Casa De Bello</p>
-              <p class="text-xs text-gray-600 font-light">Malla Ramgarh: 26 km to Nainital • 22 km to Kainchi Dham • 25 km to Mukteshwar</p>
-            </div>
-          </div>
-          <a
-            href={waItineraryLink}
-            target="_blank"
-            rel="noopener noreferrer"
-            class="shrink-0 inline-flex items-center gap-1.5 px-4 py-2.5 bg-[#25D366] hover:bg-[#1EBE5D] text-white font-bold text-xs rounded-sm shadow-sm transition-all"
-          >
-            <span>💬 WhatsApp Front Desk for Timing</span>
-          </a>
-        </div>
-
         {/* Share Bar Top */}
         <BlogShareBar
           title={pageTitle}
@@ -242,27 +220,27 @@ const waItineraryLink = generateWhatsAppLink(
         />
 
         {/* AEO Quick Answer Box */}
-        <div class="aeo-direct-answer bg-[#FAF9F6] p-6 sm:p-7 rounded-sm border-l-4 border-[#8A6F4A] shadow-xs space-y-3">
-          <span class="text-xs font-bold uppercase tracking-wider text-[#7A6038] block">
+        <div class="aeo-direct-answer bg-[#FAF9F6] p-6 sm:p-7 border-l-2 border-[#8A6F4A] space-y-3">
+          <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#7A6038] block">
             How Many Days Are Enough for Nainital? (3-Day Quick Plan)
           </span>
           <p class="text-base text-gray-800 leading-relaxed font-light">
-            <strong>Three days (2 nights) is the ideal duration for a Nainital trip with family from Delhi.</strong> It gives you Naini Lake, Naina Devi Temple, Mall Road, Snow View Point, Tiffin Top, and Eco Cave Gardens without rushing—plus either a peaceful 7:30 AM darshan at Kainchi Dham Ashram or the Bhimtal–Sattal–Naukuchiatal lake circuit on Day 3. Basing yourself in Malla Ramgarh (26 km / 55 min from Nainital, 22 km / 45 min from Kainchi Dham, 25 km / 45 min from Mukteshwar) avoids Mall Road traffic jams and gives you free gated parking for 25+ cars.
+            <strong>Three days (2 nights) is the ideal duration for a Nainital trip with family from Delhi.</strong> It gives you Naini Lake, Naina Devi Temple, Mall Road, Snow View Point, Tiffin Top, and Eco Cave Gardens without rushing, plus either a quiet 7:30 AM darshan at Kainchi Dham Ashram or the Bhimtal-Sattal-Naukuchiatal lake circuit on Day 3. Basing yourself in Malla Ramgarh (26 km / 55 min from Nainital, 22 km / 45 min from Kainchi Dham, 25 km / 45 min from Mukteshwar) avoids Mall Road traffic jams and gives you free gated parking for 25+ cars.
           </p>
-          <div class="pt-2 flex flex-wrap gap-4 text-xs text-[#0E2C21] font-medium">
-            <span>✓ Rooms From ₹3,999/night (incl. breakfast)</span>
-            <span>✓ Every Day Trip &lt; 55 Mins Each Way</span>
-            <span>✓ Free Gated Parking for 25+ Cars</span>
-            <span>✓ Up to 20% Off Direct on WhatsApp</span>
+          <div class="pt-2 flex flex-wrap gap-x-5 gap-y-2 text-xs text-[#0E2C21] font-medium border-t border-[#EAE8E3]">
+            <span>Rooms from ₹3,500/night CP (ex-GST)</span>
+            <span>Every day trip under 55 mins each way</span>
+            <span>Free gated parking for 25+ cars</span>
+            <span>Up to 20% off direct on WhatsApp</span>
           </div>
         </div>
 
         {/* Classic 3-Day Morning / Afternoon / Evening Summary Table */}
-        <div class="bg-white p-5 sm:p-6 rounded-sm border border-[#EAE8E3] shadow-xs space-y-4">
-          <h2 class="text-xl sm:text-2xl font-bold font-display text-[#0E2C21]">
+        <div class="border-t border-[#EAE8E3] pt-6 space-y-4">
+          <h2 class="text-xl sm:text-2xl font-semibold font-display text-[#0E2C21]">
             3-Day Nainital Itinerary at a Glance (Morning, Afternoon &amp; Evening)
           </h2>
-          <div class="overflow-x-auto border border-[#EAE8E3] rounded-sm">
+          <div class="overflow-x-auto border border-[#EAE8E3]">
             <table class="w-full text-left text-xs sm:text-sm text-[#2C3531]">
               <thead class="bg-[#0E2C21] text-[#FAF9F6] text-xs uppercase">
                 <tr>
@@ -274,43 +252,44 @@ const waItineraryLink = generateWhatsAppLink(
               </thead>
               <tbody class="divide-y divide-gray-100">
                 <tr>
-                  <td class="p-3 font-bold text-[#0E2C21]">Day 1: Arrival &amp; Unwind</td>
-                  <td class="p-3">Leave Delhi/NCR by 6:00 AM via NH 9 (~340 km, 6.5–7.5 h)</td>
+                  <td class="p-3 font-semibold text-[#0E2C21]">Day 1: Arrival &amp; Unwind</td>
+                  <td class="p-3">Leave Delhi/NCR by 6:00 AM via NH 9 (~340 km, 6.5-7.5 h)</td>
                   <td class="p-3">Check in at Malla Ramgarh base; orchard lunch &amp; Himalayan ridge views</td>
                   <td class="p-3">Sunset over Nanda Devi peaks, bonfire &amp; Kumaoni dinner</td>
                 </tr>
-                <tr class="bg-amber-50/20">
-                  <td class="p-3 font-bold text-[#0E2C21]">Day 2: Nainital Town &amp; Viewpoints</td>
+                <tr class="bg-[#FAF9F6]">
+                  <td class="p-3 font-semibold text-[#0E2C21]">Day 2: Nainital Town &amp; Viewpoints</td>
                   <td class="p-3">Naina Devi Temple, Naini Lake boating, Snow View Point ropeway or Tiffin Top</td>
                   <td class="p-3">Eco Cave Gardens &amp; High Altitude Nainital Zoo (family favourite)</td>
                   <td class="p-3">Mall Road &amp; Tibetan Market stroll, then drive 55 min back to quiet Ramgarh</td>
                 </tr>
                 <tr>
-                  <td class="p-3 font-bold text-[#0E2C21]">Day 3: Option A (Kainchi Dham) or Option B (Lake Circuit)</td>
+                  <td class="p-3 font-semibold text-[#0E2C21]">Day 3: Option A (Kainchi Dham) or Option B (Lake Circuit)</td>
                   <td class="p-3"><strong>Option A:</strong> 7:30 AM darshan at <a href="/blog/resort-stay-near-kainchi-dham/" class="text-[#0E2C21] font-semibold underline">Kainchi Dham</a> (22 km / 45 min). <strong>Option B:</strong> Bhimtal (26 km / 50 min), Sattal &amp; Naukuchiatal lakes.</td>
-                  <td class="p-3">Pick up Bal Mithai in Bhowali/Haldwani; optional 45-min detour to Mukteshwar (see <a href="/blog/best-resort-to-stay-near-mukteshwar/" class="text-[#0E2C21] font-semibold underline">best resorts in Mukteshwar</a>)</td>
+                  <td class="p-3">Pick up Bal Mithai in Bhowali/Haldwani; optional 45-min detour to Mukteshwar (see <a href="/blog/best-resort-to-stay-near-mukteshwar/" class="text-[#0E2C21] font-semibold underline">best resorts near Mukteshwar</a>)</td>
                   <td class="p-3">Drive back to Delhi/NCR or board Kathgodam evening train (43 km / ~1.5 h)</td>
                 </tr>
               </tbody>
             </table>
           </div>
-          <div class="bg-[#0E2C21] text-white p-4 rounded-sm flex flex-col sm:flex-row items-center justify-between gap-3">
+          <div class="bg-[#0E2C21] text-white p-4 border-l-2 border-[#B0966D] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
             <div class="text-xs sm:text-sm">
-              <strong class="text-[#D4BE98] block">2–3 Days with Family? Base Yourself in Malla Ramgarh (Night 1–2)</strong>
-              <span class="text-white/85">Rooms from ₹3,999/night with breakfast • Step-free Family Twin Rooms • Up to 20% off direct</span>
+              <strong class="text-[#D4BE98] block">2-3 Days with Family? Base Yourself in Malla Ramgarh (Night 1-2)</strong>
+              <span class="text-white/85">Rooms from ₹3,500/night CP (ex-GST) · Family Twin-Bed Rooms (sleeps 4) · Up to 20% off direct</span>
             </div>
             <div class="flex flex-wrap gap-2 shrink-0">
               <a
                 href={waItineraryLink}
                 target="_blank"
                 rel="noopener noreferrer"
-                class="px-4 py-2 bg-[#25D366] hover:bg-[#1EBE5D] text-white font-bold text-xs rounded-sm transition-colors"
+                class="inline-flex items-center gap-1.5 px-4 py-2 bg-[#25D366] hover:bg-[#1EBE5D] text-white font-semibold text-xs transition-colors"
               >
-                💬 Get Itinerary + Room Quote
+                <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                <span>Get Itinerary + Room Quote</span>
               </a>
               <a
                 href="/book-now/"
-                class="px-4 py-2 bg-[#B0966D] hover:bg-[#C4AC85] text-[#0E2C21] font-bold text-xs rounded-sm transition-colors"
+                class="px-4 py-2 border border-white/25 hover:border-[#B0966D] text-white font-semibold text-xs transition-colors"
               >
                 Check Direct Rates →
               </a>
@@ -325,7 +304,7 @@ const waItineraryLink = generateWhatsAppLink(
           </p>
 
           <p>
-            Stay on the Ramgarh ridge, and every single day trip is under an hour each way. Below is the 3-day circuit we recommend to families driving up from Delhi NCR, along with a 2-day quick version, a 4-day extended circuit, realistic budgets, and honest trade-offs. We manage <a href="/about-whispering-pines-resort-ramgarh/">Whispering Pines Resort</a> — our 25-room boutique 4-star property and standalone 10-guest Alpine Villa perched at 1,780 metres on the Malla Ramgarh ridge.
+            Stay on the Ramgarh ridge, and every single day trip is under an hour each way. Below is the 3-day circuit we recommend to families driving up from Delhi NCR, along with a 2-day quick version, a 4-day extended circuit, realistic budgets, and honest trade-offs. We manage <a href="/about-whispering-pines-resort-ramgarh/">Whispering Pines Resort</a>, our 25-room 4-star mountain resort perched at 1,780 metres on the Malla Ramgarh ridge.
           </p>
 
           {/* Section 1: Overview */}
@@ -486,7 +465,7 @@ const waItineraryLink = generateWhatsAppLink(
                 <tr>
                   <td class="p-3 font-bold text-[#0E2C21]">11:30 AM</td>
                   <td class="p-3">Aerial Ropeway to Snow View Point</td>
-                  <td class="p-3">Round-trip ticket is ~₹300/adult and ₹200/child. Clear morning skies offer majestic Himalayan outlooks.</td>
+                  <td class="p-3">Round-trip ticket is ~₹300/adult and ₹200/child. Clear morning skies open wide Himalayan peak outlooks.</td>
                 </tr>
                 <tr>
                   <td class="p-3 font-bold text-[#0E2C21]">1:30 PM</td>
@@ -540,29 +519,29 @@ const waItineraryLink = generateWhatsAppLink(
             If you have four days, you can explore the rugged beauty of Mukteshwar without checking out or changing hotels:
           </p>
 
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 my-6 text-sm">
-            <div class="bg-white p-4 rounded-sm border border-[#EAE8E3]">
-              <span class="font-bold text-[#0E2C21] block mb-1">🛕 Mukteshwar Dham &amp; Chauli Ki Jali (25 km):</span>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 divide-y sm:divide-y-0 border-t border-b border-[#EAE8E3] py-4 my-6 text-sm">
+            <div class="py-3.5 sm:border-b sm:border-[#EAE8E3]">
+              <span class="font-semibold text-[#0E2C21] block mb-1">Mukteshwar Dham &amp; Chauli Ki Jali (25 km)</span>
               <p class="text-gray-600 font-light">
-                Perched at 2,285 metres, the 350-year-old stone temple commands panoramic views of the high peaks, while adjacent Chauli Ki Jali offers sheer 1,000-foot cliff overhangs. Also explore our guide to the <a href="/blog/best-resort-to-stay-near-mukteshwar/">best resorts in Mukteshwar</a>.
+                Perched at 2,285 metres, the 350-year-old stone temple opens onto high Himalayan snow peaks, while adjacent Chauli Ki Jali features sheer cliff overhangs. Also explore our guide to the <a href="/blog/best-resort-to-stay-near-mukteshwar/">best resorts near Mukteshwar</a>.
               </p>
             </div>
-            <div class="bg-white p-4 rounded-sm border border-[#EAE8E3]">
-              <span class="font-bold text-[#0E2C21] block mb-1">🌊 Bhalu Gaad Waterfall (16 km):</span>
+            <div class="py-3.5 sm:border-b sm:border-[#EAE8E3]">
+              <span class="font-semibold text-[#0E2C21] block mb-1">Bhalu Gaad Waterfall (16 km)</span>
               <p class="text-gray-600 font-light">
-                An easy 1.5 km shaded forest hike along a gushing stream culminating in a natural 60-foot plunge waterfall and natural pool.
+                An easy 1.5 km shaded forest hike along a mountain stream ending at a 60-foot plunge waterfall and clear rocky basin.
               </p>
             </div>
-            <div class="bg-white p-4 rounded-sm border border-[#EAE8E3]">
-              <span class="font-bold text-[#0E2C21] block mb-1">🍑 Ramgarh Fruit Orchards:</span>
+            <div class="py-3.5">
+              <span class="font-semibold text-[#0E2C21] block mb-1">Ramgarh Fruit Orchards</span>
               <p class="text-gray-600 font-light">
-                Stroll through century-old apricot, plum, and apple orchards. Discover <a href="/blog/ramgarh-fruit-bowl-of-kumaon/">why Ramgarh is celebrated as the fruit bowl of Kumaon</a>.
+                Stroll through apricot, plum, and apple orchards. Discover <a href="/blog/ramgarh-fruit-bowl-of-kumaon/">why Ramgarh is known as the fruit bowl of Kumaon</a>.
               </p>
             </div>
-            <div class="bg-white p-4 rounded-sm border border-[#EAE8E3]">
-              <span class="font-bold text-[#0E2C21] block mb-1">☕ Cafe Hopping &amp; Local Jams:</span>
+            <div class="py-3.5">
+              <span class="font-semibold text-[#0E2C21] block mb-1">Cafe Hopping &amp; Local Jams</span>
               <p class="text-gray-600 font-light">
-                Pick up handmade mountain jams, rhododendron juice, and organic honey from local Ramgarh cooperatives.
+                Pick up handmade mountain jams, rhododendron juice, and local honey from Ramgarh cooperatives.
               </p>
             </div>
           </div>
@@ -572,7 +551,7 @@ const waItineraryLink = generateWhatsAppLink(
             What a 3-Day Nainital Trip Costs (Transparent 2026 Breakdown)
           </h2>
 
-          <div class="overflow-x-auto my-6 border border-[#EAE8E3] rounded-sm bg-white shadow-xs">
+          <div class="overflow-x-auto my-6 border border-[#EAE8E3] bg-white">
             <table class="w-full text-left text-sm text-[#2C3531]">
               <thead class="bg-[#0E2C21] text-[#FAF9F6] text-xs uppercase font-semibold">
                 <tr>
@@ -583,32 +562,32 @@ const waItineraryLink = generateWhatsAppLink(
               </thead>
               <tbody class="divide-y divide-gray-100 text-xs sm:text-sm">
                 <tr class="hover:bg-[#FAF9F6]/60">
-                  <td class="p-3.5 font-bold text-[#0E2C21]">Resort Stay (2 Nights at Whispering Pines)</td>
-                  <td class="p-3.5 font-semibold text-[#7A6038]">From ₹7,998 (Executive Suite) to ₹31,998 (10-Pax Villa)</td>
-                  <td class="p-3.5">Direct published website rates (Executive Suite: ₹3,999/night; Villa: ₹15,999/night).</td>
+                  <td class="p-3.5 font-semibold text-[#0E2C21]">Resort Stay (2 Nights at Whispering Pines)</td>
+                  <td class="p-3.5 font-semibold text-[#7A6038]">From ₹7,000 CP (Deluxe Room) to ₹20,000 CP (Family Twin-Bed Room, sleeps 4)</td>
+                  <td class="p-3.5">Published direct website rates (₹3,500 to ₹10,000/night CP, ex-GST; dynamic by date).</td>
                 </tr>
-                <tr class="hover:bg-[#FAF9F6]/60 bg-emerald-50/20">
-                  <td class="p-3.5 font-bold text-[#0E2C21]">Direct Booking Saving</td>
-                  <td class="p-3.5 font-bold text-emerald-800">Up to 20% Off vs OTA Portals</td>
-                  <td class="p-3.5">Official resort direct guarantee via WhatsApp or official booking engine.</td>
+                <tr class="hover:bg-[#FAF9F6]/60 bg-[#FAF9F6]">
+                  <td class="p-3.5 font-semibold text-[#0E2C21]">Direct Booking Saving</td>
+                  <td class="p-3.5 font-semibold text-emerald-800">Up to 20% Off vs OTA Portals</td>
+                  <td class="p-3.5">Direct rate via WhatsApp or our official booking engine, with direct-only perks.</td>
                 </tr>
                 <tr class="hover:bg-[#FAF9F6]/60">
-                  <td class="p-3.5 font-bold text-[#0E2C21]">Snow View Aerial Ropeway</td>
+                  <td class="p-3.5 font-semibold text-[#0E2C21]">Snow View Aerial Ropeway</td>
                   <td class="p-3.5">~₹300 / adult, ₹200 / child round-trip</td>
                   <td class="p-3.5">Official KMVN ropeway counter rate.</td>
                 </tr>
                 <tr class="hover:bg-[#FAF9F6]/60">
-                  <td class="p-3.5 font-bold text-[#0E2C21]">Naini Lake Rowboat Ride</td>
-                  <td class="p-3.5">~₹250 to ₹350 per boat (2–4 pax)</td>
+                  <td class="p-3.5 font-semibold text-[#0E2C21]">Naini Lake Rowboat Ride</td>
+                  <td class="p-3.5">~₹250 to ₹350 per boat (2-4 pax)</td>
                   <td class="p-3.5">Nainital municipal boat stand board.</td>
                 </tr>
                 <tr class="hover:bg-[#FAF9F6]/60">
-                  <td class="p-3.5 font-bold text-[#0E2C21]">Kainchi Dham Darshan Entry</td>
-                  <td class="p-3.5 font-bold text-emerald-800">₹0 (Completely Free)</td>
+                  <td class="p-3.5 font-semibold text-[#0E2C21]">Kainchi Dham Darshan Entry</td>
+                  <td class="p-3.5 font-semibold text-emerald-800">₹0 (Completely Free)</td>
                   <td class="p-3.5">Ashram trust policy; no ticket or registration fee.</td>
                 </tr>
                 <tr class="hover:bg-[#FAF9F6]/60">
-                  <td class="p-3.5 font-bold text-[#0E2C21]">Highway FASTag Tolls (Delhi ↔ Haldwani)</td>
+                  <td class="p-3.5 font-semibold text-[#0E2C21]">Highway FASTag Tolls (Delhi ↔ Haldwani)</td>
                   <td class="p-3.5">~₹260 to ₹310 each way</td>
                   <td class="p-3.5">NH 9 toll plazas (Chhajarsi, Brijghat, Joya).</td>
                 </tr>
@@ -618,43 +597,43 @@ const waItineraryLink = generateWhatsAppLink(
 
           {/* Section 8: Room Inventory */}
           <h2 class="text-2xl sm:text-3xl font-bold text-[#0E2C21] pt-6 border-t border-gray-100">
-            Rooms &amp; Suites at Whispering Pines Resort
+            Rooms at Whispering Pines Resort
           </h2>
 
-          <div class="overflow-x-auto my-6 border border-[#EAE8E3] rounded-sm bg-white shadow-xs">
+          <div class="overflow-x-auto my-6 border border-[#EAE8E3] bg-white">
             <table class="w-full text-left text-sm text-[#2C3531]">
               <thead class="bg-[#0E2C21] text-[#FAF9F6] text-xs uppercase font-semibold">
                 <tr>
                   <th class="p-3.5">Room Category</th>
                   <th class="p-3.5">Capacity</th>
-                  <th class="p-3.5">Direct Rate From</th>
+                  <th class="p-3.5">Direct Rate (CP / MAP, ex-GST)</th>
                   <th class="p-3.5">Why It Fits This Itinerary</th>
                 </tr>
               </thead>
               <tbody class="divide-y divide-gray-100 text-xs sm:text-sm">
                 <tr class="hover:bg-[#FAF9F6]/60">
-                  <td class="p-3.5 font-bold text-[#0E2C21]">Executive Cedar Suite</td>
-                  <td class="p-3.5">2 Adults</td>
-                  <td class="p-3.5 font-semibold text-[#7A6038]">₹3,999 / night</td>
-                  <td class="p-3.5">Couples on a weekend break; private balcony facing Nanda Devi.</td>
+                  <td class="p-3.5 font-semibold text-[#0E2C21]">Deluxe Rooms with Himalayan View</td>
+                  <td class="p-3.5">2 Adults (King Bed)</td>
+                  <td class="p-3.5 font-semibold text-[#7A6038]">₹3,500 / ₹4,000</td>
+                  <td class="p-3.5">Couples on a 3-day weekend break; private balcony facing Nanda Devi.</td>
                 </tr>
-                <tr class="hover:bg-[#FAF9F6]/60 bg-amber-50/20">
-                  <td class="p-3.5 font-bold text-[#0E2C21]">Family Twin Room</td>
-                  <td class="p-3.5">2 to 4 Guests</td>
-                  <td class="p-3.5 font-semibold text-[#7A6038]">₹4,999 / night</td>
-                  <td class="p-3.5">Families with kids or grandparents; ground floor step-free orchard access.</td>
+                <tr class="hover:bg-[#FAF9F6]/60 bg-[#FAF9F6]">
+                  <td class="p-3.5 font-semibold text-[#0E2C21]">Premium room with Himalayan view</td>
+                  <td class="p-3.5">2 Adults (Queen Bed)</td>
+                  <td class="p-3.5 font-semibold text-[#7A6038]">₹5,500 / ₹6,500</td>
+                  <td class="p-3.5">Larger ridge-facing room for unhurried mornings before day excursions.</td>
                 </tr>
                 <tr class="hover:bg-[#FAF9F6]/60">
-                  <td class="p-3.5 font-bold text-[#0E2C21]">Deluxe Skylight Suite</td>
-                  <td class="p-3.5">2 to 3 Adults</td>
-                  <td class="p-3.5 font-semibold text-[#7A6038]">₹6,499 / night</td>
-                  <td class="p-3.5">Glass skylight for stargazing; luxurious heated bathroom.</td>
+                  <td class="p-3.5 font-semibold text-[#0E2C21]">Cottage Room With Himalayan View</td>
+                  <td class="p-3.5">2 Adults (Garden Sit-out)</td>
+                  <td class="p-3.5 font-semibold text-[#7A6038]">₹7,500 / ₹8,500</td>
+                  <td class="p-3.5">Private garden sit-out facing the snow peaks; heated bathroom and orchard access.</td>
                 </tr>
-                <tr class="hover:bg-[#FAF9F6]/60 bg-emerald-50/30">
-                  <td class="p-3.5 font-bold text-[#0E2C21]">Standalone 3-BHK Private Villa</td>
-                  <td class="p-3.5 font-semibold text-[#0E2C21]">Up to 10 Guests</td>
-                  <td class="p-3.5 font-bold text-[#7A6038]">₹15,999 / night</td>
-                  <td class="p-3.5">Multi-gen families or friends; stone fireplace, private lawn &amp; kitchenette.</td>
+                <tr class="hover:bg-[#FAF9F6]/60 bg-[#FAF9F6]">
+                  <td class="p-3.5 font-semibold text-[#0E2C21]">Family Twin-Bed Room With Himalayan View</td>
+                  <td class="p-3.5 font-semibold text-[#0E2C21]">Up to 4 Guests (Twin King Beds)</td>
+                  <td class="p-3.5 font-semibold text-[#7A6038]">₹10,000 / ₹12,000</td>
+                  <td class="p-3.5">Families with kids or grandparents; twin king beds and valley-facing balcony.</td>
                 </tr>
               </tbody>
             </table>
@@ -716,7 +695,7 @@ const waItineraryLink = generateWhatsAppLink(
             </li>
             <li class="flex items-start gap-2">
               <span class="text-[#7A6038] font-bold">• You Need a Vehicle or Pre-Booked Cab:</span>
-              <span>Because the resort is perched along a tranquil fruit orchard ridge, having your personal car or a reserved taxi is essential for completing day trips comfortably.</span>
+              <span>Because the resort sits along a quiet fruit orchard ridge, having your personal car or a reserved taxi is important for completing day trips comfortably.</span>
             </li>
             <li class="flex items-start gap-2">
               <span class="text-[#7A6038] font-bold">• Day 3 is an Active Day:</span>
@@ -729,69 +708,35 @@ const waItineraryLink = generateWhatsAppLink(
             Frequently Asked Questions
           </h2>
 
-          <div class="space-y-4 my-6">
+          <div class="divide-y divide-[#EAE8E3] border-t border-b border-[#EAE8E3] my-6">
             {itineraryFaqs.map((faq, index) => (
-              <div class="bg-white p-5 rounded-sm border border-[#EAE8E3] shadow-xs space-y-2">
-                <h3 class="text-base font-bold text-[#0E2C21] flex items-start gap-2">
-                  <span class="text-[#7A6038]">Q{index + 1}:</span>
+              <div class="py-5 space-y-2">
+                <h3 class="text-base font-semibold text-[#0E2C21] flex items-start gap-2">
+                  <span class="text-[#7A6038] text-xs font-semibold uppercase tracking-wider mt-1">Q{index + 1}</span>
                   <span>{faq.question}</span>
                 </h3>
-                <p class="text-sm text-gray-700 font-light leading-relaxed pl-6">
+                <p class="text-sm text-gray-700 font-light leading-relaxed pl-7">
                   {faq.answer}
                 </p>
               </div>
             ))}
           </div>
 
-          {/* Direct CTA Box */}
-          <div class="bg-[#0E2C21] text-white p-8 sm:p-10 rounded-sm shadow-md my-8 space-y-4 text-center">
-            <span class="text-xs font-bold uppercase tracking-wider text-[#B0966D] block">
-              Direct Resident Privileges • Up to 20% Off · Direct-Only Perks
-            </span>
-            <h3 class="text-2xl sm:text-3xl font-bold font-display text-white">
-              Ready to Book Your 3-Day Nainital Circuit?
-            </h3>
-            <p class="text-sm sm:text-base text-gray-200 font-light max-w-2xl mx-auto">
-              Send your preferred travel dates and family size directly to Gaurav Pandey on WhatsApp. We will help fine-tune your itinerary, verify road conditions, and apply your direct discount (up to 20%).
-            </p>
-            <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
-              <a
-                href={waItineraryLink}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 bg-[#25D366] hover:bg-[#1EBE5D] text-white font-bold text-sm rounded-sm shadow-md transition-all duration-300"
-              >
-                <span>💬 WhatsApp Front Desk (+91-7505029696)</span>
-              </a>
-              <a
-                href={waItineraryLink}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 bg-[#B0966D] hover:bg-[#C4A77D] text-[#0E2C21] font-bold text-sm rounded-sm transition-all duration-300 shadow-sm"
-              >
-                <span>Check Availability on WhatsApp</span>
-              </a>
-            </div>
-            <p class="text-xs text-gray-300 font-light pt-2">
-              ⚡ Instant host confirmation • Clear cancellation policy • Zero OTA markups
-            </p>
-          </div>
-
           {/* Author Bio */}
-          <div class="bg-white p-6 sm:p-8 rounded-sm border border-[#EAE8E3] shadow-xs flex flex-col sm:flex-row items-start sm:items-center gap-5 my-8">
+          <div class="border-t border-[#EAE8E3] pt-8 flex flex-col sm:flex-row items-start sm:items-center gap-5 my-8">
             <img
               src="/images/Gaurav-pandey-casa-de-bello.webp"
-              alt="Gaurav Pandey — Managing Director & Founder, Casa De Bello Pvt Ltd"
-              class="w-16 h-16 rounded-full object-cover border-2 border-[#B0966D] shrink-0"
+              alt="Gaurav Pandey, Managing Director & Founder, Casa De Bello Pvt Ltd"
+              class="w-16 h-16 rounded-full object-cover border border-[#B0966D] shrink-0"
               width="64"
               height="64"
               loading="lazy"
             />
             <div class="space-y-1.5">
-              <span class="text-[11px] font-bold uppercase tracking-wider text-[#7A6038] block">About the Author &amp; On-Site Host</span>
-              <h4 class="text-lg font-bold text-[#0E2C21]">Gaurav Pandey</h4>
+              <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#7A6038] block">About the Author &amp; On-Site Host</span>
+              <h4 class="text-lg font-semibold text-[#0E2C21]">Gaurav Pandey</h4>
               <p class="text-xs sm:text-sm text-gray-600 font-light leading-relaxed">
-                Gaurav Pandey is the Managing Director &amp; Founder of <a href="https://casadebello.com/" target="_blank" rel="noopener noreferrer" class="text-[#7A6038] underline font-semibold">Casa De Bello Pvt Ltd</a> and leads operations at Whispering Pines Resort in Malla Ramgarh. Having hosted thousands of guests exploring Nainital, Kainchi Dham, and Mukteshwar for over a decade, Gaurav creates practical mountain itineraries that eliminate wasted travel time and vehicle stress. Read our complete heritage story on the <a href="/about-whispering-pines-resort-ramgarh/" class="text-[#7A6038] underline font-semibold">About Us page</a>.
+                Gaurav Pandey is the Managing Director &amp; Founder of <a href="https://casadebello.com/" target="_blank" rel="noopener noreferrer" class="text-[#7A6038] underline font-semibold">Casa De Bello Pvt Ltd</a> and leads operations at Whispering Pines Resort in Malla Ramgarh. Having hosted thousands of guests exploring Nainital, Kainchi Dham, and Mukteshwar for over a decade, Gaurav creates practical mountain itineraries that cut wasted travel time and vehicle stress. Read our complete heritage story on the <a href="/about-whispering-pines-resort-ramgarh/" class="text-[#7A6038] underline font-semibold">About Us page</a>.
               </p>
             </div>
           </div>
@@ -805,6 +750,8 @@ const waItineraryLink = generateWhatsAppLink(
           label="Found this 3-day itinerary helpful? Share it with family and fellow travellers"
           className="mt-8 mb-4"
         />
+
+        <BlogRelatedGuides currentSlug="nainital-itinerary" />
       </div>
     </div>
   </article>

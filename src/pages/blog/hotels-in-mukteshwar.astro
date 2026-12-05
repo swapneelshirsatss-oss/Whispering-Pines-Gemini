@@ -1,10 +1,10 @@
 ---
 import Layout from '../../layouts/Layout.astro';
-import { RESORT_CONTACT, generateWhatsAppLink } from '../../data';
 import BlogShareBar from '../../components/BlogShareBar.astro';
 import DirectVsOtaTable from '../../components/DirectVsOtaTable.astro';
 import DistanceTransitMatrix from '../../components/DistanceTransitMatrix.astro';
 import HostFieldNote from '../../components/HostFieldNote.astro';
+import BlogRelatedGuides from '../../components/BlogRelatedGuides.astro';
 
 const pageTitle = "Hotels in Mukteshwar: 4-Star, Budget & Family Stays (2026)";
 const pageDescription = "Which hotel in Mukteshwar suits you? Compare 4-star, budget and family stays by view, distance from Mukteshwar Dham and season. A local's 2026 guide.";
@@ -26,7 +26,7 @@ const blogPostingSchema = {
   "description": pageDescription,
   "image": { "@type": "ImageObject", "url": ogImageUrl, "width": 1200, "height": 675 },
   "datePublished": "2026-11-17T10:00:00+05:30",
-  "dateModified": "2026-11-17T10:00:00+05:30",
+  "dateModified": "2026-12-05T12:00:00+05:30",
   "author": {
     "@type": "Person",
     "name": "Gaurav Pandey",
@@ -66,7 +66,7 @@ const resortSchema = {
   "@type": ["Resort", "Hotel", "LodgingBusiness"],
   "@id": "https://whisperingpinesresort.in/#hotel",
   "name": "Whispering Pines Resort by Casa De Bello - Near Mukteshwar",
-  "description": "Boutique 4-star mountain resort with 25 upgraded premium rooms, a standalone 3-BHK private alpine villa sleeping 10, working fruit orchards and 180 degree Himalayan views at 1,780m on the Bhowali-Ramgarh-Mukteshwar Road, 25 km from Mukteshwar Dham.",
+  "description": "4-star alpine resort with 25 Himalayan-view rooms across four categories, working fruit orchards and 180 degree Nanda Devi views at 1,780m on the Bhowali-Ramgarh-Mukteshwar Road, 25 km from Mukteshwar Dham.",
   "url": "https://whisperingpinesresort.in",
   "telephone": "+91-7505029696",
   "email": "booking@whisperingpinesresort.in",
@@ -80,13 +80,13 @@ const resortSchema = {
   },
   "geo": { "@type": "GeoCoordinates", "latitude": "29.4260969", "longitude": "79.5506794" },
   "hasMap": "https://maps.google.com/?cid=8386667112972057918",
-  "priceRange": "₹3,999 – ₹15,999",
+  "priceRange": "₹3,500 - ₹12,000",
   "starRating": { "@type": "Rating", "ratingValue": "4" },
   "petsAllowed": true,
-  "numberOfRooms": "26",
+  "numberOfRooms": "25",
   "amenityFeature": [
     { "@type": "LocationFeatureSpecification", "name": "180 degree Himalayan views of Nanda Devi and Trishul from all rooms", "value": true },
-    { "@type": "LocationFeatureSpecification", "name": "Standalone 3-BHK alpine villa sleeping 10", "value": true },
+    { "@type": "LocationFeatureSpecification", "name": "Private peach, plum and apple orchards", "value": true },
     { "@type": "LocationFeatureSpecification", "name": "150 Mbps high-speed fibre Wi-Fi", "value": true },
     { "@type": "LocationFeatureSpecification", "name": "Pet friendly with no surcharge", "value": true },
     { "@type": "LocationFeatureSpecification", "name": "Secure gated parking for 25+ vehicles", "value": true },
@@ -129,13 +129,9 @@ const mukteshwarFaqs = [
   },
   {
     question: "What do rooms cost at Whispering Pines near Mukteshwar?",
-    answer: "Direct rates start from ₹3,999 per night for the Executive Cedar Suite, ₹4,999 for the Family Twin Room and ₹15,999 for the 3-BHK Private Villa sleeping 10. Rates as of 17 November 2026 and they move with the season, so WhatsApp +91-7505029696 with your dates for the live number."
+    answer: "Published direct rates (ex-GST, CP with breakfast / MAP with breakfast and dinner) start from ₹3,500 / ₹4,000 for Deluxe Rooms with Himalayan View, ₹5,500 / ₹6,500 for Premium room with Himalayan view, ₹7,500 / ₹8,500 for Cottage Room With Himalayan View, and ₹10,000 / ₹12,000 for Family Twin-Bed Room With Himalayan View (sleeps 4). Rates move with the season, so WhatsApp +91-7505029696 with your dates for the live direct quote."
   }
 ];
-
-const waMukteshwarLink = generateWhatsAppLink(
-  "Hi Gaurav! I am comparing hotels in Mukteshwar and would like to check room availability and claim the Direct Booking Discount (up to 20% off) at Whispering Pines Resort."
-);
 ---
 
 <Layout
@@ -149,7 +145,7 @@ const waMukteshwarLink = generateWhatsAppLink(
   <Fragment slot="head">
     <link rel="preload" as="image" href={ogImageUrl} fetchpriority="high" type="image/webp" />
     <meta property="article:published_time" content="2026-11-17T10:00:00+05:30" />
-    <meta property="article:modified_time" content="2026-11-17T10:00:00+05:30" />
+    <meta property="article:modified_time" content="2026-12-05T12:00:00+05:30" />
     <meta property="article:author" content="Gaurav Pandey, Managing Director & Founder, Casa De Bello Pvt Ltd" />
     <meta property="article:section" content="Mukteshwar Stay and Accommodation Guides" />
     <script type="application/ld+json" set:html={JSON.stringify(blogPostingSchema)} />
@@ -178,7 +174,7 @@ const waMukteshwarLink = generateWhatsAppLink(
             <span>&bull;</span>
             <span>November 17, 2026</span>
             <span>&bull;</span>
-            <span>Updated November 17, 2026</span>
+            <span>Updated December 5, 2026</span>
             <span>&bull;</span>
             <span>9 min read</span>
           </div>
@@ -373,7 +369,7 @@ const waMukteshwarLink = generateWhatsAppLink(
             </li>
             <li class="flex items-start gap-2">
               <span class="text-[#7A6038] font-bold shrink-0">July to September:</span>
-              <span>Monsoon. Green, cheap, and a genuine landslide risk on the ghat roads. We do not recommend a tight itinerary in these months.</span>
+              <span>Monsoon. Green, cheap, and a real landslide risk on the ghat roads. We do not recommend a tight itinerary in these months.</span>
             </li>
             <li class="flex items-start gap-2">
               <span class="text-[#7A6038] font-bold shrink-0">October to November:</span>
@@ -456,17 +452,17 @@ const waMukteshwarLink = generateWhatsAppLink(
             resorts in Mukteshwar by area</a>.
           </p>
 
-          <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-gray-700 my-6">
-            <li class="bg-white p-3 border border-gray-100 rounded-sm">25 upgraded premium rooms, total capacity 70</li>
-            <li class="bg-white p-3 border border-gray-100 rounded-sm">Standalone 3-BHK alpine villa sleeping 10, with a stone fireplace</li>
-            <li class="bg-white p-3 border border-gray-100 rounded-sm">180 degree Nanda Devi and Trishul views from all rooms</li>
-            <li class="bg-white p-3 border border-gray-100 rounded-sm">25 premium rooms + 10-guest 3-BHK alpine villa</li>
-            <li class="bg-white p-3 border border-gray-100 rounded-sm">Our own peach, plum, apple and apricot orchards</li>
-            <li class="bg-white p-3 border border-gray-100 rounded-sm">150 Mbps fibre Wi-Fi and dual DG power backup</li>
-            <li class="bg-white p-3 border border-gray-100 rounded-sm">Fully pet friendly, enclosed gardens, no pet surcharge</li>
-            <li class="bg-white p-3 border border-gray-100 rounded-sm">2,200 sq ft lawn facing Nanda Devi for bonfires and stargazing</li>
-            <li class="bg-white p-3 border border-gray-100 rounded-sm">Multi-cuisine restaurant, 24-hour in-room dining</li>
-            <li class="bg-white p-3 border border-gray-100 rounded-sm">Conference hall seating 80, gated parking for 25+ cars</li>
+          <ul class="grid grid-cols-1 sm:grid-cols-2 gap-x-8 divide-y sm:divide-y-0 border-t border-b border-[#EAE8E3] py-4 text-sm text-gray-700 my-6">
+            <li class="py-2.5 sm:border-b sm:border-[#EAE8E3]">25 Himalayan-view rooms across four categories (total capacity 70)</li>
+            <li class="py-2.5 sm:border-b sm:border-[#EAE8E3]">Deluxe, Premium, Cottage, and Family Twin-Bed rooms facing Nanda Devi</li>
+            <li class="py-2.5 sm:border-b sm:border-[#EAE8E3]">180 degree Nanda Devi and Trishul views from all rooms</li>
+            <li class="py-2.5 sm:border-b sm:border-[#EAE8E3]">Private peach, plum, apple and apricot orchards</li>
+            <li class="py-2.5 sm:border-b sm:border-[#EAE8E3]">150 Mbps fibre Wi-Fi and dual DG power backup</li>
+            <li class="py-2.5 sm:border-b sm:border-[#EAE8E3]">Fully pet friendly, enclosed gardens, no pet surcharge</li>
+            <li class="py-2.5 sm:border-b sm:border-[#EAE8E3]">2,200 sq ft lawn facing Nanda Devi for bonfires and stargazing</li>
+            <li class="py-2.5 sm:border-b sm:border-[#EAE8E3]">Multi-cuisine restaurant, 24-hour in-room dining</li>
+            <li class="py-2.5">Conference hall seating 80, gated parking for 25+ cars</li>
+            <li class="py-2.5">Private 3-bedroom residence available on request for 10-guest family buyouts</li>
           </ul>
 
           <p class="bg-[#FAF9F6] p-5 border-l-4 border-[#8A6F4A] rounded-sm">
@@ -482,11 +478,7 @@ const waMukteshwarLink = generateWhatsAppLink(
           </h2>
 
           <p>
-            Our rates on this site run up to 20% below MakeMyTrip, Goibibo and Booking.com, because
-            we are not paying their portal commission. Direct rates start from ₹3,999 per night for
-            the Executive Cedar Suite, ₹4,999 for the Family Twin Room and ₹15,999 for the 3-BHK
-            Private Villa, as of 17 November 2026. Rates move with the season and with how full we
-            are, so WhatsApp us with your dates for the live number.
+            Our direct rates run up to 20% below MakeMyTrip, Goibibo and Booking.com, because we are not paying their portal commission. Published direct tariffs (ex-GST, CP with breakfast / MAP with breakfast and dinner) start from ₹3,500 / ₹4,000 for Deluxe Rooms with Himalayan View, ₹5,500 / ₹6,500 for Premium room with Himalayan view, ₹7,500 / ₹8,500 for Cottage Room With Himalayan View, and ₹10,000 / ₹12,000 for Family Twin-Bed Room With Himalayan View (sleeps 4), as of December 2026. Rates move with the season and with how full we are, so WhatsApp us with your dates for the live number.
           </p>
 
           <DirectVsOtaTable />
@@ -503,50 +495,26 @@ const waMukteshwarLink = generateWhatsAppLink(
             Hotels in Mukteshwar: Frequently Asked Questions
           </h2>
 
-          <div class="space-y-4 my-6">
+          <div class="divide-y divide-[#EAE8E3] border-t border-b border-[#EAE8E3] my-6">
             {mukteshwarFaqs.map((faq, index) => (
-              <div class="bg-white p-5 rounded-sm border border-[#EAE8E3] shadow-xs space-y-2">
-                <h3 class="text-base font-bold text-[#0E2C21] flex items-start gap-2">
-                  <span class="text-[#7A6038]">Q{index + 1}:</span>
+              <div class="py-5 space-y-2">
+                <h3 class="text-base font-semibold text-[#0E2C21] flex items-start gap-2">
+                  <span class="text-[#7A6038] text-xs font-semibold uppercase tracking-wider mt-1">Q{index + 1}</span>
                   <span>{faq.question}</span>
                 </h3>
-                <p class="speakable-faq-answer text-sm text-gray-700 font-light leading-relaxed pl-6">
+                <p class="speakable-faq-answer text-sm text-gray-700 font-light leading-relaxed pl-7">
                   {faq.answer}
                 </p>
               </div>
             ))}
           </div>
 
-          <div class="bg-[#0E2C21] text-white p-8 sm:p-10 rounded-sm shadow-md my-8 space-y-4 text-center">
-            <span class="text-xs font-bold uppercase tracking-wider text-[#B0966D] block">
-              Direct Resident Privileges &bull; Up to 20% Off · Direct-Only Perks
-            </span>
-            <h3 class="text-2xl sm:text-3xl font-bold font-display text-white">
-              Still comparing hotels in Mukteshwar?
-            </h3>
-            <p class="text-sm sm:text-base text-gray-200 font-light max-w-2xl mx-auto">
-              Send your dates and group size to Gaurav Pandey on WhatsApp. You will get the live
-              rate, what is still available, and a straight answer on whether this ridge or the
-              market area suits your trip better.
-            </p>
-            <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
-              <a href={waMukteshwarLink} target="_blank" rel="noopener noreferrer"
-                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 bg-[#25D366] hover:bg-[#1EBE5D] text-white font-bold text-sm rounded-sm shadow-md transition-all duration-300">
-                <span>WhatsApp Front Desk (+91-7505029696)</span>
-              </a>
-              <a href="/book-now/"
-                class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 bg-[#B0966D] hover:bg-[#C4A77D] text-[#0E2C21] font-bold text-sm rounded-sm transition-all duration-300 shadow-sm">
-                <span>Check Rates &amp; Book Direct</span>
-              </a>
-            </div>
-          </div>
-
-          <div class="bg-white p-6 sm:p-8 rounded-sm border border-[#EAE8E3] shadow-xs flex flex-col sm:flex-row items-start sm:items-center gap-5 my-8">
+          <div class="border-t border-[#EAE8E3] pt-8 flex flex-col sm:flex-row items-start sm:items-center gap-5 my-8">
             <img src="/images/Gaurav-pandey-casa-de-bello.webp" alt="Gaurav Pandey, Managing Director & Founder, Casa De Bello Pvt Ltd"
-              class="w-16 h-16 rounded-full object-cover border-2 border-[#B0966D] shrink-0" width="64" height="64" loading="lazy" />
+              class="w-16 h-16 rounded-full object-cover border border-[#B0966D] shrink-0" width="64" height="64" loading="lazy" />
             <div class="space-y-1.5">
-              <span class="text-[11px] font-bold uppercase tracking-wider text-[#7A6038] block">About the Author and On-Site Host</span>
-              <h4 class="text-lg font-bold text-[#0E2C21]">Gaurav Pandey</h4>
+              <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#7A6038] block">About the Author and On-Site Host</span>
+              <h4 class="text-lg font-semibold text-[#0E2C21]">Gaurav Pandey</h4>
               <p class="text-xs sm:text-sm text-gray-600 font-light leading-relaxed">
                 Gaurav Pandey is the Managing Director &amp; Founder of <a href="https://casadebello.com/" target="_blank" rel="noopener noreferrer" class="text-[#7A6038] underline font-semibold">Casa De Bello Pvt Ltd</a>
                 and heads Whispering Pines Resort at Malla Ramgarh on the Bhowali-Ramgarh-Mukteshwar
@@ -565,6 +533,8 @@ const waMukteshwarLink = generateWhatsAppLink(
           label="Found this Mukteshwar stay guide useful? Send it to whoever is booking"
           className="mt-8 mb-4"
         />
+
+        <BlogRelatedGuides currentSlug="hotels-in-mukteshwar" />
       </div>
     </div>
   </article>
