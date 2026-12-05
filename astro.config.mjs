@@ -34,6 +34,7 @@ function indexNowIntegration() {
 
   const excludedRedirectPaths = new Set([
     '/404/',
+    '/sitemap/',
     '/kainchi-dham-stay/',
     '/resort-near-nainital/',
     '/book-direct/',
@@ -146,12 +147,18 @@ export default defineConfig({
     react(),
     sitemap({
       lastmod: new Date(),
-      filter: (page) =>
-        !page.includes('/corporate-retreats-mukteshwar') &&
-        !page.includes('/book-direct') &&
-        !page.includes('/kainchi-dham-stay') &&
-        !page.includes('/resort-near-nainital') &&
-        !page.includes('/404'),
+      filter: (page) => {
+        const pathname = new URL(page).pathname;
+        return ![
+          '/corporate-retreats-mukteshwar/',
+          '/book-direct/',
+          '/kainchi-dham-stay/',
+          '/resort-near-nainital/',
+          '/sitemap/',
+          '/404/',
+          '/404.html',
+        ].includes(pathname);
+      },
     }),
     masterSitemap(),
     indexNowIntegration(),
