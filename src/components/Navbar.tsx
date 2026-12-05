@@ -325,13 +325,6 @@ export default function Navbar({ children, overlay = false }: NavbarProps) {
               >
                 3-BHK Villa (10 Pax)
               </a>
-              <a
-                href="/clarks-exotica-resort-ramgarh-mukteshwar/"
-                onClick={() => setIsOpen(false)}
-                className="flex items-center justify-center min-h-[44px] px-3 py-2.5 rounded-sm bg-[#FAF9F6]/5 text-[#FAF9F6] hover:bg-[#B0966D] hover:text-[#0E2C21] transition-colors text-center leading-snug"
-              >
-                Clarks Exotica Guests
-              </a>
             </div>
           </div>
 

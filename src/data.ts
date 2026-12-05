@@ -49,7 +49,7 @@ export const RESORT_CONTACT = {
   otaDisparityCallout: "Up to 20% Off Direct + Direct-Only Perks",
   directPerks: [
     "Direct-Only Perks (Up to 20% Off)",
-    "Guaranteed 180° Himalayan Snow Peak View Allocation",
+    "Priority for 180° Himalayan-View Rooms (Subject to Availability)",
     "Complimentary Evening Bonfire Wood Setup",
     "Flexible Check-In / Check-Out Timings Upon Availability",
     "Direct WhatsApp Host Access & Custom Chef Meal Coordination"
@@ -69,7 +69,7 @@ export const RESORT_CONTACT = {
     youtube: "https://www.youtube.com/channel/UC7WARaMtVTj9QS57zMX3yZw",
     googleTravel: "https://www.google.com/travel/hotels/entity/ChgIvvqZseCp27F0GgwvZy8xaGR6ejNrcDcQAQ"
   },
-  description: "Whispering Pines Resort by Casa de bello is a 4 Star heritage mountain resort located on the Bhowali-Ramgarh-Mukteshwar Road in Malla Ramgarh. Surrounded by dense pine canopies and private apple, peach, and plum orchards, the property offers clean comfortable rooms with luxury facilities.\n\nDesigned for families, remote professionals, and travelers seeking a quiet Himalayan retreat, the resort offers 180° panoramic views of the Nanda Devi and Trishul peaks. As an upgraded continuation of the Clarks Exotica legacy, we prioritize direct guest relationships.\n\nContact our front desk directly at 075050 29696 (+91-7505029696) or via WhatsApp to secure exclusive past-guest retention rates and direct-booking benefits."
+  description: "Whispering Pines Resort by Casa de bello is a 4 Star heritage mountain resort located on the Bhowali-Ramgarh-Mukteshwar Road in Malla Ramgarh. Surrounded by dense pine canopies and private apple, peach, and plum orchards, the property offers clean comfortable rooms with luxury facilities.\n\nDesigned for families, remote professionals, and travelers seeking a quiet Himalayan retreat, the resort offers 180° panoramic views of the Nanda Devi and Trishul peaks. Run directly by Casa De Bello, we prioritize direct guest relationships.\n\nContact our front desk directly at 075050 29696 (+91-7505029696) or via WhatsApp to secure exclusive past-guest retention rates and direct-booking benefits."
 };
 
 export const BOOKING_ENGINE_URL = "https://wa.me/917505029696?text=Hi%20Whispering%20Pines%20Resort%21%20I%20would%20like%20to%20check%20room%20availability%20and%20direct%20booking%20rates.";
@@ -666,8 +666,8 @@ export const CONTACT_FAQS: FAQItem[] = [
   },
   {
     category: "Rooms & Villa",
-    question: "What happened to Clarks Exotica Mukteshwar and is it still open?",
-    answer: "Clarks Exotica Mukteshwar has been upgraded and relaunched as Whispering Pines Resort by Casa De Bello. The property continues to operate at the same iconic Bhowali-Ramgarh-Mukteshwar Road address in Malla Ramgarh, Uttarakhand under new Casa De Bello management. The resort is fully open and has been significantly upgraded with a new private villa, enhanced luxury suites, diverse multi-cuisine dining, 150 Mbps fiber Wi-Fi, and personalised boutique hospitality. Past Clarks Exotica guests receive exclusive returning-guest rates on direct WhatsApp booking at +91-7505029696."
+    question: "Who runs Whispering Pines Resort and is it open?",
+    answer: "Whispering Pines Resort is run by Casa De Bello (CASADEBELLO PRIVATE LIMITED, GSTIN 05AALCC4284C1ZT) at Malla Ramgarh on the Bhowali-Ramgarh-Mukteshwar Road, Uttarakhand. The resort is fully open, with a private villa, multi-cuisine dining, 150 Mbps fiber Wi-Fi and personalised hospitality. Book directly on WhatsApp at +91-7505029696."
   }
 ];
 

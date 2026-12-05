@@ -58,7 +58,7 @@ const images: GalleryImage[] = [
 
   // OUTDOORS, VIEWS & AMENITIES
   { src: "/images/banquest-hall-in-resort.avif", alt: "Banquet & Event Hall Setup for Corporate Retreats and Intimate Himalayan Weddings", category: "views", categoryLabel: "Outdoors & Views", span: "col-span-1 sm:col-span-2 row-span-1" },
-  { src: "/images/best-resort-in-ramgarh.avif", alt: "Exterior Architecture of Whispering Pines Resort (formerly Clarks Exotica) in Malla Ramgarh", category: "views", categoryLabel: "Outdoors & Views", span: "col-span-1 sm:col-span-2 row-span-1" },
+  { src: "/images/best-resort-in-ramgarh.avif", alt: "Exterior Architecture of Whispering Pines Resort in Malla Ramgarh", category: "views", categoryLabel: "Outdoors & Views", span: "col-span-1 sm:col-span-2 row-span-1" },
   { src: "/images/outside-view-from-resort-hotel.avif", alt: "Scenic View of Pine Forest and Terraced Slopes from Whispering Pines Resort Hotel", category: "views", categoryLabel: "Outdoors & Views", span: "col-span-1 sm:col-span-2 row-span-2" },
   { src: "/images/stay-near-kainchi-dham.avif", alt: "Whispering Pines Resort Stay near Baba Neem Karoli Kainchi Dham Ashram", category: "views", categoryLabel: "Outdoors & Views", span: "col-span-1 sm:col-span-2 row-span-1" },
   { src: "/images/best-resort-in-ramgarh-uttarkahand.avif", alt: "4-Star Resort in Ramgarh Uttarakhand — Whispering Pines by Casa De Bello Estate View", category: "views", categoryLabel: "Outdoors & Views", span: "col-span-1 sm:col-span-2 row-span-2" },

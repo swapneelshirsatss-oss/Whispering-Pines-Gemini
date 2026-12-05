@@ -217,7 +217,7 @@ export const BLOG_POSTS: BlogPostData[] = [
           <a href="/book-now/" className="text-[#0E2C21] font-semibold underline hover:text-[#7A6038]">
             direct booking page
           </a>{" "}
-          (up to 20% below OTA listings). For Christmas, 24 to 30 December 2026, the resort offers ₹6,000 per room per night with breakfast, dinner and a bonfire, plus taxes.
+          (direct offers of up to 20% off). For Christmas, 24 to 30 December 2026, the resort offers ₹6,000 per room per night with breakfast, dinner and a bonfire, plus taxes.
         </p>
         <p>
           <strong>Before you book:</strong> if you want sunrise at Chauli Ki Jali or several temple visits, plan for the drive each way. Confirm the exact bed configuration and meal inclusions when booking.
@@ -1135,99 +1135,6 @@ export const BLOG_POSTS: BlogPostData[] = [
     imageUrl: "/images/Himalayan-View-Resort-in-Uttarakhand/himalayan-view-resort-uttarakhand-whispering-pines-casa-de-bello-ramgarh-2026.avif"
   },
   {
-    id: 10,
-    slug: "clarks-exotica-resort-ramgarh-mukteshwar",
-    customUrl: "/clarks-exotica-resort-ramgarh-mukteshwar/",
-    title: "Clarks Exotica Resort Ramgarh Mukteshwar — Now Whispering Pines by Casa De Bello (2026 Guide)",
-    excerpt: "Clarks Exotica Resort Ramgarh Mukteshwar is now Whispering Pines by Casa De Bello. Same iconic location, fully upgraded. 4.6★ Google. Private villa, orchards, 180° Himalayan views. Book direct on WhatsApp.",
-    date: "August 13, 2026",
-    readTime: "15 min read",
-    imageUrl: "/images/clarks-exotica-resort-ramgarh-mukteshwar-whispering-pines-casa-de-bello-2026.avif"
-  },
-    {
-    id: 1,
-    slug: "clarks-exotica-transition",
-    title: "A New Era of Himalayan Luxury: Clarks Exotica Transitions to Whispering Pines Resort Mukteshwar",
-    seoTitle: "Clarks Exotica Mukteshwar Is Now Whispering Pines Resort",
-    seoDescription: "Clarks Exotica near Mukteshwar is now Whispering Pines Resort by Casa De Bello: same Malla Ramgarh location, upgraded rooms and 180° Himalayan views.",
-    excerpt: "The breathtaking Malla Ramgarh sanctuary you previously knew as Clarks Exotica near Mukteshwar has officially evolved. We are proud to announce our comprehensive rebranding and property upgrade to Whispering Pines Resort, now operating exclusively under the premium hospitality management of Casa De Bello (https://casadebello.com/).",
-    date: "June 27, 2026",
-    readTime: "4 min read",
-    imageUrl: "/images/View-from-resort-mukteshwar.avif",
-    faqSchema: {
-      "@context": "https://schema.org",
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Is Clarks Exotica Ramgarh Mukteshwar now Whispering Pines Resort?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Clarks Exotica on the Bhowali-Ramgarh-Mukteshwar Road in Malla Ramgarh (Uttarakhand 263137) is now operating as Whispering Pines Resort by Casa De Bello at the exact same location with upgraded suites, a 3-BHK private alpine villa, fruit orchards, and 150 Mbps fiber Wi-Fi."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Are existing Clarks Exotica reservations and returning guest benefits honored?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. All prior bookings are 100% honored, and returning guests enjoy up to 20% direct booking savings plus priority room upgrades when reserving via WhatsApp at +91-7505029696."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What new facilities were added under Casa De Bello management?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "New upgrades include a standalone 3-BHK Private Alpine Villa sleeping up to 10 guests, 150 Mbps enterprise fiber Wi-Fi across all 25 rooms and lawns, and farm-to-table Kumaoni dining."
-          }
-        }
-      ]
-    },
-    content: (
-      <div className="space-y-6 text-[#2C3531]">
-        <p className="aeo-direct-answer text-lg text-gray-800 leading-relaxed font-normal bg-[#FAF9F6] p-5 rounded-sm border-l-4 border-[#8A6F4A]">
-          Clarks Exotica Mukteshwar (also listed as Clarks Exotica Ramgarh) is now Whispering Pines Resort, managed by Casa De Bello. It is the same 4-star property in Malla Ramgarh on the Bhowali-Ramgarh-Mukteshwar Road, with 25 rooms and 180° Himalayan views. Bookings go direct on WhatsApp at +91 75050 29696.
-        </p>
-        <p className="text-lg text-gray-700 leading-relaxed font-light">
-          The Malla Ramgarh sanctuary you previously knew as Clarks Exotica near Mukteshwar has officially evolved. We are proud to announce our comprehensive rebranding and property upgrade to <strong>Whispering Pines Resort</strong>, now operating exclusively under the premium hospitality management of <a href="https://casadebello.com/" target="_blank" rel="noopener noreferrer" className="text-[#7A6038] hover:underline font-semibold">Casa De Bello</a>.
-        </p>
-
-        <h2 className="text-2xl font-bold text-[#0E2C21] mt-8 mb-4">What This Transition Means for Our Guests</h2>
-        <p className="text-gray-600 leading-relaxed font-light">
-          While the pristine pine forests, Himalayan valley views, and exact geographic coordinates (Malla Ramgarh, 263137) remain unchanged, the property itself has been meticulously upgraded. We have replaced legacy hotel chain constraints with bespoke, high-touch hospitality.
-        </p>
-        <ul className="list-disc pl-6 text-gray-600 space-y-2 font-light">
-          <li><strong>Frictionless Service:</strong> Direct-to-guest operational model ensuring rapid response times and personalized itinerary planning.</li>
-          <li><strong>Enhanced Corporate Offsite Capabilities:</strong> Upgraded 150 Mbps fiber Wi-Fi infrastructure and dedicated event spaces for retreats.</li>
-          <li><strong>Private Villa &amp; Lawn Amenities:</strong> Introduction of a 3-bedroom private villa and 2,200 sq ft panoramic Nanda Devi lawn.</li>
-        </ul>
-
-        <h2 className="text-2xl font-bold text-[#0E2C21] mt-8 mb-4">Honoring Our Legacy: A Promise to Past Clarks Exotica Guests</h2>
-        <p className="text-gray-600 leading-relaxed font-light">
-          To the thousands of families, couples, and corporate groups who built memories with us under the Clarks Exotica banner: your trust remains our core asset.
-        </p>
-        <ul className="list-disc pl-6 text-gray-600 space-y-2 font-light">
-          <li><strong>Security of Existing Bookings:</strong> All prior reservations made under the legacy brand are 100% secure and automatically transferred.</li>
-          <li><strong>The Legacy Guest Tariff:</strong> We are aggressively cutting out third-party OTA commissions and passing those margins directly to you. Past guests receive exclusive retention pricing.</li>
-        </ul>
-
-        <div className="bg-[#0E2C21] text-white p-6 rounded-sm text-center space-y-4 my-8">
-          <h3 className="text-xl font-bold">Skip the Booking Engines. Secure Your Direct Upgrade.</h3>
-          <p className="text-sm text-gray-300">Contact our front desk directly to claim your returning guest rate.</p>
-          <a 
-            href="https://wa.me/917505029696?text=Hi!%20I'm%20a%20returning%20Clarks%20Exotica%20guest%20inquiring%20about%20retention%20rates." 
-            target="_blank" 
-            rel="noopener noreferrer" 
-            className="inline-block px-6 py-3 bg-[#B0966D] text-[#0E2C21] font-bold text-sm rounded-sm hover:bg-yellow-400 transition-all"
-          >
-            WhatsApp +91-7505029696
-          </a>
-        </div>
-      </div>
-    )
-  },
-  {
     id: 2,
     slug: "ramgarh-fruit-bowl-of-kumaon",
     customUrl: "/blog/ramgarh-fruit-bowl-of-kumaon/",
@@ -2023,8 +1930,8 @@ export const BLOG_POSTS: BlogPostData[] = [
         },
         {
           "@type": "Question",
-          "name": "Was Whispering Pines previously known as Clarks Exotica?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes. The property was formerly known as Clarks Exotica Mukteshwar. It is now operated under upgraded hospitality management by Casa De Bello as Whispering Pines Resort Hotel." }
+          "name": "Who manages Whispering Pines Resort?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Casa De Bello (CASADEBELLO PRIVATE LIMITED) manages the property and runs it as Whispering Pines Resort Hotel." }
         },
         {
           "@type": "Question",
@@ -2299,7 +2206,7 @@ export const BLOG_POSTS: BlogPostData[] = [
             <p className="text-gray-600 text-sm font-light">Stay connected with enterprise-grade 150 Mbps fiber Wi-Fi throughout all hotel rooms, suites, villa spaces, and outdoor estate grounds.</p>
           </div>
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
-            <h3 className="font-bold text-[#0E2C21] text-lg mb-1">7. Formerly Clarks Exotica — Upgraded Under Casa De Bello</h3>
+            <h3 className="font-bold text-[#0E2C21] text-lg mb-1">7. Managed by Casa De Bello</h3>
             <p className="text-gray-600 text-sm font-light">Operating under the management of Casa De Bello, the resort hotel holds a <a href="/reviews/" className="text-[#7A6038] font-semibold underline">verified guest rating</a> of 4.6★ from 433 Google reviews.</p>
           </div>
         </div>
@@ -2750,8 +2657,8 @@ export const BLOG_POSTS: BlogPostData[] = [
             <p className="text-sm text-gray-600 font-light">Yes. The private villa features a fully functional kitchenette with cookware, utensils, a refrigerator, and an electric kettle, allowing families to prepare their own tea, snacks, or simple home-style meals.</p>
           </div>
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
-            <h3 className="font-bold text-[#0E2C21] text-base mb-1">Q7. Was Whispering Pines previously known as Clarks Exotica?</h3>
-            <p className="text-sm text-gray-600 font-light">Yes. The property was formerly known as Clarks Exotica Mukteshwar. It is now operated under upgraded hospitality management by Casa De Bello as Whispering Pines Resort Hotel.</p>
+            <h3 className="font-bold text-[#0E2C21] text-base mb-1">Q7. Who manages Whispering Pines Resort?</h3>
+            <p className="text-sm text-gray-600 font-light">Casa De Bello (CASADEBELLO PRIVATE LIMITED) manages the property and runs it as Whispering Pines Resort Hotel.</p>
           </div>
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
             <h3 className="font-bold text-[#0E2C21] text-base mb-1">Q8. Can you stay inside Kainchi Dham Ashram?</h3>
@@ -3050,7 +2957,7 @@ export const BLOG_POSTS: BlogPostData[] = [
               </tr>
               <tr>
                 <td className="p-3 font-bold text-[#0E2C21]">Legacy</td>
-                <td className="p-3 font-light text-gray-700">Upgraded successor to Clarks Exotica, same iconic address, elevated under Casa De Bello</td>
+                <td className="p-3 font-light text-gray-700">Run directly by Casa De Bello at the same Malla Ramgarh address</td>
               </tr>
             </tbody>
           </table>
@@ -3097,15 +3004,12 @@ export const BLOG_POSTS: BlogPostData[] = [
           <li><strong>Extended stay savings:</strong> Up to 20% off direct on WhatsApp for multi-night mountain breaks</li>
         </ul>
 
-        <h3 className="text-xl font-bold text-[#0E2C21] mt-6 mb-3">Formerly Clarks Exotica: Now Elevated Under Casa De Bello</h3>
+        <h3 className="text-xl font-bold text-[#0E2C21] mt-6 mb-3">Run Directly by Casa De Bello</h3>
         <p className="text-gray-700 leading-relaxed font-light">
-          Whispering Pines Resort is the upgraded successor to Clarks Exotica on the Mukteshwar Road (read our <a href="/blog/clarks-exotica-transition/" className="text-[#0E2C21] font-semibold underline">Clarks Exotica transition guide</a>). The same iconic Bhowali-Ramgarh-Mukteshwar Road address that generations of Delhi NCR families knew and loved: now with Casa De Bello management, enhanced luxury suite architecture, a private villa, and amenities the original property never offered.
-        </p>
-        <p className="text-gray-700 leading-relaxed font-light">
-          Returning Clarks Exotica guests consistently say the location is exactly as they remembered it, but everything else has been meaningfully elevated.
+          Whispering Pines Resort sits on the Bhowali-Ramgarh-Mukteshwar Road that generations of Delhi NCR families know well, and is run directly by Casa De Bello, with enhanced luxury suite architecture and a private villa.
         </p>
         <p className="text-sm font-semibold text-[#0E2C21] bg-yellow-50 p-4 rounded-sm border border-[#B0966D]/30">
-          Returning Clarks Exotica guest? Book direct on WhatsApp <a href="https://wa.me/917505029696" target="_blank" rel="noopener noreferrer" className="text-[#B0966D] underline font-bold">+91-7505029696</a> for exclusive retention rates.
+          Stayed with us before? Book direct on WhatsApp <a href="https://wa.me/917505029696" target="_blank" rel="noopener noreferrer" className="text-[#B0966D] underline font-bold">+91-7505029696</a> for exclusive retention rates.
         </p>
 
         {/* Section 2 */}
@@ -3661,7 +3565,7 @@ export const BLOG_POSTS: BlogPostData[] = [
           <li><strong>Priority upgrades:</strong> Priority room upgrade eligibility on all direct bookings</li>
           <li><strong>Flexible timings:</strong> Flexible check-in and check-out on request: subject to availability</li>
           <li><strong>Workcation discounts:</strong> Extended stay workcation packages with customised meal plans</li>
-          <li><strong>Return guest rates:</strong> Exclusive retention rates for returning guests: Clarks Exotica guests especially welcome</li>
+          <li><strong>Return guest rates:</strong> Exclusive retention rates for returning guests</li>
           <li><strong>Complimentary fireplace:</strong> Fireplace setup on every winter arrival</li>
           <li><strong>Instant response:</strong> WhatsApp queries answered within 5 minutes</li>
           <li><strong>Satvik arrangements:</strong> Pure vegetarian and Satvik meal pre-arrangement for pilgrims visiting Kainchi Dham</li>

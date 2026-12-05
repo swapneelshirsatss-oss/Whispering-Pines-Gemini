@@ -73,7 +73,6 @@ export const propertyDetails = {
     "Casa De Bello Mukteshwar - ramgarh",
     "Casa De Bello Mukteshwar - Ramgarh"
   ],
-  legacyBrand: "Clarks Exotica Resort Ramgarh Mukteshwar",
   tagline: "180° Panoramic Himalayan Views from Every Room | Boutique Luxury Mountain Resort",
   description:
     "Whispering Pines Resort by Casa De Bello Mukteshwar Road is a 4-star boutique heritage mountain resort situated on the Bhowali-Ramgarh-Mukteshwar Road in Malla Ramgarh, Mukteshwar, Uttarakhand (1,780m elevation). Set amidst pine canopies and fruit orchards (peaches, plums, apples, apricots), every single room and private balcony commands direct, unobstructed 180° views of the Nanda Devi and Trishul Himalayan snow peaks. Features a standalone 3-BHK private alpine villa (sleeping 10), heated quarters, diverse multi-cuisine dining, safe pet-friendly lawns, and nightly bonfires.",
