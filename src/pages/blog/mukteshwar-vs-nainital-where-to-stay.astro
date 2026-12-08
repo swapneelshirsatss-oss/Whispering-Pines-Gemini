@@ -1,0 +1,436 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import { generateWhatsAppLink } from '../../data';
+import BlogShareBar from '../../components/BlogShareBar.astro';
+import DirectVsOtaTable from '../../components/DirectVsOtaTable.astro';
+import BlogRelatedGuides from '../../components/BlogRelatedGuides.astro';
+
+const pageTitle = "Mukteshwar vs Nainital: Where to Stay (2026 Guide)";
+const pageDescription = "Mukteshwar or Nainital? Compare drive times, crowds, views and costs — plus the Malla Ramgarh middle base that reaches both in under an hour from one room.";
+const canonicalUrl = "https://whisperingpinesresort.in/blog/mukteshwar-vs-nainital-where-to-stay/";
+const heroImageUrl = "/images/resort-for-families-in-mukteshwar.avif";
+const ogImageUrl = "https://whisperingpinesresort.in/images/og/resort-near-nainital-og.webp";
+const ogAltText = "Himalayan-view guest room at Whispering Pines Resort, Malla Ramgarh, a single base between Nainital and Mukteshwar";
+
+const breadcrumbs = [
+  { name: "Home", item: "https://whisperingpinesresort.in/" },
+  { name: "Blog", item: "https://whisperingpinesresort.in/blog/" },
+  { name: "Mukteshwar vs Nainital", item: canonicalUrl }
+];
+
+const blogPostingSchema = {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "mainEntityOfPage": { "@type": "WebPage", "@id": canonicalUrl },
+  "headline": "Mukteshwar vs Nainital: Where Should You Actually Sleep?",
+  "description": pageDescription,
+  "image": { "@type": "ImageObject", "url": ogImageUrl, "width": 1200, "height": 675 },
+  "datePublished": "2026-12-08T12:00:00+05:30",
+  "dateModified": "2026-12-08T12:00:00+05:30",
+  "author": {
+    "@type": "Person",
+    "name": "Gaurav Pandey",
+    "jobTitle": "Managing Director & Founder, Casa De Bello Pvt Ltd",
+    "description": "Native Kumaon travel enthusiast and resident host at Malla Ramgarh (1,780 m), between Nainital and Mukteshwar.",
+    "url": "https://whisperingpinesresort.in/about-whispering-pines-resort-ramgarh/",
+    "sameAs": ["https://casadebello.com/"]
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Whispering Pines Resort by Casa De Bello - Near Mukteshwar",
+    "url": "https://whisperingpinesresort.in",
+    "logo": { "@type": "ImageObject", "url": "https://whisperingpinesresort.in/logo.svg" }
+  },
+  "about": [
+    { "@type": "Place", "name": "Mukteshwar, Nainital District, Uttarakhand" },
+    { "@type": "Place", "name": "Nainital, Uttarakhand" },
+    { "@type": "Place", "name": "Malla Ramgarh, Nainital District, Uttarakhand" }
+  ],
+  "keywords": "mukteshwar vs nainital, nainital or mukteshwar which is better, where to stay near nainital, mukteshwar or nainital for family, nainital mukteshwar distance"
+};
+
+const resortSchema = {
+  "@context": "https://schema.org",
+  "@type": ["Resort", "Hotel", "LodgingBusiness"],
+  "@id": "https://whisperingpinesresort.in/#hotel",
+  "name": "Whispering Pines Resort by Casa De Bello - Near Mukteshwar",
+  "description": "4-star alpine resort at 1,780 m in Malla Ramgarh on the Bhowali-Ramgarh-Mukteshwar Road, 26 km from Nainital and 25 km from Mukteshwar Dham, with 25 Himalayan-view rooms, fruit orchards and gated parking for 25+ cars.",
+  "url": "https://whisperingpinesresort.in",
+  "telephone": "+91-7505029696",
+  "email": "booking@whisperingpinesresort.in",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Malla Ramgarh, Bhowali-Ramgarh-Mukteshwar Rd, Mukteshwar, Nainital, Uttarakhand 263137",
+    "addressLocality": "Mukteshwar",
+    "addressRegion": "Uttarakhand",
+    "postalCode": "263137",
+    "addressCountry": "IN"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": "29.4260969", "longitude": "79.5506794" },
+  "hasMap": "https://maps.google.com/?cid=8386667112972057918",
+  "priceRange": "₹3,500 - ₹12,000",
+  "starRating": { "@type": "Rating", "ratingValue": "4" },
+  "petsAllowed": true,
+  "numberOfRooms": "25"
+};
+
+const comparisonFaqs = [
+  {
+    question: "Mukteshwar or Nainital — which is better to stay in?",
+    answer: "They answer different questions. Nainital is a developed lake town with Mall Road, boating, restaurants and the widest hotel choice, so it suits first-time visitors and anyone without a car. Mukteshwar is a high, quiet ridge around a temple at 2,286 m with open Himalayan views, very few stays and almost no nightlife, so it suits view-seekers and slow travellers. If you want both on one trip, stay between them on the Bhowali-Ramgarh-Mukteshwar Road rather than packing and moving mid-holiday."
+  },
+  {
+    question: "How far is Mukteshwar from Nainital by road?",
+    answer: "About 51 km and roughly two hours by road via Bhowali and Ramgarh, measured as the two verified legs from Malla Ramgarh: 26 km and about 55 minutes down to Nainital's Mall Road, and 25 km and 45 to 50 minutes up to Mukteshwar Dham. Guides that quote 20 km are measuring a straight line, not a drivable hill road."
+  },
+  {
+    question: "Is it worth splitting a trip between Nainital and Mukteshwar?",
+    answer: "Only if you have four nights or more. On a standard two or three-night weekend, splitting costs you a full half-day to check out, drive two hours and check in again — on the two days you actually came for. A single base near the midpoint reaches Nainital in about 55 minutes, Mukteshwar Dham in 45 to 50 minutes and Kainchi Dham in about 45 minutes, so you can do all three as day trips from one room."
+  },
+  {
+    question: "Which is better for families with kids, Nainital or Mukteshwar?",
+    answer: "Nainital wins on variety for children — boating on Naini Lake, the ropeway, the zoo, ice cream on Mall Road. Mukteshwar wins on space, clean air and quiet. The practical complaint from families staying in Nainital town is traffic and parking: Mall Road is partly vehicle-restricted and peak-season queues on the Rusi bypass are long. A base outside town with its own lawns and parking usually keeps everyone calmer, with Nainital done as one day out."
+  },
+  {
+    question: "Where are the better Himalayan views, Nainital or Mukteshwar?",
+    answer: "Mukteshwar and the Ramgarh ridge, clearly. Nainital sits in a bowl around the lake, so snow-peak views need a trip up to Snow View Point or Tiffin Top. The Mukteshwar-Ramgarh ridge faces an open valley toward the Great Himalayan Range, which is why all 25 of our rooms at 1,780 m look at Nanda Devi (7,816 m) and Trishul without anyone needing to drive to a viewpoint."
+  },
+  {
+    question: "Is Mukteshwar cheaper than Nainital?",
+    answer: "Not reliably — there is far less inventory on the Mukteshwar ridge, so rates are less elastic than Nainital's, where hundreds of hotels compete on price at every tier. What changes the real number is booking direct. Our four Himalayan-view categories run from ₹3,500 to ₹10,000 CP ex-GST, with up to 20% off on direct bookings plus a 25% dining privilege, rather than the OTA-marked-up rate."
+  },
+  {
+    question: "Can we visit Kainchi Dham from either base?",
+    answer: "Yes, and this is where the midpoint helps most. Kainchi Dham sits off the Bhowali junction, about 45 minutes from Malla Ramgarh and reachable from both towns. Staying on the Ramgarh road lets you leave at 7:30 AM for a quiet darshan before the ashram's parking fills, which is harder from inside Nainital town on a weekend."
+  }
+];
+
+const waCompareUrl = generateWhatsAppLink(
+  "Hi Whispering Pines desk! Deciding between Nainital and Mukteshwar. Dates: ___ Guests: ___ Nights: ___. Which room do you suggest as a single base?"
+);
+---
+
+<Layout
+  title={pageTitle}
+  description={pageDescription}
+  canonical={canonicalUrl}
+  image={ogImageUrl}
+  breadcrumbs={breadcrumbs}
+  faqs={comparisonFaqs}
+>
+  <Fragment slot="head">
+    <link rel="preload" as="image" href={heroImageUrl} fetchpriority="high" type="image/avif" />
+    <meta property="article:published_time" content="2026-12-08T12:00:00+05:30" />
+    <meta property="article:modified_time" content="2026-12-08T12:00:00+05:30" />
+    <meta property="article:author" content="Gaurav Pandey, Managing Director & Founder, Casa De Bello Pvt Ltd" />
+    <meta property="article:section" content="Kumaon Trip Planning Guides" />
+    <script type="application/ld+json" set:html={JSON.stringify(blogPostingSchema)} />
+    <script type="application/ld+json" set:html={JSON.stringify(resortSchema)} />
+  </Fragment>
+
+  <article class="bg-[#FAF9F6] text-[#0E2C21] font-sans antialiased selection:bg-[#B0966D] selection:text-[#0E2C21]">
+    <nav class="pt-28 pb-4 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto" aria-label="Breadcrumb">
+      <div class="flex items-center gap-2 text-xs font-semibold text-gray-500">
+        <a href="/" class="hover:text-[#0E2C21] transition-colors">Home</a>
+        <span>/</span>
+        <a href="/blog/" class="hover:text-[#0E2C21] transition-colors">Blog</a>
+        <span>/</span>
+        <span class="text-[#7A6038] truncate">Mukteshwar vs Nainital</span>
+      </div>
+    </nav>
+
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pb-20 space-y-12">
+      <div class="bg-white p-6 sm:p-10 md:p-12 rounded-sm shadow-sm border border-[#EAE8E3] space-y-6">
+        <header class="space-y-4">
+          <div class="flex flex-wrap items-center gap-3 text-xs font-medium text-gray-500">
+            <span class="bg-[#0E2C21] text-[#B0966D] text-[11px] font-semibold uppercase px-3 py-1 rounded-full">
+              Trip Planning Guide
+            </span>
+            <span>&bull;</span>
+            <span>December 8, 2026</span>
+            <span>&bull;</span>
+            <span>10 min read</span>
+          </div>
+
+          <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold font-display text-[#0E2C21] leading-tight">
+            Mukteshwar vs Nainital: Where Should You Actually Sleep?
+          </h1>
+
+          <div class="pt-4 flex flex-col sm:flex-row sm:items-center gap-4 border-t border-gray-100">
+            <div class="flex items-center gap-3">
+              <img
+                src="/images/Gaurav-pandey-casa-de-bello.webp"
+                alt="Gaurav Pandey, Managing Director & Founder, Casa De Bello Pvt Ltd"
+                class="w-12 h-12 rounded-full object-cover border border-[#B0966D] shrink-0"
+                width="48"
+                height="48"
+                loading="eager"
+              />
+              <div>
+                <p class="text-sm font-bold text-[#0E2C21]">
+                  By Gaurav Pandey, Managing Director &amp; Founder, Casa De Bello Pvt Ltd
+                </p>
+                <p class="text-xs text-gray-500 font-light">
+                  Native Kumaon travel enthusiast &bull; Resident host, Malla Ramgarh (1,780 m) &bull; Reviewed December 8, 2026
+                </p>
+              </div>
+            </div>
+            <a
+              href={waCompareUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="sm:ml-auto shrink-0 inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-[#25D366] hover:bg-[#1EBE5D] text-white font-semibold text-xs uppercase tracking-wider transition-colors"
+            >
+              <span>Ask Which Base Suits Your Trip</span>
+            </a>
+          </div>
+        </header>
+
+        <div class="w-full h-64 sm:h-96 md:h-[460px] overflow-hidden rounded-sm border border-gray-100 bg-gray-100">
+          <img
+            src={heroImageUrl}
+            alt={ogAltText}
+            width="1200"
+            height="675"
+            class="w-full h-full object-cover"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
+          />
+        </div>
+
+        <BlogShareBar
+          title={pageTitle}
+          url={canonicalUrl}
+          description={pageDescription}
+          label="Settling this argument in a family group chat? Share the comparison"
+          className="my-2"
+        />
+
+        <div class="space-y-7 text-base sm:text-lg leading-relaxed text-gray-800 font-light">
+          <div class="aeo-direct-answer bg-[#FAF9F6] p-6 border-l-4 border-[#8A6F4A] space-y-2.5">
+            <div class="text-xs font-bold uppercase tracking-wider text-[#7A6038]">
+              Direct Answer: Mukteshwar or Nainital?
+            </div>
+            <p class="text-base text-[#0E2C21] font-normal leading-relaxed">
+              <strong>Choose Nainital if you want a lake town with Mall Road, boating, restaurants and the widest hotel choice. Choose the Mukteshwar ridge if you want open Himalayan views, quiet and clean air. On a two or three-night trip, do not split them</strong> — they are about 51 km and two hours apart by hill road. Stay near the midpoint on the Bhowali-Ramgarh-Mukteshwar Road and both become day trips: from Malla Ramgarh (1,780 m) it is 26 km / ~55 min to Nainital, 25 km / 45–50 min to Mukteshwar Dham, and 22 km / ~45 min to Kainchi Dham.
+            </p>
+          </div>
+
+          <p>
+            This question gets answered badly online. Most pages comparing the two are written by people who have not driven the road between them: you will find the gap quoted as 20 km in one guide and 50 km in another, and almost all of them end on the same non-answer — &ldquo;split your trip, two nights in each.&rdquo;
+          </p>
+
+          <p>
+            That advice costs you a day. We host guests at the midpoint of these two places, which means we spend a lot of time being asked this on WhatsApp before people book. Here is the honest version, including the cases where you should not stay with us at all.
+          </p>
+
+          <h2 class="text-2xl sm:text-3xl font-bold font-display text-[#0E2C21] pt-6 border-t border-[#EAE8E3]">
+            First, the Real Distance — Because Most Pages Get It Wrong
+          </h2>
+
+          <p>
+            Nainital and Mukteshwar Dham are roughly <strong>51 km apart and about two hours by road</strong> via Bhowali and Ramgarh. That figure comes from adding the two legs we drive constantly from our own gate in Malla Ramgarh: 26 km down to Naini Lake, and 25 km up to the Mukteshwar temple ridge. Guides quoting 20 km are reading a straight line off a map, which is meaningless on a road that climbs and switches back.
+          </p>
+
+          <p>
+            Two hours each way is the fact that should drive your decision. It is a comfortable day trip. It is a poor mid-holiday relocation.
+          </p>
+
+          <h2 class="text-2xl sm:text-3xl font-bold font-display text-[#0E2C21] pt-6 border-t border-[#EAE8E3]">
+            Side by Side: What Each Place Is Actually Good At
+          </h2>
+
+          <div class="overflow-x-auto border border-[#EAE8E3] my-4">
+            <table class="w-full text-left text-xs sm:text-sm bg-white">
+              <caption class="sr-only">Nainital compared with the Mukteshwar ridge and the Malla Ramgarh midpoint across eight practical factors</caption>
+              <thead class="bg-[#0E2C21] text-[#FAF9F6]">
+                <tr>
+                  <th scope="col" class="p-3.5 font-semibold">Factor</th>
+                  <th scope="col" class="p-3.5 font-semibold">Nainital (Lake Town)</th>
+                  <th scope="col" class="p-3.5 font-semibold">Mukteshwar Ridge</th>
+                  <th scope="col" class="p-3.5 font-semibold">Malla Ramgarh (Midpoint)</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-[#EAE8E3] text-gray-700">
+                <tr>
+                  <th scope="row" class="p-3.5 font-semibold text-[#0E2C21] text-left">Snow-peak views</th>
+                  <td class="p-3.5">Need a trip to Snow View Point or Tiffin Top — town sits in a bowl</td>
+                  <td class="p-3.5">Excellent, open ridge at 2,286 m</td>
+                  <td class="p-3.5 font-semibold text-[#7A6038]">180° Nanda Devi &amp; Trishul from the room, no viewpoint drive</td>
+                </tr>
+                <tr class="bg-[#FAF9F6]">
+                  <th scope="row" class="p-3.5 font-semibold text-[#0E2C21] text-left">Things to do on foot</th>
+                  <td class="p-3.5 font-semibold text-[#7A6038]">Best — Mall Road, boating, ropeway, zoo, cafes</td>
+                  <td class="p-3.5">Temple, Chauli Ki Jali cliffs, little else walkable</td>
+                  <td class="p-3.5">Orchard walks on the estate; everything else is a drive</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="p-3.5 font-semibold text-[#0E2C21] text-left">Crowds &amp; traffic</th>
+                  <td class="p-3.5">Heavy in peak season; Mall Road partly vehicle-restricted</td>
+                  <td class="p-3.5">Quiet, but the final approach narrows near the temple</td>
+                  <td class="p-3.5 font-semibold text-[#7A6038]">Quiet orchard ridge, off the day-tripper route</td>
+                </tr>
+                <tr class="bg-[#FAF9F6]">
+                  <th scope="row" class="p-3.5 font-semibold text-[#0E2C21] text-left">Parking</th>
+                  <td class="p-3.5">The common complaint — limited and paid</td>
+                  <td class="p-3.5">Small roadside bays that fill on holidays</td>
+                  <td class="p-3.5 font-semibold text-[#7A6038]">Flat gated parking for 25+ cars</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="p-3.5 font-semibold text-[#0E2C21] text-left">Stay choice</th>
+                  <td class="p-3.5 font-semibold text-[#7A6038]">Widest — hundreds of options at every tier</td>
+                  <td class="p-3.5">Thin inventory, so rates are less elastic</td>
+                  <td class="p-3.5">Limited; we hold 25 rooms across 4 categories</td>
+                </tr>
+                <tr class="bg-[#FAF9F6]">
+                  <th scope="row" class="p-3.5 font-semibold text-[#0E2C21] text-left">Reaching Kainchi Dham</th>
+                  <td class="p-3.5">Via Bhowali; weekend queues build early</td>
+                  <td class="p-3.5">Longer run back down the ridge</td>
+                  <td class="p-3.5 font-semibold text-[#7A6038]">22 km, ~45 min — 7:30 AM darshan is realistic</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="p-3.5 font-semibold text-[#0E2C21] text-left">Without a car</th>
+                  <td class="p-3.5 font-semibold text-[#7A6038]">Workable — walk or take local taxis</td>
+                  <td class="p-3.5">Difficult</td>
+                  <td class="p-3.5">Needs a car or pre-booked resort cab</td>
+                </tr>
+                <tr class="bg-[#FAF9F6]">
+                  <th scope="row" class="p-3.5 font-semibold text-[#0E2C21] text-left">Best trip length</th>
+                  <td class="p-3.5">1–2 nights as part of a wider Kumaon loop</td>
+                  <td class="p-3.5">2–3 nights if views are the whole point</td>
+                  <td class="p-3.5">2–4 nights as a single base for all three circuits</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h2 class="text-2xl sm:text-3xl font-bold font-display text-[#0E2C21] pt-6 border-t border-[#EAE8E3]">
+            Pick by Who Is Travelling
+          </h2>
+
+          <div class="divide-y divide-[#EAE8E3] border-y border-[#EAE8E3] my-4 text-sm sm:text-base">
+            <div class="py-4">
+              <h3 class="font-semibold text-[#0E2C21]">First time in Kumaon, no car, two nights → stay in Nainital</h3>
+              <p class="text-gray-700 mt-1">
+                If this is your first trip and you want to walk out of the hotel into a town, Nainital is the right answer and we will say so. Boating, the ropeway, the zoo and Mall Road are all close together and reachable without driving.
+              </p>
+            </div>
+            <div class="py-4">
+              <h3 class="font-semibold text-[#0E2C21]">Family with kids and a car, three nights → midpoint base, Nainital as a day trip</h3>
+              <p class="text-gray-700 mt-1">
+                Children get space, lawns and games on the estate; the adults skip the Rusi-bypass queue and the parking hunt. Nainital becomes one planned day out at ~55 minutes each way. Our <a href="/blog/resort-near-nainital/" class="text-[#7A6038] font-semibold underline">resorts near Nainital for families guide</a> goes deeper on rooms and kids&apos; facilities, and the <a href="/blog/nainital-itinerary/" class="text-[#7A6038] font-semibold underline">3-day Nainital itinerary</a> sequences the day itself.
+              </p>
+            </div>
+            <div class="py-4">
+              <h3 class="font-semibold text-[#0E2C21]">Couple, two nights, views are the whole point → the ridge, not the town</h3>
+              <p class="text-gray-700 mt-1">
+                You came for the snow line at sunrise, not for a market. Any stay on the Mukteshwar-Ramgarh ridge beats a lake-bowl hotel room for this. See our <a href="/blog/best-hotels-for-couples-in-mukteshwar/" class="text-[#7A6038] font-semibold underline">couples guide to Mukteshwar</a> for the room-level detail.
+              </p>
+            </div>
+            <div class="py-4">
+              <h3 class="font-semibold text-[#0E2C21]">Pilgrims heading to Kainchi Dham → midpoint, every time</h3>
+              <p class="text-gray-700 mt-1">
+                The ashram&apos;s parking and shuttle arrangements make an early arrival worth a great deal. Leaving a base 22 km away at 7:30 AM is a calmer morning than setting out from inside Nainital town on a weekend. Full detail in our <a href="/blog/resort-stay-near-kainchi-dham/" class="text-[#7A6038] font-semibold underline">Kainchi Dham stay guide</a>.
+              </p>
+            </div>
+            <div class="py-4">
+              <h3 class="font-semibold text-[#0E2C21]">Multi-generational group with senior parents → midpoint, ground-floor rooms</h3>
+              <p class="text-gray-700 mt-1">
+                Nainital&apos;s charm is built on slopes and steps. A single base with step-free garden sit-out rooms, car drop at the entrance and no daily town traffic is the difference between elders joining the trip and sitting it out.
+              </p>
+            </div>
+          </div>
+
+          <h2 class="text-2xl sm:text-3xl font-bold font-display text-[#0E2C21] pt-6 border-t border-[#EAE8E3]">
+            The Case for Not Moving Hotels Mid-Trip
+          </h2>
+
+          <p>
+            Work out what a split actually costs on a three-night trip. Check-out is 11:00 AM and check-in at the next place is 1:00 PM, with about two hours of hill driving between them. That is one of your three days spent packing, loading and unpacking — on the exact days you drove 340 km from Delhi to enjoy.
+          </p>
+
+          <p>
+            From a single base in Malla Ramgarh, the same trip looks like this, using verified drive times from our gate:
+          </p>
+
+          <ul class="list-disc pl-6 space-y-2.5 text-base text-gray-700">
+            <li><strong>Nainital &amp; Naini Lake:</strong> 26 km, about 55 minutes, via Bhowali and the Gagar viewpoint road.</li>
+            <li><strong>Mukteshwar Dham &amp; Chauli Ki Jali (2,286 m):</strong> 25 km, 45 to 50 minutes, via Talla Ramgarh.</li>
+            <li><strong>Kainchi Dham (Neem Karoli Baba Ashram):</strong> 22 km, about 45 minutes, via Bhowali junction.</li>
+            <li><strong>Bhimtal Lake:</strong> 26 km, about 50 minutes, for the quieter lake-and-boating alternative.</li>
+            <li><strong>Bhalu Gaad Waterfall:</strong> 16 km, about 35 minutes — the half-day outing most visitors miss.</li>
+          </ul>
+
+          <p>
+            Every one of those is under an hour. That is the whole argument for the midpoint: you unpack once and the district becomes a set of day trips instead of a logistics exercise.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-3 pt-1">
+            <a
+              href={waCompareUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center px-5 py-3 bg-[#25D366] hover:bg-[#1EBE5D] text-white font-semibold text-xs uppercase tracking-wider transition-colors"
+            >
+              WhatsApp: Plan a Single-Base Trip
+            </a>
+            <a
+              href="/book-now/"
+              class="inline-flex items-center justify-center px-5 py-3 border border-[#0E2C21] text-[#0E2C21] hover:bg-[#0E2C21] hover:text-white font-semibold text-xs uppercase tracking-wider transition-colors"
+            >
+              See Rooms &amp; Direct Rates
+            </a>
+          </div>
+
+          <h2 class="text-2xl sm:text-3xl font-bold font-display text-[#0E2C21] pt-6 border-t border-[#EAE8E3]">
+            What a Midpoint Base Gives You — and What It Costs You
+          </h2>
+
+          <p>
+            Our 25 rooms sit across four Himalayan-view categories from ₹3,500 to ₹10,000 CP ex-GST, all facing the same open valley toward Nanda Devi (7,816 m) and Trishul, with room heating, 24/7 hot water on dual silent generators, 150 Mbps fiber Wi-Fi, a 2,200 sq ft lawn, nightly bonfires and ₹0 pet fee. Rates are dynamic; direct bookings carry up to 20% off plus a 25% dining privilege. Details on the <a href="/suites-cottages-ramgarh-resort/" class="text-[#0E2C21] font-semibold underline">rooms and suites page</a>.
+          </p>
+
+          <ul class="list-disc pl-6 space-y-2.5 text-sm sm:text-base text-gray-700">
+            <li><strong>You need a car or a resort cab.</strong> Nothing here is walkable except the orchards. If you are arriving by train at Kathgodam (43 km, 1.5 to 2 hours) and do not want to drive, pre-book a pickup.</li>
+            <li><strong>No Mall Road energy.</strong> Evenings are a bonfire and dinner, not a market. Some travellers find that restful and some find it dull — be honest with yourself about which.</li>
+            <li><strong>No lake on the doorstep.</strong> If boating every evening is the point of the holiday, Nainital or Bhimtal is where you should sleep. From here both are day trips of roughly an hour.</li>
+            <li><strong>Thin local dining choice.</strong> You will eat at the resort most nights rather than picking a different restaurant each evening as you could in Nainital.</li>
+          </ul>
+
+          <div class="my-8">
+            <DirectVsOtaTable />
+          </div>
+
+          <h2 class="text-2xl sm:text-3xl font-bold font-display text-[#0E2C21] pt-6 border-t border-[#EAE8E3]">
+            Mukteshwar vs Nainital: Frequently Asked Questions
+          </h2>
+
+          <div class="divide-y divide-[#EAE8E3] border-y border-[#EAE8E3] my-6">
+            {comparisonFaqs.map((faq, index) => (
+              <div class="py-5 space-y-2">
+                <h3 class="text-base font-semibold text-[#0E2C21] flex items-start gap-2">
+                  <span class="text-[#7A6038] text-xs font-semibold uppercase tracking-wider mt-1">Q{index + 1}</span>
+                  <span>{faq.question}</span>
+                </h3>
+                <p class="speakable-faq-answer text-sm text-gray-700 font-light leading-relaxed pl-7">
+                  {faq.answer}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <BlogShareBar
+          title={pageTitle}
+          url={canonicalUrl}
+          description={pageDescription}
+          label="Share this comparison with whoever is booking"
+          className="mt-8 mb-4"
+        />
+
+        <BlogRelatedGuides currentSlug="mukteshwar-vs-nainital-where-to-stay" />
+      </div>
+    </div>
+  </article>
+</Layout>
