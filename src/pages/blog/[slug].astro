@@ -38,8 +38,10 @@ const schemaData = [
     "author": {
       "@type": "Person",
       "name": "Gaurav Pandey",
-      "jobTitle": "Managing Director & Founder",
+      "jobTitle": "Managing Director & Founder, Casa De Bello Pvt Ltd",
+      "url": "https://whisperingpinesresort.in/about-whispering-pines-resort-ramgarh/",
       "image": "https://whisperingpinesresort.in/images/Gaurav-pandey-casa-de-bello.webp",
+      "sameAs": ["https://casadebello.com/"],
       "worksFor": {
         "@type": "Organization",
         "name": "Casa De Bello Pvt Ltd",
@@ -103,7 +105,7 @@ const schemaData = [
     <link rel="preload" as="image" href={post.imageUrl} fetchpriority="high" />
     <script
       type="application/ld+json"
-      set:html={JSON.stringify(schemaData)}
+      set:html={JSON.stringify(schemaData).replace(/</g, "\\u003c")}
     />
   </Fragment>
 

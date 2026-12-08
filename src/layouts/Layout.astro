@@ -171,7 +171,7 @@ const ogImage = image ? (image.startsWith('http') ? image : `${siteBase}${image.
       ],
       "url": "https://whisperingpinesresort.in/",
       "publisher": { "@id": "https://whisperingpinesresort.in/#organization" }
-    })} />
+    }).replace(/</g, "\\u003c")} />
 
     <!-- Operating company (sitewide). The resort entities point here via parentOrganization. -->
     <script type="application/ld+json" set:html={JSON.stringify({
@@ -192,9 +192,9 @@ const ogImage = image ? (image.startsWith('http') ? image : `${siteBase}${image.
         "postalCode": "263156",
         "addressCountry": "IN"
       },
-      "founder": { "@type": "Person", "name": "Gaurav Pandey", "jobTitle": "Managing Director & Founder" },
+      "founder": { "@type": "Person", "name": "Gaurav Pandey", "jobTitle": "Managing Director & Founder, Casa De Bello Pvt Ltd" },
       "subOrganization": { "@id": "https://whisperingpinesresort.in/#hotel" }
-    })} />
+    }).replace(/</g, "\\u003c")} />
 
     <!-- Hotel / Resort Entity & Aggregate Rating Schema (Omitted on / where ResortLodgingSchema provides the single unified Hotel entity) -->
     {pathname !== '/' && (
@@ -228,7 +228,7 @@ const ogImage = image ? (image.startsWith('http') ? image : `${siteBase}${image.
           "bestRating": "5",
           "worstRating": "1"
         }
-      })} />
+      }).replace(/</g, "\\u003c")} />
     )}
 
     <!-- Generative Engine Optimization (GEO) & LLM Knowledge Base Discovery -->
@@ -260,7 +260,7 @@ const ogImage = image ? (image.startsWith('http') ? image : `${siteBase}${image.
             "text": faq.answer
           }
         }))
-      })} />
+      }).replace(/</g, "\\u003c")} />
     )}
 
     <slot name="head" />

@@ -1,16 +1,57 @@
 ---
 // SpeakableSchema.astro
-// Schema.org SpeakableSpecification for Voice Search Optimization (Google Assistant, Siri, Alexa, Gemini Live)
+// Schema.org WebPage + SpeakableSpecification for Voice Search & AI Assistants.
+// Every cssSelector emitted MUST exist in the rendered DOM of that route so
+// validator.schema.org (SPORE) reports 0 NO_MATCHES_FOUND errors.
 
 interface Props {
   title?: string;
+  selectors?: string[];
 }
 
-const { title = "Whispering Pines Resort by Casa De Bello - Near Mukteshwar" } = Astro.props;
+const { title = "Whispering Pines Resort by Casa De Bello - Near Mukteshwar", selectors } = Astro.props;
 const siteBase = "https://whisperingpinesresort.in";
 const rawPathname = Astro.url.pathname;
-const pathname = rawPathname.endsWith('/') ? rawPathname : `${rawPathname}/`;
+const is404 = rawPathname.includes("404");
+const pathname = is404
+  ? "/404.html"
+  : rawPathname.endsWith("/")
+    ? rawPathname
+    : `${rawPathname}/`;
 const currentUrl = `${siteBase}${pathname}`;
+
+function resolveSpeakableSelectors(route: string): string[] {
+  if (is404) {
+    return ["h1"];
+  }
+  if (route === "/") {
+    return ["h1", "#speakable-hero-intro", "#speakable-about-summary", ".speakable-faq-answer"];
+  }
+  if (route === "/about-whispering-pines-resort-ramgarh/") {
+    return ["h1", "#speakable-about-summary", ".speakable-faq-answer"];
+  }
+  if (
+    route === "/book-now/" ||
+    route === "/destination-wedding-uttarakhand/" ||
+    route === "/gallery/" ||
+    route === "/reviews/"
+  ) {
+    return ["h1", ".aeo-direct-answer"];
+  }
+  if (
+    route === "/blog/" ||
+    route === "/cancellation-refund-policy/" ||
+    route === "/casadebello/" ||
+    route === "/kainchi-dham-stay/" ||
+    route === "/privacy-policy/" ||
+    route === "/resort-near-nainital/" ||
+    route === "/sitemap/" ||
+    route === "/terms/"
+  ) {
+    return ["h1", "h2"];
+  }
+  return ["h1", ".aeo-direct-answer", ".speakable-faq-answer"];
+}
 
 const schemaData = {
   "@context": "https://schema.org",
@@ -18,16 +59,12 @@ const schemaData = {
   "@id": `${currentUrl}#webpage`,
   "url": currentUrl,
   "name": title,
+  "isPartOf": { "@id": "https://whisperingpinesresort.in/#website" },
+  "about": { "@id": "https://whisperingpinesresort.in/#hotel" },
   "speakable": {
     "@type": "SpeakableSpecification",
-    "cssSelector": [
-      "h1",
-      ".aeo-direct-answer",
-      "#speakable-hero-intro",
-      "#speakable-about-summary",
-      ".speakable-faq-answer"
-    ]
+    "cssSelector": selectors && selectors.length > 0 ? selectors : resolveSpeakableSelectors(pathname)
   }
 };
 ---
-<script type="application/ld+json" set:html={JSON.stringify(schemaData)} />
+<script type="application/ld+json" set:html={JSON.stringify(schemaData).replace(/</g, "\\u003c")} />

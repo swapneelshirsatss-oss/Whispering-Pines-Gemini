@@ -152,7 +152,7 @@ const aboutFaqs = [
           "founder": {
             "@type": "Person",
             "name": "Gaurav Pandey",
-            "jobTitle": "Managing Director & Founder",
+            "jobTitle": "Managing Director & Founder, Casa De Bello Pvt Ltd",
             "image": "https://whisperingpinesresort.in/images/Gaurav-pandey-casa-de-bello.webp",
             "description": "Leading hospitality entrepreneur and expert hotelier managing multiple boutique properties in Uttarakhand including Whispering Pines Resort Ramgarh and Anurra Kainchidham Hotel.",
             "worksFor": {
@@ -177,21 +177,24 @@ const aboutFaqs = [
           ]
         },
         {
-          "@type": "WebPage",
+          "@type": "AboutPage",
           "@id": "https://whisperingpinesresort.in/about-whispering-pines-resort-ramgarh/#webpage",
           "url": "https://whisperingpinesresort.in/about-whispering-pines-resort-ramgarh/",
-          "name": "4-Star Resort in Uttarakhand | About Whispering Pines by Casa De Bello, Mukteshwar",
+          "name": "About Whispering Pines Resort, Mukteshwar | Casa De Bello",
           "isPartOf": {
             "@id": "https://whisperingpinesresort.in/#website"
           },
           "about": {
             "@id": "https://whisperingpinesresort.in/#hotel"
           },
+          "mainEntity": {
+            "@id": "https://whisperingpinesresort.in/#hotel"
+          },
           "inLanguage": "en-IN",
           "description": "About Whispering Pines Resort by Casa De Bello — run by Casa De Bello. A 4-star boutique heritage mountain resort in Malla Ramgarh, Uttarakhand with 180 degree Himalayan views, private orchards and luxury alpine suite architecture."
         }
       ]
-    })} />
+    }).replace(/</g, "\\u003c")} />
   </Fragment>
 
   <div class="relative w-full text-[#0E2C21] overflow-x-hidden pb-20 md:pb-0 selection:bg-[#B0966D] selection:text-[#0E2C21]">
