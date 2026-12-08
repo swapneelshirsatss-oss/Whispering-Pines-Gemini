@@ -2932,10 +2932,10 @@ export const BLOG_POSTS: BlogPostData[] = [
         },
         {
           "@type": "Question",
-          "name": "Which pet-friendly resort is near Mukteshwar?",
+          "name": "Is there a pet-friendly resort near Mukteshwar?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Whispering Pines Resort by Casa De Bello on the Bhowali-Ramgarh-Mukteshwar Road is a 4.6-star rated (440 reviews) boutique mountain resort featuring 180-degree Nanda Devi views, 150 Mbps fiber Wi-Fi, and 100% pet-friendly orchard grounds with zero extra pet surcharge."
+            "text": "Yes. Whispering Pines Resort by Casa De Bello on the Bhowali-Ramgarh-Mukteshwar Road is fully pet-friendly, with enclosed orchard lawns where dogs can roam safely and zero extra pet surcharge."
           }
         },
         {
