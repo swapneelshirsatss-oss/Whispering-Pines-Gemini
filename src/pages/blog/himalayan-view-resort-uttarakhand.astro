@@ -8,7 +8,7 @@ import BlogRelatedGuides from '../../components/BlogRelatedGuides.astro';
 const pageTitle = "Himalayan View Resort in Mukteshwar, Uttarakhand (180° View)";
 const pageDescription = "Whispering Pines near Mukteshwar: 4-star Himalayan view resort in Malla Ramgarh with 180° Nanda Devi snow-peak views from every room, from ₹3,500 CP.";
 const canonicalUrl = "https://whisperingpinesresort.in/blog/himalayan-view-resort-uttarakhand/";
-const ogImageUrl = "https://whisperingpinesresort.in/images/Himalayan-View-Resort-in-Uttarakhand/himalayan-view-resort-uttarakhand-whispering-pines-casa-de-bello-ramgarh-2026.avif";
+const ogImageUrl = "https://whisperingpinesresort.in/images/og/himalayan-view-resort-uttarakhand-og.webp";
 const ogAltText = "Himalayan view resort Uttarakhand: 180° Nanda Devi view at Whispering Pines by Casa De Bello, Malla Ramgarh";
 
 const breadcrumbs = [
@@ -23,7 +23,7 @@ const speakableSchema = {
   "name": pageTitle,
   "speakable": {
     "@type": "SpeakableSpecification",
-    "cssSelector": [".aeo-direct-answer", "#aeo-quick-facts", "#himalayan-view-comparison"]
+    "cssSelector": [".aeo-direct-answer", "#aeo-quick-facts", "#himalayan-view-comparison", ".speakable-faq-answer"]
   }
 };
 
@@ -424,7 +424,7 @@ const faqSchema = {
                   <span>{item.name}</span>
                   <span class="shrink-0 text-[#7A6038] group-open:rotate-45 transition-transform text-xl leading-none">+</span>
                 </summary>
-                <p class="pt-3 text-sm text-[#2C3531] leading-relaxed">{item.acceptedAnswer.text}</p>
+                <p class="speakable-faq-answer pt-3 text-sm text-[#2C3531] leading-relaxed">{item.acceptedAnswer.text}</p>
               </details>
             ))}
           </div>

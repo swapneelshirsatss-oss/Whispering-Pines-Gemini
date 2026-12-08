@@ -8,7 +8,8 @@ import BlogRelatedGuides from '../../components/BlogRelatedGuides.astro';
 const pageTitle = "Does It Snow in Nainital in December? 2026 Snow Odds & Stay";
 const pageDescription = "Snow in Nainital in December is possible late month, not guaranteed. 2026 weather, fog guide, and Christmas (₹6,000) & New Year (₹16,000) stay offers.";
 const canonicalUrl = "https://whisperingpinesresort.in/blog/nainital-in-december/";
-const ogImageUrl = "https://whisperingpinesresort.in/images/Whispering-pines-balcony-view-nanital.avif";
+const heroImageUrl = "https://whisperingpinesresort.in/images/Whispering-pines-balcony-view-nanital.avif";
+const ogImageUrl = "https://whisperingpinesresort.in/images/og/nainital-in-december-og.webp";
 const ogAltText = "Winter Himalayan snow peaks view from balcony of Whispering Pines Resort near Nainital in December";
 
 const breadcrumbs = [
@@ -121,7 +122,7 @@ const waNewYearLink = generateWhatsAppLink(
   faqs={decemberFaqs}
 >
   <Fragment slot="head">
-    <link rel="preload" as="image" href={ogImageUrl} fetchpriority="high" type="image/avif" />
+    <link rel="preload" as="image" href={heroImageUrl} fetchpriority="high" type="image/avif" />
     <meta property="article:published_time" content="2026-11-04T10:00:00+05:30" />
     <meta property="article:modified_time" content="2026-12-05T12:00:00+05:30" />
     <meta property="article:author" content="Gaurav Pandey, Managing Director & Founder, Casa De Bello Pvt Ltd" />
@@ -208,7 +209,7 @@ const waNewYearLink = generateWhatsAppLink(
         {/* Feature Hero Image */}
         <div class="w-full h-64 sm:h-96 md:h-[460px] overflow-hidden border border-gray-100 bg-gray-100">
           <img
-            src={ogImageUrl}
+            src={heroImageUrl}
             alt={ogAltText}
             width="1200"
             height="675"
@@ -404,7 +405,7 @@ const waNewYearLink = generateWhatsAppLink(
           </div>
 
           <p class="text-sm text-gray-600 font-light italic">
-            *Host Tip: If your schedule has flexibility, booking the 1st or 2nd weekend of December (Dec 5–6 or Dec 12–13) provides the exact same snow peak views and bonfires with 70% fewer cars on the highway. Travelling over the 31st? Explore our verified <a href="/blog/new-year-packages-near-delhi/" class="text-[#0E2C21] font-semibold underline hover:text-[#8A6F4A]">New Year packages near Delhi</a> with MAP meals, wood-fired bonfires, live barbecue, and confirmed on-site parking.*
+            *Host Tip: If your schedule has flexibility, booking the 1st or 2nd weekend of December (Dec 5–6 or Dec 12–13) provides the exact same snow peak views and bonfires with 70% fewer cars on the highway. Travelling over Dec 24–Jan 2? Compare our <a href="/blog/christmas-new-year-mukteshwar/" class="text-[#0E2C21] font-semibold underline hover:text-[#8A6F4A]">Christmas &amp; New Year packages in Mukteshwar</a> and <a href="/blog/new-year-packages-near-delhi/" class="text-[#0E2C21] font-semibold underline hover:text-[#8A6F4A]">New Year packages near Delhi</a> with MAP meals, wood-fired bonfires, live music, and confirmed on-site parking.*
           </p>
 
           {/* Section 3: Delhi to Nainital Drive */}
@@ -697,7 +698,7 @@ const waNewYearLink = generateWhatsAppLink(
                   <span class="text-[#7A6038] text-xs font-semibold uppercase tracking-wider mt-1">Q{index + 1}</span>
                   <span>{faq.question}</span>
                 </h3>
-                <p class="text-sm text-gray-700 font-light leading-relaxed pl-7">
+                <p class="speakable-faq-answer text-sm text-gray-700 font-light leading-relaxed pl-7">
                   {faq.answer}
                 </p>
               </div>

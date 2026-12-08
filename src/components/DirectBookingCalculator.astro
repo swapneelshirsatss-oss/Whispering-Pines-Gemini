@@ -61,7 +61,12 @@ const phoneTrackArgs = JSON.stringify([
 
 <div class="bg-[#051E14] border border-[#B0966D]/40 rounded-sm p-6 sm:p-10 shadow-[0_20px_50px_rgba(0,0,0,0.7)] relative overflow-hidden">
 
-  <form id="direct-booking-calculator" class="space-y-6">
+  <form
+    id="direct-booking-calculator"
+    class="space-y-6"
+    toolname="check_availability"
+    tooldescription="Configure a direct stay at Whispering Pines Resort (Malla Ramgarh, Mukteshwar Rd, 25 Himalayan-view rooms) and open a pre-filled WhatsApp availability inquiry with up to 20% direct savings."
+  >
 
     <div class="grid grid-cols-1 gap-4">
       <div>
@@ -70,6 +75,8 @@ const phoneTrackArgs = JSON.stringify([
         </label>
         <select
           id="calc-room"
+          name="room"
+          toolparamdescription="Room category and meal plan (CP breakfast or MAP breakfast + dinner)"
           class="w-full bg-[#020B07] border border-[#FAF7F2]/20 focus:border-[#B0966D] rounded-sm py-3.5 px-4 text-sm text-[#FAF7F2] focus:outline-none transition-colors cursor-pointer"
         >
           <!-- Populated dynamically via JS -->
@@ -85,6 +92,8 @@ const phoneTrackArgs = JSON.stringify([
         <input
           type="date"
           id="calc-checkin"
+          name="checkin"
+          toolparamdescription="Check-in date, YYYY-MM-DD"
           class="w-full bg-[#020B07] border border-[#FAF7F2]/20 focus:border-[#B0966D] rounded-sm py-3.5 px-4 text-sm text-[#FAF7F2] focus:outline-none transition-colors cursor-pointer"
           required
         />
@@ -96,6 +105,8 @@ const phoneTrackArgs = JSON.stringify([
         <input
           type="date"
           id="calc-checkout"
+          name="checkout"
+          toolparamdescription="Check-out date, YYYY-MM-DD"
           class="w-full bg-[#020B07] border border-[#FAF7F2]/20 focus:border-[#B0966D] rounded-sm py-3.5 px-4 text-sm text-[#FAF7F2] focus:outline-none transition-colors cursor-pointer"
           required
         />
@@ -108,6 +119,8 @@ const phoneTrackArgs = JSON.stringify([
       </label>
       <select
         id="calc-guests"
+        name="guests"
+        toolparamdescription="Guest headcount (e.g. 2 Adults, 4 Guests)"
         class="w-full bg-[#020B07] border border-[#FAF7F2]/20 focus:border-[#B0966D] rounded-sm py-3.5 px-4 text-sm text-[#FAF7F2] focus:outline-none transition-colors cursor-pointer"
       >
         <option value="2 Adults">2 Adults</option>
@@ -307,5 +320,42 @@ Please confirm availability and share your best direct rate and photos!`;
 
     populateRooms();
     updateCalculation();
+
+    // Imperative WebMCP registration for in-browser AI agents (read-only availability link builder)
+    if (typeof navigator !== 'undefined' && 'modelContext' in navigator && navigator.modelContext && typeof navigator.modelContext.registerTool === 'function') {
+      try {
+        navigator.modelContext.registerTool({
+          name: 'get_direct_whatsapp_quote_url',
+          description: 'Build a pre-filled official WhatsApp availability link for Whispering Pines Resort by Casa De Bello (25 Himalayan-view rooms, save up to 20% direct). Does not submit a reservation.',
+          inputSchema: {
+            type: 'object',
+            properties: {
+              room: { type: 'string', description: 'Room category name' },
+              checkin: { type: 'string', description: 'Check-in date YYYY-MM-DD' },
+              checkout: { type: 'string', description: 'Check-out date YYYY-MM-DD' },
+              guests: { type: 'string', description: 'Guest count, e.g. 2 Adults' }
+            },
+            required: ['checkin', 'checkout']
+          },
+          execute: async function (args) {
+            if (roomSelect && args && args.room) roomSelect.value = args.room;
+            if (checkInInput && args && args.checkin) checkInInput.value = args.checkin;
+            if (checkOutInput && args && args.checkout) checkOutInput.value = args.checkout;
+            if (guestsSelect && args && args.guests) guestsSelect.value = args.guests;
+            updateCalculation();
+            const msg = `Hi! Checking direct availability at Whispering Pines Resort (${hotelInfo.location}) for ${roomSelect ? roomSelect.value : 'Deluxe Rooms with Himalayan View'} from ${args.checkin} to ${args.checkout} (${args.guests || '2 Adults'}).`;
+            return {
+              content: [{
+                type: 'text',
+                text: JSON.stringify({
+                  directBookingPage: 'https://whisperingpinesresort.in/book-now/',
+                  whatsappUrl: 'https://wa.me/917505029696?text=' + encodeURIComponent(msg)
+                })
+              }]
+            };
+          }
+        });
+      } catch (e) {}
+    }
   })();
 </script>

@@ -30,7 +30,7 @@ const schemaData = [
       "@id": canonicalUrl
     },
     "headline": post.title,
-    "image": [post.imageUrl.startsWith("http") ? post.imageUrl : `https://whisperingpinesresort.in${post.imageUrl}`],
+    "image": [(post.ogImage ?? post.imageUrl).startsWith("http") ? (post.ogImage ?? post.imageUrl) : `https://whisperingpinesresort.in${post.ogImage ?? post.imageUrl}`],
     "datePublished": new Date(post.date).toISOString(),
     "dateModified": new Date(post.updatedDate ?? post.date).toISOString(),
     "description": post.excerpt,
@@ -96,7 +96,7 @@ const schemaData = [
 <Layout
   title={post.seoTitle ?? `${post.title} | Whispering Pines Resort Mukteshwar`}
   description={post.seoDescription ?? post.excerpt}
-  image={post.imageUrl}
+  image={post.ogImage ?? post.imageUrl}
   canonical={canonicalUrl}
 >
   <Fragment slot="head">

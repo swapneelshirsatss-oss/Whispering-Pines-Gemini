@@ -7,7 +7,7 @@ import HostFieldNote from '../../components/HostFieldNote.astro';
 import BlogRelatedGuides from '../../components/BlogRelatedGuides.astro';
 
 const pageTitle = "Hotels in Mukteshwar: 4-Star, Budget & Family Stays (2026)";
-const pageDescription = "Which hotel in Mukteshwar suits you? Compare 4-star, budget and family stays by view, distance from Mukteshwar Dham and season. A local's 2026 guide.";
+const pageDescription = "Compare hotels in Mukteshwar by budget & area (2026): 4-star ridge stays from ₹3,500 CP, town hotels & family picks, plus parking, views & direct savings.";
 const canonicalUrl = "https://whisperingpinesresort.in/blog/hotels-in-mukteshwar/";
 const ogImageUrl = "https://whisperingpinesresort.in/images/hotels-in-mukteshwar-temple-among-pines.webp";
 const ogAltText = "Hotels in Mukteshwar: Temple Among Pines and Himalayan ridges near Whispering Pines Resort";
@@ -248,6 +248,46 @@ const mukteshwarFaqs = [
             The three price bands, and what each one actually gets you
           </h2>
 
+          <div class="overflow-x-auto my-6 rounded-sm border border-[#EAE8E3] shadow-xs">
+            <table class="w-full text-sm bg-white">
+              <caption class="sr-only">Hotels in Mukteshwar compared across four budget and category tiers</caption>
+              <thead class="bg-[#0E2C21] text-[#FAF7F2]">
+                <tr>
+                  <th scope="col" class="text-left font-semibold px-4 py-3">Nightly Tariff Band</th>
+                  <th scope="col" class="text-left font-semibold px-4 py-3">Typical Stay Format</th>
+                  <th scope="col" class="text-left font-semibold px-4 py-3">Heating, View &amp; Parking Reality</th>
+                  <th scope="col" class="text-left font-semibold px-4 py-3">Example / Where Whispering Pines Fits</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-gray-100 text-gray-700 font-light">
+                <tr>
+                  <th scope="row" class="px-4 py-3 font-semibold text-[#0E2C21] text-left">Under ₹2,500</th>
+                  <td class="px-4 py-3">Budget guesthouses, backpacker hostels, KMVN rest house</td>
+                  <td class="px-4 py-3">Clean bed and geyser hot water; heaters rarely included; last 150 to 200 m may require walking uphill</td>
+                  <td class="px-4 py-3">KMVN Tourist Rest House &amp; Mukteshwar market hostels</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="px-4 py-3 font-semibold text-[#0E2C21] text-left">₹2,500 to ₹5,500</th>
+                  <td class="px-4 py-3">Village homestays &amp; entry 4-star ridge rooms</td>
+                  <td class="px-4 py-3">Homestays run fixed meal hours; 4-star entry rooms add full restaurant menus, radiator heating and flat parking</td>
+                  <td class="px-4 py-3 font-medium text-[#0E2C21]">Whispering Pines Deluxe Rooms with Himalayan View (from ₹3,500 CP / ₹4,000 MAP ex-GST)</td>
+                </tr>
+                <tr class="bg-[#FAF9F6]">
+                  <th scope="row" class="px-4 py-3 font-semibold text-[#0E2C21] text-left">₹5,500 to ₹8,500</th>
+                  <td class="px-4 py-3">4-star boutique ridge resorts &amp; garden cottages</td>
+                  <td class="px-4 py-3">Heated cedar-lined interiors, 180 degree snow-peak balconies, 24/7 reception, dual DG backup and gated parking</td>
+                  <td class="px-4 py-3 font-medium text-[#0E2C21]">Whispering Pines Premium (₹5,500 CP) &amp; Cottage Room With Himalayan View (₹7,500 CP)</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="px-4 py-3 font-semibold text-[#0E2C21] text-left">₹8,500 to ₹12,000+</th>
+                  <td class="px-4 py-3">4-bed family suites &amp; private orchard residences</td>
+                  <td class="px-4 py-3">Twin king beds sleeping 4 in one heated room without rollaways, private valley balcony and orchard lawn access</td>
+                  <td class="px-4 py-3 font-medium text-[#0E2C21]">Whispering Pines Family Twin-Bed Room With Himalayan View (₹10,000 CP / ₹12,000 MAP)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
           <h3 class="text-xl font-bold text-[#0E2C21] pt-2">
             Under ₹2,500 a night: guesthouses, hostels and the KMVN
           </h3>
@@ -377,7 +417,7 @@ const mukteshwarFaqs = [
             </li>
             <li class="flex items-start gap-2">
               <span class="text-[#7A6038] font-bold shrink-0">December to February:</span>
-              <span>Cold, quiet and the reason many people come. Snow is possible but never guaranteed. Rooms over Christmas and New Year go first, and our <a href="/blog/new-year-packages-near-delhi/" class="text-[#7A6038] underline font-semibold">festive rates and dates</a> are published separately.</span>
+              <span>Cold, quiet and the reason many people come. Snow is possible but never guaranteed. Rooms over Christmas and New Year go first; see our <a href="/blog/christmas-new-year-mukteshwar/" class="text-[#7A6038] underline font-semibold">Christmas and New Year in Mukteshwar stay guide</a> and <a href="/blog/new-year-packages-near-delhi/" class="text-[#7A6038] underline font-semibold">festive package rates from Delhi</a>.</span>
             </li>
             <li class="flex items-start gap-2">
               <span class="text-[#7A6038] font-bold shrink-0">March:</span>
@@ -397,7 +437,7 @@ const mukteshwarFaqs = [
 
           <p>
             <span class="font-bold text-[#0E2C21]">Couples.</span> You want the view from the bed and
-            no group booking in the next room. Ask whether the property hosts weddings, and whether
+            no group booking in the next room. Ask whether the property hosts <a href="/destination-wedding-uttarakhand/" class="text-[#7A6038] underline font-semibold">intimate mountain destination weddings</a>, and whether
             your dates are clear of one.
           </p>
 
@@ -442,12 +482,12 @@ const mukteshwarFaqs = [
           </h2>
 
           <p>
-            Whispering Pines Resort by Casa De Bello sits at Malla Ramgarh on the
+            <a href="/" class="text-[#0E2C21] underline font-semibold">Whispering Pines Resort by Casa De Bello</a> sits at Malla Ramgarh on the
             Bhowali-Ramgarh-Mukteshwar Road, at 1,780 m, run by Casa De Bello.
             We are 25 km
             from Mukteshwar Dham and 22 km from <a href="/blog/resort-stay-near-kainchi-dham/" class="text-[#7A6038] underline font-semibold">Kainchi
             Dham</a>, both about 45 minutes, which means you drive to the sights and come back to an
-            open view rather than sleeping in the middle of the traffic. If you're choosing between
+            open view rather than sleeping in the middle of the traffic. You can inspect all four <a href="/suites-cottages-ramgarh-resort/" class="text-[#7A6038] underline font-semibold">Himalayan-view rooms in Mukteshwar near Nainital</a> and our <a href="/resort-amenities-mukteshwar/" class="text-[#7A6038] underline font-semibold">orchard and Nanda Devi lawn amenities</a> before booking. If you're choosing between
             areas rather than hotels, see the <a href="/blog/best-resort-to-stay-near-mukteshwar/" class="text-[#7A6038] underline font-semibold">best
             resorts in Mukteshwar by area</a>.
           </p>
