@@ -1,0 +1,38 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0",
+  "protocolVersion": "2025-06-18",
+  "serverInfo": {
+    "name": "whispering-pines-resort",
+    "title": "Whispering Pines Resort by Casa De Bello",
+    "version": "1.0.0"
+  },
+  "description": "Read-only facts, room categories, dynamic tariffs, cancellation policies and official direct booking links for Whispering Pines Resort by Casa De Bello (Malla Ramgarh, Mukteshwar Road, Uttarakhand).",
+  "documentationUrl": "https://whisperingpinesresort.in/llms.txt",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://whisperingpinesresort.in/mcp/"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "authentication": {
+    "required": false
+  },
+  "tools": [
+    {
+      "name": "get_hotel_info",
+      "description": "Address, phones, Google Maps CID, rating, 25 rooms across 4 Himalayan-view categories, amenities and nearby distances (Mukteshwar 25 km, Kainchi Dham 22 km, Nainital 26 km)."
+    },
+    {
+      "name": "get_tariff_and_policies",
+      "description": "Indicative CP/MAP room tariffs (INR ex-GST), approved Christmas and New Year packages, extra guest charges, up to 20% direct savings, check-in/out times and cancellation rules."
+    },
+    {
+      "name": "get_booking_link",
+      "description": "Official direct booking page and pre-filled WhatsApp availability link for given check-in/check-out dates and guest counts. Does not submit a booking."
+    }
+  ]
+}

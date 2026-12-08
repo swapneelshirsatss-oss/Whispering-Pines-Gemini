@@ -8,6 +8,9 @@ ErrorDocument 404 /404.html
 # llms.txt / llms-full.txt are Markdown; agents check the Content-Type
 <FilesMatch "^llms(-full)?\.txt$">
   ForceType "text/markdown; charset=utf-8"
+  <IfModule mod_headers.c>
+    Header append Vary Accept
+  </IfModule>
 </FilesMatch>
 
 <IfModule mod_rewrite.c>
@@ -22,6 +25,10 @@ ErrorDocument 404 /404.html
   RewriteCond %{HTTPS} off [OR]
   RewriteCond %{HTTP_HOST} ^www\. [NC]
   RewriteRule ^(.*)$ https://whisperingpinesresort.in/$1 [R=301,L]
+
+  # 2B. Agent Markdown Negotiation: return llms.txt on homepage when Accept prefers text/markdown
+  RewriteCond %{HTTP:Accept} text/markdown [NC]
+  RewriteRule ^$ llms.txt [L]
 
   # 3. Redirect legacy URLs to canonical routes (GSC 404 & Crawl Fixes)
   RewriteRule ^stay-near-mukteshwar-kainchi-dham/?$ https://whisperingpinesresort.in/blog/best-resort-to-stay-near-mukteshwar/ [R=301,L]
@@ -97,7 +104,8 @@ ErrorDocument 404 /404.html
   Header set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload" env=HTTPS
   Header set Cross-Origin-Opener-Policy "same-origin-allow-popups"
   Header set Cross-Origin-Resource-Policy "same-site"
-  Header set Link '</llms.txt>; rel="alternate"; type="text/markdown"'
+  Header set Link '</llms.txt>; rel="alternate"; type="text/markdown", </.well-known/mcp/server-card.json>; rel="service-desc"; type="application/json"'
+  Header append Vary "Accept"
   Header set Content-Security-Policy "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.googletagmanager.com https://*.googletagmanager.com https://tagmanager.google.com https://tagassistant.google.com https://*.tagassistant.google.com https://*.google-analytics.com https://*.analytics.google.com https://www.google.com https://*.google.com https://www.googleadservices.com https://*.googleadservices.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://pagead2.googlesyndication.com https://www.gstatic.com https://*.gstatic.com https://news.google.com https://static.cloudflareinsights.com; script-src-elem 'self' 'unsafe-inline' https://www.googletagmanager.com https://*.googletagmanager.com https://tagmanager.google.com https://tagassistant.google.com https://*.tagassistant.google.com https://*.google-analytics.com https://*.analytics.google.com https://www.google.com https://*.google.com https://www.googleadservices.com https://*.googleadservices.com https://googleads.g.doubleclick.net https://*.doubleclick.net https://pagead2.googlesyndication.com https://www.gstatic.com https://*.gstatic.com https://news.google.com https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://tagmanager.google.com https://tagassistant.google.com https://*.tagassistant.google.com https://www.googletagmanager.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https: blob:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://*.googletagmanager.com https://tagmanager.google.com https://tagassistant.google.com https://*.tagassistant.google.com https://www.google.com https://*.google.com https://www.google.co.in https://*.google.co.in https://www.googleadservices.com https://*.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://*.doubleclick.net https://stats.g.doubleclick.net https://pagead2.googlesyndication.com https://adservice.google.com https://www.gstatic.com https://*.gstatic.com https://api.indexnow.org https://news.google.com; frame-src 'self' https://www.google.com https://*.google.com https://maps.google.com https://www.googletagmanager.com https://*.googletagmanager.com https://tagmanager.google.com https://tagassistant.google.com https://*.tagassistant.google.com https://googleads.g.doubleclick.net https://td.doubleclick.net https://*.doubleclick.net https://www.googleadservices.com https://*.googleadservices.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self' https:; upgrade-insecure-requests;"
 
   # Revalidate HTML and XML files immediately to prevent stale CSP or cached versions

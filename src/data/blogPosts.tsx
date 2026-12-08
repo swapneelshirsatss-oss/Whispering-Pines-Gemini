@@ -15,6 +15,8 @@ export type BlogPostData = {
   readTime: string;
   category?: string;
   imageUrl: string;
+  /** Optional 1200x630 WebP/JPG social share image override for WhatsApp & Meta crawlers when imageUrl is .avif. */
+  ogImage?: string;
   imageAlt?: string;
   customUrl?: string;
   content?: React.ReactNode;
@@ -24,14 +26,30 @@ export type BlogPostData = {
 
 export const BLOG_POSTS: BlogPostData[] = [
   {
+    id: 21,
+    slug: "christmas-new-year-mukteshwar",
+    customUrl: "/blog/christmas-new-year-mukteshwar/",
+    title: "Christmas & New Year in Mukteshwar 2026-27: Stay, Weather & Festive Offers",
+    seoTitle: "Christmas & New Year in Mukteshwar 2026: Stay & Offers",
+    seoDescription: "Celebrate Christmas (₹6,000/room/night) & New Year 2027 (₹16,000 for 2, 2 nights) near Mukteshwar: 180° Nanda Devi views, bonfire, live music & parking.",
+    excerpt: "Planning Christmas or New Year 2027 in Mukteshwar? Compare approved festive rates (Christmas ₹6,000/room/night; New Year ₹16,000 for 2 guests, 2 nights), December weather, bonfire evenings, and gated parking 26 km outside Nainital holiday traffic bans.",
+    date: "December 8, 2026",
+    updatedDate: "December 8, 2026",
+    readTime: "10 min read",
+    category: "Winter & Festivals",
+    imageUrl: "/images/2027-new-year-in-the-himalayan-foothills.webp",
+    ogImage: "/images/2027-new-year-in-the-himalayan-foothills.webp",
+    imageAlt: "Christmas and New Year 2027 celebration stay with 180-degree Himalayan views at Whispering Pines Resort near Mukteshwar"
+  },
+  {
     id: 20,
     slug: "best-hotels-for-couples-in-mukteshwar",
     title: "5 Best Hotels for Couples in Mukteshwar & Nearby",
-    seoTitle: "5 Best Hotels for Couples in Mukteshwar & Nearby",
+    seoTitle: "5 Best Hotels for Couples in Mukteshwar & Nearby (2026)",
     seoDescription: "Compare 5 romantic hotels for couples in Mukteshwar, Dhanachuli & Malla Ramgarh: snow-peak rooms from ₹3,500, cottage sit-outs, bonfires & direct rates.",
     excerpt: "Best hotels for couples in Mukteshwar compared: 5 stays in town, Dhanachuli and Malla Ramgarh, with rooms, dining, policies and what to check before booking.",
     date: "November 21, 2026",
-    updatedDate: "December 5, 2026",
+    updatedDate: "December 8, 2026",
     readTime: "9 min read",
     category: "Mukteshwar",
     imageUrl: "/images/best-hotels-for-couples-in-mukteshwar.webp",
@@ -95,7 +113,7 @@ export const BLOG_POSTS: BlogPostData[] = [
         <div className="bg-[#FAF9F6] p-6 rounded-sm border-l-4 border-[#8A6F4A] shadow-sm space-y-2">
           <div className="text-xs font-bold text-[#7A6038] uppercase tracking-widest">Quick answer</div>
           <p className="aeo-direct-answer text-base text-gray-800 leading-relaxed font-normal">
-            Five options suit different couples. Whispering Pines in Malla Ramgarh offers an orchard setting and a skylight suite. Digantaa in Dhanachuli has a spa and a couples package. Ojaswi on Sheetla Road has jacuzzi rooms. Te Aroha by Shervani in Dhanachuli is smaller and quieter. KMVN&apos;s rest house in town is the budget choice.
+            Five options suit different couples. Whispering Pines in Malla Ramgarh offers an orchard setting with Himalayan-view Premium and Cottage rooms. Digantaa in Dhanachuli has a spa and a couples package. Ojaswi on Sheetla Road has jacuzzi rooms. Te Aroha by Shervani in Dhanachuli is smaller and quieter. KMVN&apos;s rest house in town is the budget choice.
           </p>
         </div>
 
@@ -224,7 +242,13 @@ export const BLOG_POSTS: BlogPostData[] = [
           <a href="/book-now/" className="text-[#0E2C21] font-semibold underline hover:text-[#7A6038]">
             direct booking page
           </a>{" "}
-          (direct offers of up to 20% off). For Christmas, 24 to 30 December 2026, the resort offers ₹6,000 per room per night with breakfast, dinner and a bonfire, plus taxes.
+          (direct offers of up to 20% off). For Christmas, 24 to 30 December 2026, the resort offers ₹6,000 per room per night with breakfast, dinner and a bonfire, plus taxes (see our{" "}
+          <a href="/blog/christmas-new-year-mukteshwar/" className="text-[#0E2C21] font-semibold underline hover:text-[#7A6038]">
+            Christmas &amp; New Year in Mukteshwar festive guide
+          </a>). Couples scouting a private mountain ceremony for 50 to 100 guests can also explore our{" "}
+          <a href="/destination-wedding-uttarakhand/" className="text-[#0E2C21] font-semibold underline hover:text-[#7A6038]">
+            destination wedding resort in Uttarakhand
+          </a>.
         </p>
         <p>
           <strong>Before you book:</strong> if you want sunrise at Chauli Ki Jali or several temple visits, plan for the drive each way. Confirm the exact bed configuration and meal inclusions when booking.
@@ -377,7 +401,7 @@ export const BLOG_POSTS: BlogPostData[] = [
           <a href="/book-now/" className="text-[#0E2C21] font-semibold underline hover:text-[#7A6038]">
             check availability and current rates on our booking page
           </a>. You can also WhatsApp us on{" "}
-          <a href="https://wa.me/917505029696?text=Hi%20Whispering%20Pines%20Resort%21%20We%20are%20planning%20a%20couples%20stay%20near%20Mukteshwar%20and%20would%20like%20to%20check%20Deluxe%20Skylight%20Suite%20availability." target="_blank" rel="noopener noreferrer" className="text-[#0E2C21] font-semibold underline hover:text-[#7A6038]">
+          <a href="https://wa.me/917505029696?text=Hi%20Whispering%20Pines%20Resort%21%20We%20are%20planning%20a%20couples%20stay%20near%20Mukteshwar%20and%20would%20like%20to%20check%20Premium%20or%20Cottage%20Room%20With%20Himalayan%20View%20availability." target="_blank" rel="noopener noreferrer" className="text-[#0E2C21] font-semibold underline hover:text-[#7A6038]">
             +91 75050 29696
           </a>.
         </p>
@@ -388,31 +412,31 @@ export const BLOG_POSTS: BlogPostData[] = [
         <div className="space-y-4">
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3] shadow-xs space-y-1.5">
             <h3 className="text-base font-bold text-[#0E2C21]">Which are the best hotels for couples in Mukteshwar?</h3>
-            <p className="text-sm text-gray-700 font-light leading-relaxed">
-              Five options suit different couples. Whispering Pines in Malla Ramgarh offers an orchard setting and a skylight suite. Digantaa in Dhanachuli has a spa and a couples package. Ojaswi on Sheetla Road has jacuzzi rooms. Te Aroha by Shervani in Dhanachuli is smaller and quieter. KMVN&apos;s rest house in town is the budget choice.
+            <p className="speakable-faq-answer text-sm text-gray-700 font-light leading-relaxed">
+              Five options suit different couples. Whispering Pines in Malla Ramgarh offers an orchard setting with Himalayan-view Premium and Cottage rooms. Digantaa in Dhanachuli has a spa and a couples package. Ojaswi on Sheetla Road has jacuzzi rooms. Te Aroha by Shervani in Dhanachuli is smaller and quieter. KMVN&apos;s rest house in town is the budget choice.
             </p>
           </div>
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3] shadow-xs space-y-1.5">
             <h3 className="text-base font-bold text-[#0E2C21]">How do I choose a honeymoon hotel in Mukteshwar?</h3>
-            <p className="text-sm text-gray-700 font-light leading-relaxed">
+            <p className="speakable-faq-answer text-sm text-gray-700 font-light leading-relaxed">
               Start with the exact room category and view, then check heating, meal plans and the cancellation terms. Decide whether you want to stay in Mukteshwar town near the temple or in a quieter village such as Dhanachuli or Malla Ramgarh. Confirm any romantic extras, with their prices, in writing.
             </p>
           </div>
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3] shadow-xs space-y-1.5">
             <h3 className="text-base font-bold text-[#0E2C21]">How much does a couples&apos; stay in Mukteshwar cost?</h3>
-            <p className="text-sm text-gray-700 font-light leading-relaxed">
+            <p className="speakable-faq-answer text-sm text-gray-700 font-light leading-relaxed">
               It depends on the hotel, the room and the dates, so check current rates. As examples, Digantaa lists its Elite cottage from ₹18,500 a night including taxes and breakfast for two (no dates given). Whispering Pines offers ₹6,000 per room per night with breakfast, dinner and a bonfire from 24 to 30 December 2026, plus taxes.
             </p>
           </div>
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3] shadow-xs space-y-1.5">
             <h3 className="text-base font-bold text-[#0E2C21]">Is Whispering Pines in Mukteshwar or Ramgarh?</h3>
-            <p className="text-sm text-gray-700 font-light leading-relaxed">
+            <p className="speakable-faq-answer text-sm text-gray-700 font-light leading-relaxed">
               Whispering Pines is in Malla Ramgarh, on the Bhowali-Ramgarh-Mukteshwar Road in Nainital district (pincode 263137). It is not in Mukteshwar town. The resort lists Mukteshwar Dham at about 25 km, or 45 to 50 minutes by road.
             </p>
           </div>
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3] shadow-xs space-y-1.5">
             <h3 className="text-base font-bold text-[#0E2C21]">What should couples confirm before booking?</h3>
-            <p className="text-sm text-gray-700 font-light leading-relaxed">
+            <p className="speakable-faq-answer text-sm text-gray-700 font-light leading-relaxed">
               Confirm the room category and its view, the bed type, the heating, what the meal plan includes, the cancellation and advance-payment terms, and the ID each guest must carry. Ask about any couples policy directly, and get the price of extras such as dinners or decoration in writing.
             </p>
           </div>
@@ -441,10 +465,10 @@ export const BLOG_POSTS: BlogPostData[] = [
     customUrl: "/blog/hotels-in-mukteshwar/",
     title: "Hotels in Mukteshwar: How to Pick the Right Stay by Budget, View and Distance",
     seoTitle: "Hotels in Mukteshwar: 4-Star, Budget & Family Stays (2026)",
-    seoDescription: "Which hotel in Mukteshwar suits you? Compare 4-star, budget and family stays by view, distance from Mukteshwar Dham and season. A local's 2026 guide.",
+    seoDescription: "Compare hotels in Mukteshwar by budget & area (2026): 4-star ridge stays from ₹3,500 CP, town hotels & family picks, plus parking, views & direct savings.",
     excerpt: "Comparing hotels in Mukteshwar? The area you pick matters more than the star rating. Budget guesthouses near the market, mid-range cottages in Dhanachuli and Satkhol, and 4-star resorts on the Bhowali-Ramgarh-Mukteshwar Road, with what to check before you pay.",
     date: "November 17, 2026",
-    updatedDate: "November 17, 2026",
+    updatedDate: "December 8, 2026",
     readTime: "11 min read",
     category: "Mukteshwar",
     imageUrl: "/images/hotels-in-mukteshwar-temple-among-pines.webp",
@@ -455,11 +479,11 @@ export const BLOG_POSTS: BlogPostData[] = [
     slug: "places-for-corporate-team-outing-near-delhi",
     customUrl: "/blog/places-for-corporate-team-outing-near-delhi/",
     title: "Places for Corporate Team Outing Near Delhi (2026-27 Guide): Sorted by How Many Days You Have",
-    seoTitle: "Places for Corporate Team Outing Near Delhi (2026-27 Guide)",
+    seoTitle: "Places for Corporate Team Outing Near Delhi (20-80 Pax)",
     seoDescription: "Shortlisting places for a corporate team outing near Delhi? Venues sorted by 1 day, 1 night & 2 nights offsites, budgets, MICE setup & team activities.",
     excerpt: "Count the days your team can be away before picking a venue. Discover the best corporate team outing places near Delhi sorted by single-day NCR spots, 1-night getaways (Neemrana, Rishikesh, Corbett), and private 2-night Kumaon hill offsites at Whispering Pines.",
     date: "November 6, 2026",
-    updatedDate: "November 6, 2026",
+    updatedDate: "December 8, 2026",
     readTime: "14 min read",
     category: "Weddings & Offsites",
     imageUrl: "/images/corporate-offsite-hall-whispering-pines.webp",
@@ -478,6 +502,7 @@ export const BLOG_POSTS: BlogPostData[] = [
     readTime: "13 min read",
     category: "Nainital",
     imageUrl: "/images/Things-to-do-near-nainital.avif",
+    ogImage: "/images/og/nainital-itinerary-og.webp",
     imageAlt: "Nainital 3-Day Itinerary: Naini Lake, Kainchi Dham Ashram and Mukteshwar scenic drive from Ramgarh"
   },
   {
@@ -493,6 +518,7 @@ export const BLOG_POSTS: BlogPostData[] = [
     readTime: "12 min read",
     category: "Winter & Festivals",
     imageUrl: "/images/View-from-resort-mukteshwar.avif",
+    ogImage: "/images/og/nainital-in-december-og.webp",
     imageAlt: "Winter Himalayan snow peaks view from balcony of Whispering Pines Resort near Nainital in December"
   },
   {
@@ -507,6 +533,7 @@ export const BLOG_POSTS: BlogPostData[] = [
     readTime: "12 min read",
     category: "Weddings & Offsites",
     imageUrl: "/images/destination-wedding/destination-weddings-uttarkahnd.avif",
+    ogImage: "/images/og/destination-wedding-uttarakhand-og.webp",
     imageAlt: "Wedding mandap on the Nanda Devi view lawn at Whispering Pines Resort, Ramgarh, Uttarakhand",
     extraSchemas: [
       {
@@ -1048,23 +1075,23 @@ export const BLOG_POSTS: BlogPostData[] = [
         <div className="space-y-4">
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
             <h3 className="font-bold text-[#0E2C21] text-base mb-1">How much does a destination wedding in Uttarakhand cost for 100 guests?</h3>
-            <p className="text-sm text-gray-600 font-light">For 100 guests over two nights at a mid-range resort, plan for roughly ₹9 lakh to ₹15 lakh. Published budgets put 75 guests at ₹7 lakh to ₹11 lakh, and each extra guest adds about ₹8,000 to ₹15,000 for a room share, meals and transport. A peak weekend or premium décor takes it higher.</p>
+            <p className="speakable-faq-answer text-sm text-gray-600 font-light">For 100 guests over two nights at a mid-range resort, plan for roughly ₹9 lakh to ₹15 lakh. Published budgets put 75 guests at ₹7 lakh to ₹11 lakh, and each extra guest adds about ₹8,000 to ₹15,000 for a room share, meals and transport. A peak weekend or premium décor takes it higher.</p>
           </div>
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
             <h3 className="font-bold text-[#0E2C21] text-base mb-1">Is 10 lakhs enough for a destination wedding in Uttarakhand?</h3>
-            <p className="text-sm text-gray-600 font-light">It can be, for about 60 to 75 guests over two nights. You would need a shoulder month like March or October, a weekday, a standard buffet and local vendors. A November weekend, premium live counters or a photographer flown in from Delhi usually pushes the total past ₹10 lakh.</p>
+            <p className="speakable-faq-answer text-sm text-gray-600 font-light">It can be, for about 60 to 75 guests over two nights. You would need a shoulder month like March or October, a weekday, a standard buffet and local vendors. A November weekend, premium live counters or a photographer flown in from Delhi usually pushes the total past ₹10 lakh.</p>
           </div>
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
             <h3 className="font-bold text-[#0E2C21] text-base mb-1">Which is the cheapest place for a destination wedding in Uttarakhand?</h3>
-            <p className="text-sm text-gray-600 font-light">Lansdowne is usually the cheapest, with resort rooms around 30 to 40 percent below similar Jim Corbett properties. Rishikesh works well for smaller groups of 40 to 60. Ramgarh and Mukteshwar suit families who want one resort for the whole wedding, which saves on shuttles between hotels.</p>
+            <p className="speakable-faq-answer text-sm text-gray-600 font-light">Lansdowne is usually the cheapest, with resort rooms around 30 to 40 percent below similar Jim Corbett properties. Rishikesh works well for smaller groups of 40 to 60. Ramgarh and Mukteshwar suit families who want one resort for the whole wedding, which saves on shuttles between hotels.</p>
           </div>
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
             <h3 className="font-bold text-[#0E2C21] text-base mb-1">What is the best month for a destination wedding in Uttarakhand?</h3>
-            <p className="text-sm text-gray-600 font-light">March, April, October and early November give clear skies and comfortable days, and March and October are 15 to 25 percent cheaper than the November and February peak. Skip July and August, when monsoon rain can close hill roads, and plan heaters for evening functions from December to February.</p>
+            <p className="speakable-faq-answer text-sm text-gray-600 font-light">March, April, October and early November give clear skies and comfortable days, and March and October are 15 to 25 percent cheaper than the November and February peak. Skip July and August, when monsoon rain can close hill roads, and plan heaters for evening functions from December to February.</p>
           </div>
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
             <h3 className="font-bold text-[#0E2C21] text-base mb-1">How many guests can Whispering Pines host for a wedding?</h3>
-            <p className="text-sm text-gray-600 font-light">Whispering Pines sleeps up to 70 guests across 25 rooms and a 3-bedroom villa, and the Nanda Devi-facing lawn holds up to 100 for the ceremony and reception. The whole property is reserved for your wedding, and you can use our partner vendors or bring your own.</p>
+            <p className="speakable-faq-answer text-sm text-gray-600 font-light">Whispering Pines sleeps up to 70 guests across 25 rooms and a 3-bedroom villa, and the Nanda Devi-facing lawn holds up to 100 for the ceremony and reception. The whole property is reserved for your wedding, and you can use our partner vendors or bring your own.</p>
           </div>
         </div>
 
@@ -1129,7 +1156,8 @@ export const BLOG_POSTS: BlogPostData[] = [
     updatedDate: "December 5, 2026",
     readTime: "14 min read",
     category: "Mukteshwar",
-    imageUrl: "/images/Himalayan-View-Resort-in-Uttarakhand/himalayan-view-resort-uttarakhand-whispering-pines-casa-de-bello-ramgarh-2026.avif"
+    imageUrl: "/images/Himalayan-View-Resort-in-Uttarakhand/himalayan-view-resort-uttarakhand-whispering-pines-casa-de-bello-ramgarh-2026.avif",
+    ogImage: "/images/og/himalayan-view-resort-uttarakhand-og.webp"
   },
   {
     id: 2,
@@ -1461,25 +1489,35 @@ export const BLOG_POSTS: BlogPostData[] = [
   {
     id: 3,
     slug: "winter-in-the-himalayas",
-    title: "Winter in the Himalayas: What to Expect",
-    seoTitle: "Winter in the Himalayas: What to Expect | Whispering Pines",
-    seoDescription: "Plan your winter trip to Mukteshwar and Ramgarh: 180° snow peak views of Nanda Devi, heated rooms, wood-fired bonfires, and up to 20% direct savings.",
-    excerpt: "From crisp snowy mornings to cozy bonfires, here's everything you need to know about visiting during the winter months.",
+    title: "Winter in the Kumaon Himalayas: Mukteshwar & Ramgarh Weather, Views and Packing Guide",
+    seoTitle: "Winter in Kumaon Himalayas: Mukteshwar Weather & Packing",
+    seoDescription: "Plan your winter trip to Mukteshwar & Malla Ramgarh: Nov-Feb temperatures, snow odds, Nanda Devi visibility, fog drive timing, heated rooms & packing list.",
+    excerpt: "Planning a winter break in Mukteshwar and Malla Ramgarh? Month-by-month Kumaon temperatures from November to February, snow odds, morning fog driving rules from Delhi, heated rooms from ₹3,500 CP, and a practical 3-layer packing list.",
     date: "January 10, 2026",
-    updatedDate: "December 5, 2026",
-    readTime: "6 min read",
+    updatedDate: "December 8, 2026",
+    readTime: "9 min read",
     category: "Winter & Festivals",
     imageUrl: "/images/What-Makes-Our-resort-Villas-Different-From-Regular-Homestays-Near-Mukteshwar-uttarkhand.avif",
+    ogImage: "/images/og/winter-in-kumaon-himalayas-og.webp",
+    imageAlt: "Winter morning sunlight over Malla Ramgarh ridge and Whispering Pines Resort near Mukteshwar, Uttarakhand",
     faqSchema: {
       "@context": "https://schema.org",
       "@type": "FAQPage",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Why is winter the best time for Himalayan snow peak views in Ramgarh & Mukteshwar?",
+          "name": "Why is winter the best time for Himalayan snow peak views in Ramgarh and Mukteshwar?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Between October and February, crisp high-altitude air eliminates haze along the Malla Ramgarh ridge (1,780m), delivering crystal-clear 180° views of Nanda Devi (7,816m), Trishul, and Panchachuli from every room and balcony at Whispering Pines Resort."
+            "text": "Between November and February, cold dry air removes valley haze along the Malla Ramgarh ridge (1,780 m), giving sharp 180-degree sightlines of Nanda Devi (7,816 m), Trishul, and Panchachuli from every room and balcony at Whispering Pines Resort."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it snow in Mukteshwar and Malla Ramgarh during winter?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Snowfall is most likely from late December through early February during active Western Disturbances, especially above 2,000 m around Mukteshwar Dham (25 km away), and occasionally settles on Malla Ramgarh (1,780 m). Snow is never guaranteed on fixed dates, while clear snow-peak views occur on most dry winter mornings."
           }
         },
         {
@@ -1487,64 +1525,216 @@ export const BLOG_POSTS: BlogPostData[] = [
           "name": "Are rooms heated during winter at Whispering Pines Resort?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. All 25 premium rooms feature radiator heating or energy-efficient geo-heaters and heavy winter duvets, while the 3-BHK Private Alpine Villa includes a wood-fired stone fireplace and nightly outdoor lawn bonfires."
+            "text": "Yes. All 25 rooms across our four Himalayan-view categories feature radiator heating or room heaters, winter duvets, and 24/7 hot water backed by dual silent generators, alongside nightly outdoor wood-fired bonfires on the Nanda Devi lawn."
           }
         },
         {
           "@type": "Question",
-          "name": "How can I book a winter stay at Whispering Pines at the lowest tariff?",
+          "name": "What time should we leave Delhi NCR for a winter drive to Mukteshwar or Ramgarh?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Book directly via WhatsApp at +91-7505029696 or our official booking engine to save up to 20% compared to OTA portals and receive complimentary arrival fireplace setup in the Private Villa."
+            "text": "Leave Delhi NCR between 6:30 AM and 7:00 AM rather than 4:00 AM in December and January so dense plains fog on NH 9 clears as you pass Hapur and Gajraula, putting you past Kathgodam (43 km below the resort) well before the 5:15 PM hill sunset."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do winter rooms cost at Whispering Pines Resort?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Indicative direct tariffs (ex-GST) start from ₹3,500 CP / ₹4,000 MAP for Deluxe Rooms with Himalayan View up to ₹10,000 CP / ₹12,000 MAP for Family Twin-Bed Rooms (sleeps 4), with up to 20% off direct on WhatsApp (+91 75050 29696). Approved festive rates run ₹6,000/room/night for Christmas (24-30 Dec) and ₹16,000 for 2 guests, 2 nights over New Year (31 Dec-2 Jan)."
           }
         }
       ]
     },
     content: (
-      <div className="space-y-6 text-[#2C3531]">
-        <p className="aeo-direct-answer text-lg text-gray-700 leading-relaxed font-light">
-          Winter in the Kumaon Himalayas is a magical season. Between November and February, the air in Malla Ramgarh becomes crystal clear, offering the sharpest 180° views of the snow-capped Nanda Devi, Trishul, and Panchachuli peaks.
+      <div className="space-y-8 text-[#2C3531]">
+        <div className="aeo-direct-answer bg-[#FAF9F6] p-6 border-l-2 border-[#0E2C21] space-y-2">
+          <div className="text-xs font-bold text-[#7A6038] uppercase tracking-widest">Quick Answer: Winter in Mukteshwar &amp; Malla Ramgarh</div>
+          <p className="text-base text-[#2C3531] leading-relaxed">
+            <strong>Winter in the Kumaon Himalayas (November to February)</strong> brings crisp sunny afternoons (<strong>12°C to 16°C</strong>), cold clear nights (<strong>2°C to 6°C</strong>), and the sharpest <strong>180° views of Nanda Devi and Trishul</strong> of the entire year. Snowfall is possible between late December and February during Western Disturbances. At <strong>Whispering Pines Resort in Malla Ramgarh (1,780 m)</strong>, all 25 heated rooms face the snow line, starting from <strong>₹3,500/night CP</strong> (ex-GST, up to 20% off direct).
+          </p>
+        </div>
+
+        <p className="text-base sm:text-lg text-gray-700 leading-relaxed font-light">
+          Most people think of Kumaon as a May and June escape from the plains heat, yet anyone who lives on the Bhowali-Ramgarh-Mukteshwar Road will tell you winter is when the mountains actually show themselves. Once the post-monsoon air settles in November, summer valley haze disappears and the entire western snow wall stands clear from 6:15 AM sunrise until dusk.
         </p>
 
-        <h2 className="text-2xl font-bold text-[#0E2C21] mt-8 mb-4">Why Winter is the Best Season for Himalayan Peak Views</h2>
-        <p className="text-gray-600 leading-relaxed font-light">
-          Unlike summer months when haze can obstruct distant horizons, winter atmospheric clarity provides vivid, high-contrast views of the Great Himalayan Range from sunrise to sunset.
+        <p className="text-base text-gray-700 leading-relaxed font-light">
+          A good winter trip at 1,780 metres comes down to planning around three real mountain factors: daytime sun versus rapid post-5:00 PM temperature drops, timing highway fog out of Delhi NCR, and picking a property with dependable room heating and generator backup. This guide covers each one from our front desk notes at <a href="/" className="text-[#0E2C21] font-semibold underline">Whispering Pines Resort by Casa De Bello</a>.
         </p>
-        <ul className="list-disc pl-6 text-gray-600 space-y-2 font-light">
-          <li><strong>Golden Sunrise & Alpenglow:</strong> Watch the first rays of sunlight illuminate Nanda Devi in hues of gold and orange right from your room balcony.</li>
-          <li><strong>Warm Fireplace Evenings:</strong> Settle in after sunset with hot Kumaoni ginger tea and wood-fired warmth on the Malla Ramgarh ridge.</li>
-          <li><strong>Crisp Pine Canopy Walks:</strong> Enjoy quiet winter walks through pine forests without summer crowd traffic.</li>
-        </ul>
 
-        <h2 className="text-2xl font-bold text-[#0E2C21] mt-8 mb-4">Winter Comfort & Warmth at Whispering Pines</h2>
-        <p className="text-gray-600 leading-relaxed font-light">
-          At Whispering Pines Resort by Casa De Bello, every winter stay is built for real mountain warmth:
+        <h2 className="text-2xl font-bold text-[#0E2C21] pt-4 border-t border-[#EAE8E3]">
+          Month-by-Month Kumaon Winter Weather, Snow Odds &amp; Visibility
+        </h2>
+        <p className="text-gray-700 leading-relaxed font-light">
+          Winter along the Malla Ramgarh (1,780 m) and Mukteshwar Dham (2,286 m) ridge shifts noticeably between early November and late February. Use this breakdown to match your dates to what you want to see:
         </p>
-        <ul className="list-disc pl-6 text-gray-600 space-y-2 font-light">
-          <li><strong>Heating Infrastructure:</strong> Geo-heaters, radiators, and heavy winter duvets in all 25 Himalayan-view rooms.</li>
-          <li><strong>Four Himalayan-View Room Categories:</strong> Deluxe, Premium, Cottage, and Family Twin-Bed rooms starting from ₹3,500/night CP (ex-GST), plus a private 3-bedroom residence for larger groups.</li>
-          <li><strong>Nightly Bonfire & BBQ:</strong> Outdoor lawn bonfires under clear, starry winter skies.</li>
+
+        <div className="overflow-x-auto border border-[#EAE8E3] my-4">
+          <table className="w-full text-left text-xs sm:text-sm bg-white tabular-nums">
+            <thead className="bg-[#0E2C21] text-[#FAF9F6]">
+              <tr>
+                <th className="p-3.5 font-semibold">Month</th>
+                <th className="p-3.5 font-semibold">Day / Night Temp (1,780 m)</th>
+                <th className="p-3.5 font-semibold">Nanda Devi Visibility</th>
+                <th className="p-3.5 font-semibold">Snowfall &amp; Crowd Reality</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-[#EAE8E3] text-gray-700 font-light">
+              <tr>
+                <td className="p-3.5 font-semibold text-[#0E2C21]">November</td>
+                <td className="p-3.5">15°C to 18°C / 6°C to 9°C</td>
+                <td className="p-3.5 font-medium text-[#0E2C21]">Peak clarity (85%+ mornings)</td>
+                <td className="p-3.5">Dry sunny roads, zero plains fog, quiet weekdays after Diwali</td>
+              </tr>
+              <tr className="bg-[#FAF9F6]">
+                <td className="p-3.5 font-semibold text-[#0E2C21]">December</td>
+                <td className="p-3.5">12°C to 15°C / 3°C to 6°C</td>
+                <td className="p-3.5 font-medium text-[#0E2C21]">Sharp sunrise &amp; sunset alpenglow</td>
+                <td className="p-3.5">Frost on lawns; late-Dec snow possible above 2,000 m; peak rush 24 Dec to 1 Jan</td>
+              </tr>
+              <tr>
+                <td className="p-3.5 font-semibold text-[#0E2C21]">January</td>
+                <td className="p-3.5">10°C to 13°C / 1°C to 4°C</td>
+                <td className="p-3.5">Clear between Western Disturbances</td>
+                <td className="p-3.5">Highest chance of active snowfall on Mukteshwar and upper Ramgarh slopes; quiet after 3 Jan</td>
+              </tr>
+              <tr className="bg-[#FAF9F6]">
+                <td className="p-3.5 font-semibold text-[#0E2C21]">February</td>
+                <td className="p-3.5">13°C to 16°C / 4°C to 7°C</td>
+                <td className="p-3.5 font-medium text-[#0E2C21]">Deepest snow cover on high peaks</td>
+                <td className="p-3.5">Brighter afternoons, early rhododendron buds, occasional mid-month snow spell</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="text-sm text-gray-600 font-light">
+          Travelling specifically in December? Read our detailed breakdown on <a href="/blog/nainital-in-december/" className="text-[#0E2C21] font-semibold underline">snow odds in Nainital and Mukteshwar in December</a> and our <a href="/blog/christmas-new-year-mukteshwar/" className="text-[#0E2C21] font-semibold underline">Christmas &amp; New Year in Mukteshwar stay guide</a>.
+        </p>
+
+        <h2 className="text-2xl font-bold text-[#0E2C21] pt-4 border-t border-[#EAE8E3]">
+          Why Winter Delivers the Sharpest 180° Nanda Devi Views
+        </h2>
+        <p className="text-gray-700 leading-relaxed font-light">
+          In April and May, dust and warm thermals rising from the plains often blur the horizon by 10:00 AM. In winter, cold dense air keeps dust down in the foothills while the Malla Ramgarh ridge sits above the inversion line at 1,780 metres:
+        </p>
+        <ul className="list-disc pl-6 text-gray-700 space-y-2 font-light">
+          <li><strong>First-light alpenglow from bed:</strong> Between 6:15 AM and 6:45 AM, Nanda Devi (7,816 m), Trishul, and Nandakot catch pink and gold light straight across from every room balcony at Whispering Pines.</li>
+          <li><strong>Leafless orchard sightlines:</strong> Because our peach, plum, apricot, and apple trees drop their leaves for winter dormancy, views across the terraced slopes open even wider than in summer.</li>
+          <li><strong>Warm midday sun on the lawn:</strong> Even when night temperatures dip to 3°C, direct mountain sun on the 2,200 sq ft Nanda Devi lawn makes 11:00 AM to 3:30 PM comfortable for outdoor lunch and reading in a light fleece.</li>
         </ul>
 
         <div className="my-6">
-          <img 
-            src="/images/What-Makes-Our-resort-Villas-Different-From-Regular-Homestays-Near-Mukteshwar-uttarkhand.avif" 
-            alt="Winter Stone Villa Stay at Whispering Pines" 
-            className="w-full h-80 object-cover rounded-sm border border-[#EAE8E3]" 
+          <img
+            src="/images/What-Makes-Our-resort-Villas-Different-From-Regular-Homestays-Near-Mukteshwar-uttarkhand.avif"
+            alt="Winter morning sunshine across cedar rooms and orchard lawns at Whispering Pines Resort in Malla Ramgarh"
+            className="w-full h-80 sm:h-96 object-cover rounded-sm border border-[#EAE8E3]"
+            loading="lazy"
           />
+          <p className="text-xs text-center text-gray-500 mt-2">Sunny winter terraces and cedar-panelled interiors at 1,780 metres in Malla Ramgarh.</p>
+        </div>
+
+        <h2 className="text-2xl font-bold text-[#0E2C21] pt-4 border-t border-[#EAE8E3]">
+          Driving from Delhi NCR in Winter: Fog Timing &amp; Hill Road Advice
+        </h2>
+        <p className="text-gray-700 leading-relaxed font-light">
+          The ~340 km drive from Delhi NCR via NH 9 (Hapur, Gajraula, Moradabad, Rampur, Haldwani, Bhowali, Malla Ramgarh) takes 6.5 to 7.5 hours in clear weather, but winter plains fog changes your ideal departure clock:
+        </p>
+        <ul className="list-disc pl-6 text-gray-700 space-y-2.5 font-light">
+          <li><strong>Skip 4:00 AM departures in late December and January:</strong> Dense fog settles across the Ghaziabad-Hapur-Moradabad belt between 3:30 AM and 7:30 AM. Leaving Delhi at <strong>6:30 AM to 7:00 AM</strong> lets morning light lift highway visibility and still gets you to Kathgodam by 1:30 PM and our gate by 3:00 PM.</li>
+          <li><strong>Climb from Kathgodam in daylight:</strong> The final 43 km (~1.5 hours) from Kathgodam railway station climbs through Bhimtal or Bhowali bends. Aim to pass Kathgodam before 3:30 PM so you check in before the 5:15 PM mountain sunset.</li>
+          <li><strong>Shatabdi Express option for fog-free transit:</strong> If northern plains fog alerts are severe, take the morning Kathgodam Shatabdi Express from New Delhi; our travel desk arranges a warm hill cab pickup for the 90-minute ascent to Malla Ramgarh.</li>
+          <li><strong>Check last-mile road conditions during snow alerts:</strong> When heavy snow falls above 2,100 m near Mukteshwar town, the upper 5 km near Chauli Ki Jali can briefly turn slick for two-wheel-drive sedans. Malla Ramgarh sits on the wider Bhowali-Ramgarh road with flat gated parking for 25+ cars right at the entrance.</li>
+        </ul>
+
+        <h2 className="text-2xl font-bold text-[#0E2C21] pt-4 border-t border-[#EAE8E3]">
+          What Makes a Winter Hill Stay Comfortable (and What to Check)
+        </h2>
+        <p className="text-gray-700 leading-relaxed font-light">
+          Many budget hillside stays built for May tourists struggle once December nights drop near freezing. Before you pay an advance anywhere on the Mukteshwar corridor, verify room heating, power backup, and hot-water capacity. Here is how our 25 rooms are set up for winter at Whispering Pines:
+        </p>
+        <ul className="list-disc pl-6 text-gray-700 space-y-2 font-light">
+          <li><strong>Heated rooms &amp; cedar insulation:</strong> Radiator heating or room heaters, heavy winter duvets, and warm cedar-wood panelling across all <a href="/suites-cottages-ramgarh-resort/" className="text-[#0E2C21] font-semibold underline">four Himalayan-view room categories</a> (Deluxe from ₹3,500 CP, Premium from ₹5,500 CP, Cottage Room from ₹7,500 CP, and Family Twin-Bed Room for 4 guests from ₹10,000 CP, ex-GST).</li>
+          <li><strong>Dual silent DG generator backup:</strong> Mountain grid power can trip during winter winds; our dual diesel generators keep room heating, 24/7 hot-water geysers, lighting, and 150 Mbps fiber Wi-Fi running continuously.</li>
+          <li><strong>Winter Kumaoni kitchen &amp; evening bonfires:</strong> Hot bhatt ki churkani, pahadi dal, mandua rotis, ginger-tulsi tea, and multi-cuisine dinners cooked fresh, followed by wood-fired brick-pit bonfires on the <a href="/resort-amenities-mukteshwar/" className="text-[#0E2C21] font-semibold underline">Nanda Devi lawn</a>.</li>
+          <li><strong>Christmas &amp; New Year packages:</strong> Planning peak holiday dates? Check our <a href="/blog/new-year-packages-near-delhi/" className="text-[#0E2C21] font-semibold underline">New Year packages near Delhi</a> (₹16,000 for 2 guests, 2 nights on 31 Dec to 2 Jan; Christmas 24 to 30 Dec at ₹6,000/room/night, taxes extra).</li>
+        </ul>
+
+        <h2 className="text-2xl font-bold text-[#0E2C21] pt-4 border-t border-[#EAE8E3]">
+          Practical 3-Layer Packing List for Mukteshwar &amp; Ramgarh
+        </h2>
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 border-y border-[#EAE8E3] py-6 text-sm">
+          <div className="space-y-1.5">
+            <h3 className="font-semibold text-[#0E2C21]">1. Thermal Base &amp; Fleece Mid-Layer</h3>
+            <p className="text-gray-600 font-light">Pack two pairs of merino or synthetic thermals for evenings after 5:00 PM, plus a zip fleece you can peel off during warm 15°C sunny lawn lunches.</p>
+          </div>
+          <div className="space-y-1.5">
+            <h3 className="font-semibold text-[#0E2C21]">2. Windproof Down Jacket, Cap &amp; Gloves</h3>
+            <p className="text-gray-600 font-light">Essential for sunrise balcony tea, evening bonfires, and windy cliff viewpoints like Chauli Ki Jali (25 km) or morning Kainchi Dham darshan (22 km).</p>
+          </div>
+          <div className="space-y-1.5">
+            <h3 className="font-semibold text-[#0E2C21]">3. Grippy Closed Shoes &amp; Wool Socks</h3>
+            <p className="text-gray-600 font-light">Morning frost on shaded stone paths and the 16 km Bhalu Gaad forest trail call for trail sneakers or light trekking shoes rather than smooth soles.</p>
+          </div>
+          <div className="space-y-1.5">
+            <h3 className="font-semibold text-[#0E2C21]">4. Sunblock, Lip Balm &amp; Sunglasses</h3>
+            <p className="text-gray-600 font-light">Dry air at 1,780 metres chaps skin quickly, and winter UV glare off the snow range is strong on clear mornings.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-bold text-[#0E2C21] pt-4 border-t border-[#EAE8E3]">
+          Honest Winter Trade-Offs to Know Before You Book
+        </h2>
+        <ul className="list-disc pl-6 text-gray-700 space-y-2 text-sm sm:text-base font-light">
+          <li><strong>Orchards are dormant in winter:</strong> Peach, plum, and apple trees flower in March-April and fruit from May-September. In winter the branches are bare, which opens wider mountain views rather than green canopy shade.</li>
+          <li><strong>Short daylight hours:</strong> Sunset arrives around 5:15 PM in December and January, so plan temple visits and waterfall walks between 8:30 AM and 3:30 PM, and save sunny lawn hours and evening bonfires for the resort.</li>
+        </ul>
+
+        <h2 className="text-2xl font-bold text-[#0E2C21] pt-4 border-t border-[#EAE8E3]">
+          Frequently Asked Questions: Winter in Mukteshwar &amp; Ramgarh
+        </h2>
+        <div className="divide-y divide-[#EAE8E3] border-y border-[#EAE8E3]">
+          <div className="py-4 space-y-1">
+            <h3 className="font-semibold text-[#0E2C21] text-base">Why is winter the best time for Himalayan snow peak views in Ramgarh and Mukteshwar?</h3>
+            <p className="speakable-faq-answer text-sm text-gray-700 font-light leading-relaxed">Between November and February, cold dry air removes valley haze along the Malla Ramgarh ridge (1,780 m), giving sharp 180-degree sightlines of Nanda Devi (7,816 m), Trishul, and Panchachuli from every room and balcony at Whispering Pines Resort.</p>
+          </div>
+          <div className="py-4 space-y-1">
+            <h3 className="font-semibold text-[#0E2C21] text-base">Does it snow in Mukteshwar and Malla Ramgarh during winter?</h3>
+            <p className="speakable-faq-answer text-sm text-gray-700 font-light leading-relaxed">Snowfall is most likely from late December through early February during active Western Disturbances, especially above 2,000 m around Mukteshwar Dham (25 km away), and occasionally settles on Malla Ramgarh (1,780 m). Snow is never guaranteed on fixed dates, while clear snow-peak views occur on most dry winter mornings.</p>
+          </div>
+          <div className="py-4 space-y-1">
+            <h3 className="font-semibold text-[#0E2C21] text-base">Are rooms heated during winter at Whispering Pines Resort?</h3>
+            <p className="speakable-faq-answer text-sm text-gray-700 font-light leading-relaxed">Yes. All 25 rooms across our four Himalayan-view categories feature radiator heating or room heaters, winter duvets, and 24/7 hot water backed by dual silent generators, alongside nightly outdoor wood-fired bonfires on the Nanda Devi lawn.</p>
+          </div>
+          <div className="py-4 space-y-1">
+            <h3 className="font-semibold text-[#0E2C21] text-base">What time should we leave Delhi NCR for a winter drive to Mukteshwar or Ramgarh?</h3>
+            <p className="speakable-faq-answer text-sm text-gray-700 font-light leading-relaxed">Leave Delhi NCR between 6:30 AM and 7:00 AM rather than 4:00 AM in December and January so dense plains fog on NH 9 clears as you pass Hapur and Gajraula, putting you past Kathgodam (43 km below the resort) well before the 5:15 PM hill sunset.</p>
+          </div>
+          <div className="py-4 space-y-1">
+            <h3 className="font-semibold text-[#0E2C21] text-base">What do winter rooms cost at Whispering Pines Resort?</h3>
+            <p className="speakable-faq-answer text-sm text-gray-700 font-light leading-relaxed">Indicative direct tariffs (ex-GST) start from ₹3,500 CP / ₹4,000 MAP for Deluxe Rooms with Himalayan View up to ₹10,000 CP / ₹12,000 MAP for Family Twin-Bed Rooms (sleeps 4), with up to 20% off direct on WhatsApp (+91 75050 29696). Approved festive rates run ₹6,000/room/night for Christmas (24-30 Dec) and ₹16,000 for 2 guests, 2 nights over New Year (31 Dec-2 Jan).</p>
+          </div>
         </div>
 
         <div className="bg-[#0E2C21] text-white p-6 rounded-sm text-center space-y-3">
-          <h3 className="font-bold text-white">Experience Winter Warmth in the Mountains</h3>
-          <p className="text-sm text-gray-300">Book your winter retreat at Whispering Pines with complimentary fireplace setup on arrival.</p>
-          <a 
-            href="https://wa.me/917505029696?text=Hi!%20I'm%20inquiring%20about%20winter%20stay%20packages%20at%20Whispering%20Pines." 
-            target="_blank" 
-            rel="noopener noreferrer"
-            className="inline-block px-5 py-2.5 bg-[#B0966D] text-[#0E2C21] text-xs font-bold rounded-sm hover:bg-yellow-400 transition-all"
-          >
-            WhatsApp +91-7505029696
-          </a>
+          <h3 className="text-xl font-bold text-white">Plan Your Winter Stay in Malla Ramgarh</h3>
+          <p className="text-sm text-gray-300">Check live direct rates (save up to 20% vs OTAs) and current morning weather &amp; road conditions with our front desk.</p>
+          <div className="flex flex-wrap items-center justify-center gap-3 pt-1">
+            <a
+              href="https://wa.me/917505029696?text=Hi!%20I'm%20inquiring%20about%20winter%20stay%20availability%20and%20direct%20rates%20at%20Whispering%20Pines%20Resort."
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block px-6 py-3 bg-[#25D366] text-white text-xs font-bold rounded-sm hover:bg-[#1EBE5D] transition-all uppercase tracking-wider"
+            >
+              WhatsApp +91-7505029696
+            </a>
+            <a
+              href="/book-now/"
+              className="inline-block px-6 py-3 bg-[#B0966D] text-[#0E2C21] text-xs font-bold rounded-sm hover:bg-yellow-400 transition-all uppercase tracking-wider"
+            >
+              View Direct Room Tariffs
+            </a>
+          </div>
         </div>
       </div>
     )
@@ -1561,6 +1751,7 @@ export const BLOG_POSTS: BlogPostData[] = [
     readTime: "12 min read",
     category: "Nainital",
     imageUrl: "/images/Resort-in-nanital-on-mukteshwar-road.avif",
+    ogImage: "/images/og/resort-near-nainital-og.webp",
     faqSchema: {
       "@context": "https://schema.org",
       "@type": "FAQPage",
@@ -1751,9 +1942,48 @@ export const BLOG_POSTS: BlogPostData[] = [
           <div>
             <h3 className="text-lg font-medium font-display text-[#0E2C21] mb-2">Pet Owners</h3>
             <p className="text-sm text-[#2C3531] leading-relaxed">
-              Pets stay at ₹0 fee with enclosed garden lawns and direct pine forest trails outside the gate (see <a href="/resort-amenities-mukteshwar/" className="text-[#7A6038] underline font-semibold">resort amenities</a>).
+              Pets stay at ₹0 fee with enclosed garden lawns and direct pine forest trails outside the gate (see <a href="/resort-amenities-mukteshwar/" className="text-[#7A6038] underline font-semibold">resort amenities</a> and our <a href="/gallery/" className="text-[#7A6038] underline font-semibold">estate photo gallery</a>).
             </p>
           </div>
+        </div>
+
+        {/* Family Stay Comparison Checklist Table */}
+        <h2 className="text-2xl font-medium font-display text-[#0E2C21] mt-8 mb-4">Family Stay Checklist: Nainital Mall Road vs. Malla Ramgarh Ridge (26 km)</h2>
+        <p className="text-sm sm:text-base text-[#2C3531] leading-relaxed mb-4">
+          Families driving from Delhi NCR with children or grandparents usually compare a central Mall Road hotel against an open ridge resort outside town. Here is what changes in practice:
+        </p>
+        <div className="overflow-x-auto my-6 border border-[#0E2C21]/15">
+          <table className="w-full text-left text-xs sm:text-sm border-collapse">
+            <thead>
+              <tr className="bg-[#0E2C21] text-[#FAF9F6]">
+                <th className="p-3.5 font-semibold">Family Need</th>
+                <th className="p-3.5 font-semibold">Whispering Pines (Malla Ramgarh, 26 km)</th>
+                <th className="p-3.5 font-semibold">Typical Nainital Mall Road Hotel</th>
+              </tr>
+            </thead>
+            <tbody className="divide-y divide-[#0E2C21]/12 text-[#2C3531]">
+              <tr className="bg-white">
+                <td className="p-3.5 font-semibold text-[#0E2C21]">Kids Play &amp; Games</td>
+                <td className="p-3.5">Kids play area (7 AM to 8 PM), billiards, chess, table tennis, archery, cycling, football &amp; cricket on lawn</td>
+                <td className="p-3.5">Indoor rooms only; little or no safe open play space</td>
+              </tr>
+              <tr className="bg-[#FAF9F6]">
+                <td className="p-3.5 font-semibold text-[#0E2C21]">Room for a Family of 4</td>
+                <td className="p-3.5">Family Twin-Bed Room With Himalayan View (twin king beds + private valley balcony, sleeps 4 together)</td>
+                <td className="p-3.5">Standard double room with floor mattress or two separate rooms</td>
+              </tr>
+              <tr className="bg-white">
+                <td className="p-3.5 font-semibold text-[#0E2C21]">Car Arrival &amp; Senior Access</td>
+                <td className="p-3.5">Drive right to reception; free flat gated parking for 25+ cars &amp; step-free garden rooms</td>
+                <td className="p-3.5">Holiday entry checks at Rusi bypass, paid public parking &amp; steep steps</td>
+              </tr>
+              <tr className="bg-[#FAF9F6]">
+                <td className="p-3.5 font-semibold text-[#0E2C21]">Snow Views &amp; Pet Policy</td>
+                <td className="p-3.5">180° Nanda Devi snow-peak view from all 25 rooms + enclosed lawns at ₹0 pet fee</td>
+                <td className="p-3.5">Town or hillside views; pets barred at most market hotels</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
 
         {/* Accommodation Tariff Schedule Table */}
@@ -1823,15 +2053,15 @@ export const BLOG_POSTS: BlogPostData[] = [
         <div className="divide-y divide-[#0E2C21]/15 border-y border-[#0E2C21]/15">
           <div className="py-5">
             <h3 className="font-semibold text-[#0E2C21] mb-1">Is Whispering Pines a good resort near Nainital for families, couples and tourists?</h3>
-            <p className="text-sm text-[#2C3531]">Yes. Rated 4.6★ from 440 verified Google reviews (<a href="/reviews/" className="text-[#7A6038] underline font-semibold">guest reviews</a>), Whispering Pines Resort by Casa De Bello offers 180° Nanda Devi views across 25 rooms (Deluxe, Premium, Cottage and Family Twin-Bed), kids play area, indoor games, 150 Mbps Wi-Fi, and pet-friendly fruit orchards.</p>
+            <p className="speakable-faq-answer text-sm text-[#2C3531]">Yes. Rated 4.6★ from 440 verified Google reviews (<a href="/reviews/" className="text-[#7A6038] underline font-semibold">guest reviews</a>), Whispering Pines Resort by Casa De Bello offers 180° Nanda Devi views across 25 rooms (Deluxe, Premium, Cottage and Family Twin-Bed), kids play area, indoor games, 150 Mbps Wi-Fi, and pet-friendly fruit orchards.</p>
           </div>
           <div className="py-5">
             <h3 className="font-semibold text-[#0E2C21] mb-1">How far is Whispering Pines Resort from Nainital Mall Road?</h3>
-            <p className="text-sm text-[#2C3531]">The resort is 26 km from Nainital Mall Road, about 55 minutes by car via the paved Bhowali-Ramgarh road. View map and directions on our <a href="/contact-whispering-pines-resort-mukteshwar/" className="text-[#7A6038] underline font-semibold">contact page</a>.</p>
+            <p className="speakable-faq-answer text-sm text-[#2C3531]">The resort is 26 km from Nainital Mall Road, about 55 minutes by car via the paved Bhowali-Ramgarh road. View map and directions on our <a href="/contact-whispering-pines-resort-mukteshwar/" className="text-[#7A6038] underline font-semibold">contact page</a>.</p>
           </div>
           <div className="py-5">
             <h3 className="font-semibold text-[#0E2C21] mb-1">How far is the resort from Kainchi Dham?</h3>
-            <p className="text-sm text-[#2C3531]">Whispering Pines is 22 km (~45-minute drive) from Kainchi Dham Ashram.</p>
+            <p className="speakable-faq-answer text-sm text-[#2C3531]">Whispering Pines is 22 km (~45-minute drive) from Kainchi Dham Ashram.</p>
           </div>
         </div>
       </div>
@@ -1850,6 +2080,7 @@ export const BLOG_POSTS: BlogPostData[] = [
     readTime: "20 min read",
     category: "Kainchi Dham",
     imageUrl: "/images/blog-resort-near-kainchi-dham-image/resorts-near-kainchi-dham-ashram-neem-karoli-baba-2026.avif",
+    ogImage: "/images/og/resort-stay-near-kainchi-dham-og.webp",
     faqSchema: {
       "@context": "https://schema.org",
       "@type": "FAQPage",
@@ -2572,51 +2803,51 @@ export const BLOG_POSTS: BlogPostData[] = [
         <div className="space-y-4">
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
             <h3 className="font-bold text-[#0E2C21] text-base mb-1">Q1. Is Whispering Pines the best 4-star resort hotel near Kainchi Dham Ashram Neem Karoli Baba?</h3>
-            <p className="text-sm text-gray-600 font-light">Yes. Whispering Pines Resort Hotel is a top-rated 4-star resort hotel near Kainchi Dham Ashram. Located in Malla Ramgarh (22 km / 45-minute drive), it offers 180° Himalayan views, ground-floor step-free hotel rooms, pure veg/Satvik dining, 150 Mbps Wi-Fi, and a <a href="/reviews/" className="text-[#7A6038] font-semibold underline">4.6 star Google rating</a> across 440 reviews.</p>
+            <p className="speakable-faq-answer text-sm text-gray-600 font-light">Yes. Whispering Pines Resort Hotel is a top-rated 4-star resort hotel near Kainchi Dham Ashram. Located in Malla Ramgarh (22 km / 45-minute drive), it offers 180° Himalayan views, ground-floor step-free hotel rooms, pure veg/Satvik dining, 150 Mbps Wi-Fi, and a <a href="/reviews/" className="text-[#7A6038] font-semibold underline">4.6 star Google rating</a> across 440 reviews.</p>
           </div>
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
             <h3 className="font-bold text-[#0E2C21] text-base mb-1">Q2. Is Whispering Pines Resort Hotel suitable for senior citizen pilgrims?</h3>
-            <p className="text-sm text-gray-600 font-light">Yes. We offer ground-floor hotel rooms with step-free access to gardens and dining areas. Wheelchair facilities are available on-site, and house staff is present to assist elderly guests with mobility and luggage.</p>
+            <p className="speakable-faq-answer text-sm text-gray-600 font-light">Yes. We offer ground-floor hotel rooms with step-free access to gardens and dining areas. Wheelchair facilities are available on-site, and house staff is present to assist elderly guests with mobility and luggage.</p>
           </div>
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
             <h3 className="font-bold text-[#0E2C21] text-base mb-1">Q3. What facilities are included in the Private Villa for Kainchi Dham visitors?</h3>
-            <p className="text-sm text-gray-600 font-light">The private villa accommodates up to 8–10 guests and includes 2 premium valley-view bedrooms with private balconies, 1 cozy bedroom with an attached bath (3 washrooms total), a spacious living hall, a fully functional kitchenette, a large open terrace, private parking, Smart TV, 150 Mbps Wi-Fi, and daily housekeeping services.</p>
+            <p className="speakable-faq-answer text-sm text-gray-600 font-light">The private villa accommodates up to 8–10 guests and includes 2 premium valley-view bedrooms with private balconies, 1 cozy bedroom with an attached bath (3 washrooms total), a spacious living hall, a fully functional kitchenette, a large open terrace, private parking, Smart TV, 150 Mbps Wi-Fi, and daily housekeeping services.</p>
           </div>
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
             <h3 className="font-bold text-[#0E2C21] text-base mb-1">Q4. What time should we leave the resort to visit Kainchi Dham Ashram?</h3>
-            <p className="text-sm text-gray-600 font-light">We strongly recommend leaving Whispering Pines Resort Hotel by 7:30 AM. Parking near Kainchi Dham is highly restricted due to daily pilgrim rushes. Leaving early allows you to secure a convenient parking spot before peak morning Yatra traffic builds up.</p>
+            <p className="speakable-faq-answer text-sm text-gray-600 font-light">We strongly recommend leaving Whispering Pines Resort Hotel by 7:30 AM. Parking near Kainchi Dham is highly restricted due to daily pilgrim rushes. Leaving early allows you to secure a convenient parking spot before peak morning Yatra traffic builds up.</p>
           </div>
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
             <h3 className="font-bold text-[#0E2C21] text-base mb-1">Q5. Can we get pure vegetarian or Satvik food at the resort hotel?</h3>
-            <p className="text-sm text-gray-600 font-light">Yes. Our kitchen prepares freshly cooked pure vegetarian and Satvik meals (without onion and garlic) upon prior request for Kainchi Dham devotees.</p>
+            <p className="speakable-faq-answer text-sm text-gray-600 font-light">Yes. Our kitchen prepares freshly cooked pure vegetarian and Satvik meals (without onion and garlic) upon prior request for Kainchi Dham devotees.</p>
           </div>
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
             <h3 className="font-bold text-[#0E2C21] text-base mb-1">Q6. Are there self-cooking facilities available in the Private Villa?</h3>
-            <p className="text-sm text-gray-600 font-light">Yes. The private villa features a fully functional kitchenette with cookware, utensils, a refrigerator, and an electric kettle, allowing families to prepare their own tea, snacks, or simple home-style meals.</p>
+            <p className="speakable-faq-answer text-sm text-gray-600 font-light">Yes. The private villa features a fully functional kitchenette with cookware, utensils, a refrigerator, and an electric kettle, allowing families to prepare their own tea, snacks, or simple home-style meals.</p>
           </div>
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
             <h3 className="font-bold text-[#0E2C21] text-base mb-1">Q7. Who manages Whispering Pines Resort?</h3>
-            <p className="text-sm text-gray-600 font-light">Casa De Bello (CASADEBELLO PRIVATE LIMITED) manages the property and runs it as Whispering Pines Resort Hotel.</p>
+            <p className="speakable-faq-answer text-sm text-gray-600 font-light">Casa De Bello (CASADEBELLO PRIVATE LIMITED) manages the property and runs it as Whispering Pines Resort Hotel.</p>
           </div>
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
             <h3 className="font-bold text-[#0E2C21] text-base mb-1">Q8. Can you stay inside Kainchi Dham Ashram?</h3>
-            <p className="text-sm text-gray-600 font-light">Kainchi Dham is a temple and ashram, not a hotel, and its rooms cannot be booked online or through travel sites. Most visitors plan a day visit and stay nearby. Whispering Pines in Malla Ramgarh is 22 km away, so you can reach the Ashram for morning darshan and return to a comfortable room.</p>
+            <p className="speakable-faq-answer text-sm text-gray-600 font-light">Kainchi Dham is a temple and ashram, not a hotel, and its rooms cannot be booked online or through travel sites. Most visitors plan a day visit and stay nearby. Whispering Pines in Malla Ramgarh is 22 km away, so you can reach the Ashram for morning darshan and return to a comfortable room.</p>
           </div>
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
             <h3 className="font-bold text-[#0E2C21] text-base mb-1">Q9. Is there parking at the resort for guests driving to Kainchi Dham?</h3>
-            <p className="text-sm text-gray-600 font-light">Yes. Whispering Pines has private on-site parking for 25+ cars, so you never have to hunt for space beside a crowded highway. Tell the front desk your arrival time and vehicle type when you book, and leave early for darshan, because parking near the Ashram itself is limited.</p>
+            <p className="speakable-faq-answer text-sm text-gray-600 font-light">Yes. Whispering Pines has private on-site parking for 25+ cars, so you never have to hunt for space beside a crowded highway. Tell the front desk your arrival time and vehicle type when you book, and leave early for darshan, because parking near the Ashram itself is limited.</p>
           </div>
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
             <h3 className="font-bold text-[#0E2C21] text-base mb-1">Q10. How do I get the best rate for a hotel near Kainchi Dham?</h3>
-            <p className="text-sm text-gray-600 font-light">Book direct. Rates at Whispering Pines change with the season, and direct bookings are up to 20% below the OTA rate for the same dates, plus direct-only perks. Send your dates and guest count on WhatsApp at +91-7505029696 for a confirmed quote.</p>
+            <p className="speakable-faq-answer text-sm text-gray-600 font-light">Book direct. Rates at Whispering Pines change with the season, and direct bookings are up to 20% below the OTA rate for the same dates, plus direct-only perks. Send your dates and guest count on WhatsApp at +91-7505029696 for a confirmed quote.</p>
           </div>
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
             <h3 className="font-bold text-[#0E2C21] text-base mb-1">Q11. How far is Ramgarh from Kainchi Dham?</h3>
-            <p className="text-sm text-gray-600 font-light">Malla Ramgarh is about 22 km from Kainchi Dham Ashram, roughly a 45-minute drive via Bhowali. On weekends, police often stop private cars at Bhowali and run shuttles to the Ashram, so leave by 7:30 AM and allow extra time.</p>
+            <p className="speakable-faq-answer text-sm text-gray-600 font-light">Malla Ramgarh is about 22 km from Kainchi Dham Ashram, roughly a 45-minute drive via Bhowali. On weekends, police often stop private cars at Bhowali and run shuttles to the Ashram, so leave by 7:30 AM and allow extra time.</p>
           </div>
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
             <h3 className="font-bold text-[#0E2C21] text-base mb-1">Q12. Are there resorts right at Kainchi Dham?</h3>
-            <p className="text-sm text-gray-600 font-light">Only a few small guesthouses and lodges sit near the Ashram, and the stretch gets crowded on weekends. Most families stay in Bhowali, Bhimtal or Ramgarh and drive in for darshan. Ramgarh is the quietest of these, with fruit orchards and open Himalayan views.</p>
+            <p className="speakable-faq-answer text-sm text-gray-600 font-light">Only a few small guesthouses and lodges sit near the Ashram, and the stretch gets crowded on weekends. Most families stay in Bhowali, Bhimtal or Ramgarh and drive in for darshan. Ramgarh is the quietest of these, with fruit orchards and open Himalayan views.</p>
           </div>
         </div>
 
@@ -2635,6 +2866,9 @@ export const BLOG_POSTS: BlogPostData[] = [
             </a>
             <a href="/resort-amenities-mukteshwar/" className="text-[#0E2C21] font-medium underline underline-offset-4 decoration-[#B0966D] hover:text-[#7A6038]">
               Resort Amenities &amp; Orchards
+            </a>
+            <a href="/gallery/" className="text-[#0E2C21] font-medium underline underline-offset-4 decoration-[#B0966D] hover:text-[#7A6038]">
+              Estate Photo Gallery
             </a>
             <a href="/things-to-do-near-mukteshwar/" className="text-[#0E2C21] font-medium underline underline-offset-4 decoration-[#B0966D] hover:text-[#7A6038]">
               Mukteshwar Sightseeing Guide
@@ -2659,6 +2893,7 @@ export const BLOG_POSTS: BlogPostData[] = [
     readTime: "16 min read",
     category: "Mukteshwar",
     imageUrl: "/images/Best-resort-to-stay/Why-Whispering-Pines -is-the-Best-Resort-to-Stay-near-Mukteshwar.avif",
+    ogImage: "/images/og/best-resort-to-stay-near-mukteshwar-og.webp",
     faqSchema: {
       "@context": "https://schema.org",
       "@type": "FAQPage",
@@ -3005,7 +3240,7 @@ export const BLOG_POSTS: BlogPostData[] = [
 
         <h3 className="text-xl font-bold text-[#0E2C21] mt-6 mb-3">For Corporate Groups and Offsites</h3>
         <p className="text-gray-700 leading-relaxed font-light">
-          Planning a leadership retreat or team offsite near Mukteshwar requires a property that combines capacity, connectivity, and character, without the sterile feel of a conference hotel (learn more about our <a href="/resort-services-ramgarh/" className="text-[#0E2C21] font-semibold underline">resort services</a>).
+          Planning a leadership retreat or team offsite near Mukteshwar requires a property that combines capacity, connectivity, and character, without the sterile feel of a conference hotel (learn more on our <a href="/corporate-offsite-resort-mukteshwar/" className="text-[#0E2C21] font-semibold underline">corporate offsite resort page</a> and <a href="/resort-services-ramgarh/" className="text-[#0E2C21] font-semibold underline">resort services</a>; families planning a private celebration can also explore our <a href="/destination-wedding-uttarakhand/" className="text-[#0E2C21] font-semibold underline">destination wedding resort in Uttarakhand</a>).
         </p>
         <p className="text-sm font-semibold text-[#0E2C21] mb-2">Why corporate groups choose Whispering Pines as their resort near Mukteshwar:</p>
         <ul className="list-disc pl-6 space-y-2 text-gray-700 font-light">
@@ -3346,7 +3581,7 @@ export const BLOG_POSTS: BlogPostData[] = [
             <a href="https://wa.me/917505029696?text=Hi%2C%20I%20saw%20your%20Mukteshwar%20resort%20guide.%20Dates%3A%20___%2C%20guests%3A%20___" target="_blank" rel="noopener noreferrer" className="shrink-0 px-5 py-2.5 bg-[#0E2C21] text-[#FAF9F6] font-semibold text-xs uppercase tracking-[0.08em] rounded-[2px] hover:bg-[#7A6038] transition-colors">Check rates on WhatsApp</a>
           </div>
           <p className="text-xs text-[#2C3531]/80 leading-relaxed mt-3">
-            <strong>Power &amp; Connectivity:</strong> Dual silent generators back up 24/7 electricity, hot water, and 150 Mbps fiber Wi-Fi across the estate. Planning a December trip? Check our <a href="/blog/new-year-packages-near-delhi/" className="text-[#7A6038] font-semibold underline">Christmas and New Year dates &amp; rates</a>.
+            <strong>Power &amp; Connectivity:</strong> Dual silent generators back up 24/7 electricity, hot water, and 150 Mbps fiber Wi-Fi across the estate. Planning a December trip? Check our <a href="/blog/christmas-new-year-mukteshwar/" className="text-[#7A6038] font-semibold underline">Christmas &amp; New Year in Mukteshwar stay guide</a> and <a href="/blog/new-year-packages-near-delhi/" className="text-[#7A6038] font-semibold underline">New Year packages near Delhi</a>.
           </p>
         </section>
 
@@ -3447,27 +3682,27 @@ export const BLOG_POSTS: BlogPostData[] = [
         <div className="space-y-4">
           <div className="bg-white p-5 rounded-sm border border-[#EAE8E3]">
             <h3 className="font-bold text-[#0E2C21] text-base mb-1">Where should I stay for a great resort experience in Mukteshwar?</h3>
-            <p className="text-sm text-gray-600 font-light leading-relaxed">It depends on your trip. Mukteshwar town is closest to the temple, Dhanachuli and Sitla are quieter, and Malla Ramgarh has fruit orchards and wide Himalayan views. Whispering Pines is in Malla Ramgarh, 25 km (about 45 minutes) from Mukteshwar Dham.</p>
+            <p className="speakable-faq-answer text-sm text-gray-600 font-light leading-relaxed">It depends on your trip. Mukteshwar town is closest to the temple, Dhanachuli and Sitla are quieter, and Malla Ramgarh has fruit orchards and wide Himalayan views. Whispering Pines is in Malla Ramgarh, 25 km (about 45 minutes) from Mukteshwar Dham.</p>
           </div>
           <div className="py-5">
             <h3 className="font-semibold text-[#0E2C21] text-base mb-1">Which resort in Mukteshwar, Uttarakhand is good for families?</h3>
-            <p className="text-sm text-[#2C3531] leading-relaxed">Whispering Pines offers Family Twin-Bed Rooms With Himalayan View (twin king beds and a valley balcony sleeping 4 together) plus Cottage Rooms With Himalayan View for step-free garden access, alongside enclosed lawns and a kids play area.</p>
+            <p className="speakable-faq-answer text-sm text-[#2C3531] leading-relaxed">Whispering Pines offers Family Twin-Bed Rooms With Himalayan View (twin king beds and a valley balcony sleeping 4 together) plus Cottage Rooms With Himalayan View for step-free garden access, alongside enclosed lawns and a kids play area.</p>
           </div>
           <div className="py-5">
             <h3 className="font-semibold text-[#0E2C21] text-base mb-1">Is Whispering Pines in Mukteshwar or Ramgarh?</h3>
-            <p className="text-sm text-[#2C3531] leading-relaxed">It&apos;s in Malla Ramgarh, on the Bhowali-Ramgarh-Mukteshwar Road, 25 km (about 45 minutes) from Mukteshwar Dham. Its postal address is Mukteshwar, Nainital 263137.</p>
+            <p className="speakable-faq-answer text-sm text-[#2C3531] leading-relaxed">It&apos;s in Malla Ramgarh, on the Bhowali-Ramgarh-Mukteshwar Road, 25 km (about 45 minutes) from Mukteshwar Dham. Its postal address is Mukteshwar, Nainital 263137.</p>
           </div>
           <div className="py-5">
             <h3 className="font-semibold text-[#0E2C21] text-base mb-1">Is Garhmukteshwar the same as Mukteshwar?</h3>
-            <p className="text-sm text-[#2C3531] leading-relaxed">No. Garhmukteshwar is a town on the Ganga in Uttar Pradesh. Mukteshwar is a hill station in Nainital district, Uttarakhand. This guide covers Mukteshwar in Uttarakhand.</p>
+            <p className="speakable-faq-answer text-sm text-[#2C3531] leading-relaxed">No. Garhmukteshwar is a town on the Ganga in Uttar Pradesh. Mukteshwar is a hill station in Nainital district, Uttarakhand. This guide covers Mukteshwar in Uttarakhand.</p>
           </div>
           <div className="py-5">
             <h3 className="font-semibold text-[#0E2C21] text-base mb-1">Is there a pet-friendly resort near Mukteshwar?</h3>
-            <p className="text-sm text-[#2C3531] leading-relaxed">Yes. Whispering Pines is fully pet-friendly, with enclosed orchard lawns where dogs can run and no pet fee.</p>
+            <p className="speakable-faq-answer text-sm text-[#2C3531] leading-relaxed">Yes. Whispering Pines is fully pet-friendly, with enclosed orchard lawns where dogs can run and no pet fee.</p>
           </div>
           <div className="py-5">
             <h3 className="font-semibold text-[#0E2C21] text-base mb-1">How do I get the best price at Whispering Pines?</h3>
-            <p className="text-sm text-[#2C3531] leading-relaxed">Book directly on WhatsApp or by phone. You get up to 20% off and perks you only get by booking with us: priority for Nanda Devi view rooms and flexible check-in and check-out on request.</p>
+            <p className="speakable-faq-answer text-sm text-[#2C3531] leading-relaxed">Book directly on WhatsApp or by phone. You get up to 20% off and perks you only get by booking with us: priority for Nanda Devi view rooms and flexible check-in and check-out on request.</p>
           </div>
         </div>
 
@@ -3479,6 +3714,9 @@ export const BLOG_POSTS: BlogPostData[] = [
             <a href="/book-now/" className="underline underline-offset-4 hover:text-[#7A6038]">Direct Booking &amp; Rates</a>
             <a href="/suites-cottages-ramgarh-resort/" className="underline underline-offset-4 hover:text-[#7A6038]">Room Categories</a>
             <a href="/resort-amenities-mukteshwar/" className="underline underline-offset-4 hover:text-[#7A6038]">Amenities &amp; Orchards</a>
+            <a href="/gallery/" className="underline underline-offset-4 hover:text-[#7A6038]">Photo Gallery</a>
+            <a href="/destination-wedding-uttarakhand/" className="underline underline-offset-4 hover:text-[#7A6038]">Destination Weddings</a>
+            <a href="/corporate-offsite-resort-mukteshwar/" className="underline underline-offset-4 hover:text-[#7A6038]">Corporate Offsites</a>
             <a href="/things-to-do-near-mukteshwar/" className="underline underline-offset-4 hover:text-[#7A6038]">Mukteshwar Sightseeing</a>
             <a href="/blog/best-hotels-for-couples-in-mukteshwar/" className="underline underline-offset-4 hover:text-[#7A6038]">Couples Hotels Guide</a>
             <a href="/blog/resort-near-nainital/" className="underline underline-offset-4 hover:text-[#7A6038]">Resort Near Nainital</a>
