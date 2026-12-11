@@ -30,14 +30,14 @@ const {
 
 // CP (breakfast) and MAP (breakfast + dinner) tariffs, mirroring the booking engine.
 const ROOMS = [
-  { id: 'deluxe-cp', name: 'Deluxe Room with Himalayan View — CP ₹3,500 / night (breakfast)', basePrice: 3500 },
-  { id: 'deluxe-map', name: 'Deluxe Room with Himalayan View — MAP ₹4,000 / night (breakfast + dinner)', basePrice: 4000 },
-  { id: 'premium-cp', name: 'Premium Room with Himalayan View — CP ₹5,500 / night (breakfast)', default: true, basePrice: 5500 },
-  { id: 'premium-map', name: 'Premium Room with Himalayan View — MAP ₹6,500 / night (breakfast + dinner)', basePrice: 6500 },
-  { id: 'cottage-cp', name: 'Cottage Room with Himalayan View — CP ₹7,500 / night (breakfast)', basePrice: 7500 },
-  { id: 'cottage-map', name: 'Cottage Room with Himalayan View — MAP ₹8,500 / night (breakfast + dinner)', basePrice: 8500 },
-  { id: 'familysuite-cp', name: 'Family Twin-Bed Room, sleeps 4 — CP ₹10,000 / night (breakfast)', basePrice: 10000 },
-  { id: 'familysuite-map', name: 'Family Twin-Bed Room, sleeps 4 — MAP ₹12,000 / night (breakfast + dinner)', basePrice: 12000 },
+  { id: 'deluxe-cp', name: 'Deluxe Room with Himalayan View: CP ₹3,500 / night (breakfast)', basePrice: 3500 },
+  { id: 'deluxe-map', name: 'Deluxe Room with Himalayan View: MAP ₹4,000 / night (breakfast + dinner)', basePrice: 4000 },
+  { id: 'premium-cp', name: 'Premium Room with Himalayan View: CP ₹5,500 / night (breakfast)', default: true, basePrice: 5500 },
+  { id: 'premium-map', name: 'Premium Room with Himalayan View: MAP ₹6,500 / night (breakfast + dinner)', basePrice: 6500 },
+  { id: 'cottage-cp', name: 'Cottage Room with Himalayan View: CP ₹7,500 / night (breakfast)', basePrice: 7500 },
+  { id: 'cottage-map', name: 'Cottage Room with Himalayan View: MAP ₹8,500 / night (breakfast + dinner)', basePrice: 8500 },
+  { id: 'familysuite-cp', name: 'Family Twin-Bed Room, sleeps 4: CP ₹10,000 / night (breakfast)', basePrice: 10000 },
+  { id: 'familysuite-map', name: 'Family Twin-Bed Room, sleeps 4: MAP ₹12,000 / night (breakfast + dinner)', basePrice: 12000 },
 ];
 
 const phoneTrackArgs = JSON.stringify([
@@ -138,13 +138,13 @@ const phoneTrackArgs = JSON.stringify([
         <div class="flex flex-col gap-1 mt-1">
           <span id="calc-display-hotel" class="text-xs sm:text-sm font-sans text-[#C4A77D] font-bold">Whispering Pines Resort, {location}</span>
           <div class="flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-3">
-            <span id="calc-display-room" class="text-xl sm:text-2xl font-bold text-[#FAF7F2]">Premium Room with Himalayan View — CP ₹5,500 / night</span>
+            <span id="calc-display-room" class="text-xl sm:text-2xl font-bold text-[#FAF7F2]">Premium Room with Himalayan View: CP ₹5,500 / night</span>
             <span id="calc-display-nights" class="text-xs text-[#FAF7F2]/70 font-mono">1 night stay</span>
           </div>
         </div>
         <span class="text-xs text-[#C4A77D] font-sans mt-1.5 flex items-center gap-1.5">
           <span class="w-1.5 h-1.5 rounded-full bg-[#C4A77D]"></span>
-          Up to 20% off direct, and you pick the room — not an algorithm
+          Up to 20% off direct, and you pick the room, not an algorithm
         </span>
       </div>
 

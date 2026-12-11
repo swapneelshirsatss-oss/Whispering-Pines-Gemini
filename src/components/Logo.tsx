@@ -71,7 +71,7 @@ export default function Logo({ className = "", iconOnly = false }: LogoProps) {
       role="img"
       aria-labelledby={titleId}
     >
-      <title id={titleId}>Whispering Pines Resort by Casa De Bello — Mukteshwar</title>
+      <title id={titleId}>Whispering Pines Resort by Casa De Bello, Mukteshwar</title>
 
       <defs>
         <linearGradient id={goldId} x1="0" y1="0" x2="1" y2="1">
