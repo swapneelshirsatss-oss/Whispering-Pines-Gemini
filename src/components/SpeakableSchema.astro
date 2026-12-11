@@ -25,17 +25,12 @@ function resolveSpeakableSelectors(route: string): string[] {
     return ["h1"];
   }
   if (route === "/") {
-    return ["h1", "#speakable-hero-intro", "#speakable-about-summary", ".speakable-faq-answer"];
+    return ["h1", "#speakable-about-summary", ".speakable-faq-answer"];
   }
   if (route === "/about-whispering-pines-resort-ramgarh/") {
     return ["h1", "#speakable-about-summary", ".speakable-faq-answer"];
   }
-  if (
-    route === "/book-now/" ||
-    route === "/destination-wedding-uttarakhand/" ||
-    route === "/gallery/" ||
-    route === "/reviews/"
-  ) {
+  if (route === "/gallery/") {
     return ["h1", ".aeo-direct-answer"];
   }
   if (
