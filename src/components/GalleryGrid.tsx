@@ -12,13 +12,13 @@ export interface GalleryImage {
 
 const images: GalleryImage[] = [
   // HIGHLIGHT / FEATURED HERO IMAGES
-  { src: "/images/Resort-in-nanital-on-mukteshwar-road.avif", alt: "Whispering Pines Resort by Casa De Bello — 4-Star Heritage Mountain Resort on Bhowali-Ramgarh-Mukteshwar Road", category: "views", categoryLabel: "Outdoors & Views", span: "col-span-1 sm:col-span-2 row-span-2" },
-  { src: "/images/villa_in_nanital.avif", alt: "Private Villa near Nainital — Stone & Cedar Wood Heritage Estate surrounded by Fruit Orchards", category: "villas", categoryLabel: "Private Villa", span: "col-span-1 row-span-1" },
+  { src: "/images/Resort-in-nanital-on-mukteshwar-road.avif", alt: "Whispering Pines Resort by Casa De Bello: 4-Star Heritage Mountain Resort on Bhowali-Ramgarh-Mukteshwar Road", category: "views", categoryLabel: "Outdoors & Views", span: "col-span-1 sm:col-span-2 row-span-2" },
+  { src: "/images/villa_in_nanital.avif", alt: "Private Villa near Nainital: Stone & Cedar Wood Heritage Estate surrounded by Fruit Orchards", category: "villas", categoryLabel: "Private Villa", span: "col-span-1 row-span-1" },
   { src: "/images/Whispering-pines-balcony-view-nanital.avif", alt: "180° Himalayan Peak View of Nanda Devi and Trishul from Whispering Pines Balcony in Malla Ramgarh", category: "views", categoryLabel: "Outdoors & Views", span: "col-span-1 row-span-2" },
   { src: "/images/Private-Dining-Area-resort-near-mukteshwar.avif", alt: "Private Dining Area & Multi-Cuisine Restaurant at Whispering Pines Resort near Mukteshwar", category: "dining", categoryLabel: "Dining & Restaurant", span: "col-span-1 sm:col-span-2 row-span-1" },
-  { src: "/images/Delux_room_Whispering_pines_mukteshwar.avif", alt: "Deluxe Skylight Suite — Cathedral Wood-Paneled Attic Bedroom with Night-Time Star Gazing Roof Window", category: "rooms", categoryLabel: "Rooms & Suites", span: "col-span-1 row-span-2" },
-  { src: "/images/Family_Twin_Room_Near_nainital.avif", alt: "Family Twin Room — Ground Floor Suite with Direct Access to Private Peach and Apple Orchards", category: "rooms", categoryLabel: "Rooms & Suites", span: "col-span-1 row-span-1" },
-  { src: "/images/Group_booking_nainital_resort.avif", alt: "Group Booking Accommodations — Spacious Mountain Resort Rooms for Family Reunions near Nainital", category: "views", categoryLabel: "Outdoors & Views", span: "col-span-1 sm:col-span-2 row-span-1" },
+  { src: "/images/Delux_room_Whispering_pines_mukteshwar.avif", alt: "Deluxe Skylight Suite: Cathedral Wood-Paneled Attic Bedroom with Night-Time Star Gazing Roof Window", category: "rooms", categoryLabel: "Rooms & Suites", span: "col-span-1 row-span-2" },
+  { src: "/images/Family_Twin_Room_Near_nainital.avif", alt: "Family Twin Room: Ground Floor Suite with Direct Access to Private Peach and Apple Orchards", category: "rooms", categoryLabel: "Rooms & Suites", span: "col-span-1 row-span-1" },
+  { src: "/images/Group_booking_nainital_resort.avif", alt: "Group Booking Accommodations: Spacious Mountain Resort Rooms for Family Reunions near Nainital", category: "views", categoryLabel: "Outdoors & Views", span: "col-span-1 sm:col-span-2 row-span-1" },
   { src: "/images/Restaurant-cafe-ramgarh.avif", alt: "Restaurant & Cafe Seating Area serving Fresh Organic Homestyle Kumaoni Delicacies in Ramgarh", category: "dining", categoryLabel: "Dining & Restaurant", span: "col-span-1 sm:col-span-3 row-span-2" },
   
   // NEW IMAGES ADDED YESTERDAY & RECENTLY
@@ -29,7 +29,7 @@ const images: GalleryImage[] = [
 
 
   // ROOMS & SUITES
-  { src: "/images/Delux-Room-2-Beds.avif", alt: "Deluxe Room with 2 Double Beds — Comfortable Heritage Mountain Lodging in Malla Ramgarh", category: "rooms", categoryLabel: "Rooms & Suites", span: "col-span-1 row-span-1" },
+  { src: "/images/Delux-Room-2-Beds.avif", alt: "Deluxe Room with 2 Double Beds: Comfortable Heritage Mountain Lodging in Malla Ramgarh", category: "rooms", categoryLabel: "Rooms & Suites", span: "col-span-1 row-span-1" },
   { src: "/images/Delux-room-in-whispering-pines-resort.avif", alt: "Deluxe Suite Room Interior featuring Geo-Heaters and Artisanal Stone Walls near Mukteshwar", category: "rooms", categoryLabel: "Rooms & Suites", span: "col-span-1 row-span-1" },
   { src: "/images/Family-Twin-Room.avif", alt: "Family Twin Room View overlooking Terraced Fruit Orchards and Pine Canopies in Uttarakhand", category: "rooms", categoryLabel: "Rooms & Suites", span: "col-span-1 sm:col-span-2 row-span-1" },
   { src: "/images/Room-interior-in-resort-near-nanital.avif", alt: "Luxury Suite Interior with Cedar Pine Wood Panel Finish and Himalayan Sunrise View Window", category: "rooms", categoryLabel: "Rooms & Suites", span: "col-span-1 row-span-1" },
@@ -38,7 +38,7 @@ const images: GalleryImage[] = [
   { src: "/images/bathtub-in-hotel-room.avif", alt: "Luxury En-Suite Bathroom featuring Deep Soak Bathtub and Rain Shower in Ramgarh Resort", category: "rooms", categoryLabel: "Rooms & Suites", span: "col-span-1 row-span-1" },
   { src: "/images/delux-room-bathroom.avif", alt: "Modern En-Suite Bathroom with Geo-Heating Radiator and Clean Luxury Amenities", category: "rooms", categoryLabel: "Rooms & Suites", span: "col-span-1 row-span-1" },
   { src: "/images/delux-room-in-whispering-pines.avif", alt: "Cozy Deluxe Room Setup with Hand-Crafted Kumaoni Wood Furniture and Warm Bedding", category: "rooms", categoryLabel: "Rooms & Suites", span: "col-span-1 row-span-2" },
-  { src: "/images/double-bed-occupancy-inramgarh-resort.avif", alt: "Double Bed Occupancy Heritage Room — Resort Room near Mukteshwar", category: "rooms", categoryLabel: "Rooms & Suites", span: "col-span-1 row-span-1" },
+  { src: "/images/double-bed-occupancy-inramgarh-resort.avif", alt: "Double Bed Occupancy Heritage Room: Resort Room near Mukteshwar", category: "rooms", categoryLabel: "Rooms & Suites", span: "col-span-1 row-span-1" },
   { src: "/images/double-room-for-family-in-ramgarh-resort.avif", alt: "Double Family Room with Private Balcony viewing Snow-Capped Himalayan Peaks", category: "rooms", categoryLabel: "Rooms & Suites", span: "col-span-1 sm:col-span-2 row-span-1" },
   { src: "/images/ramgarh-hotel-booking.avif", alt: "Boutique Hotel Room Interior with Warm Ambient Lighting and Cedar Wood Flooring", category: "rooms", categoryLabel: "Rooms & Suites", span: "col-span-1 row-span-1" },
   { src: "/images/resort-near-mukteshwar-resort-room.avif", alt: "Spacious Resort Room near Mukteshwar Dham with Modern Comforts and High-Speed Wi-Fi", category: "rooms", categoryLabel: "Rooms & Suites", span: "col-span-1 row-span-1" },
@@ -61,7 +61,7 @@ const images: GalleryImage[] = [
   { src: "/images/best-resort-in-ramgarh.avif", alt: "Exterior Architecture of Whispering Pines Resort in Malla Ramgarh", category: "views", categoryLabel: "Outdoors & Views", span: "col-span-1 sm:col-span-2 row-span-1" },
   { src: "/images/outside-view-from-resort-hotel.avif", alt: "Scenic View of Pine Forest and Terraced Slopes from Whispering Pines Resort Hotel", category: "views", categoryLabel: "Outdoors & Views", span: "col-span-1 sm:col-span-2 row-span-2" },
   { src: "/images/stay-near-kainchi-dham.avif", alt: "Whispering Pines Resort Stay near Baba Neem Karoli Kainchi Dham Ashram", category: "views", categoryLabel: "Outdoors & Views", span: "col-span-1 sm:col-span-2 row-span-1" },
-  { src: "/images/best-resort-in-ramgarh-uttarkahand.avif", alt: "4-Star Resort in Ramgarh Uttarakhand — Whispering Pines by Casa De Bello Estate View", category: "views", categoryLabel: "Outdoors & Views", span: "col-span-1 sm:col-span-2 row-span-2" },
+  { src: "/images/best-resort-in-ramgarh-uttarkahand.avif", alt: "4-Star Resort in Ramgarh Uttarakhand: Whispering Pines by Casa De Bello Estate View", category: "views", categoryLabel: "Outdoors & Views", span: "col-span-1 sm:col-span-2 row-span-2" },
   { src: "/images/best-place-to-stay-near-mukteshwar.avif", alt: "Place to Stay near Mukteshwar for Families, Couples and Remote Workations", category: "views", categoryLabel: "Outdoors & Views", span: "col-span-1 row-span-1" },
   { src: "/images/best-resort-in-uttrakahnd.avif", alt: "Mountain Resort in Uttarakhand featuring Panoramic Peak Views and Alpine Grounds", category: "views", categoryLabel: "Outdoors & Views", span: "col-span-1 sm:col-span-2 row-span-1" },
   { src: "/images/hotel-near-kainchidham.avif", alt: "Boutique Mountain Stay near Kainchi Dham with Dedicated 150 Mbps Fiber Wi-Fi", category: "views", categoryLabel: "Outdoors & Views", span: "col-span-1 row-span-2" },
@@ -118,7 +118,7 @@ export default function GalleryGrid() {
           Visual Journey
         </span>
         <h1 className="font-display text-4xl sm:text-5xl lg:text-6xl font-bold text-[#0E2C21] mb-5">
-          Photo Gallery — Whispering Pines, Mukteshwar
+          Photo Gallery: Whispering Pines, Mukteshwar
         </h1>
         <div className="w-20 h-[2px] bg-[#B0966D] mx-auto mb-5" />
         <p className="text-[17px] sm:text-lg text-[#2C3531]/80 font-sans leading-relaxed">

@@ -28,7 +28,7 @@ interface DistanceTransitMatrixProps {
 
 export default function DistanceTransitMatrix({
   initialCategory = "all",
-  title = "Distance & Transit Matrix — Connectivity & Travel Times",
+  title = "Distance & Transit Matrix: Connectivity & Travel Times",
   subtitle = "Accurate driving distances, estimated durations, and verified Google Maps turn-by-turn routes to Whispering Pines Resort in Malla Ramgarh.",
   className = "",
   hideHeader = false

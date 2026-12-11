@@ -112,7 +112,7 @@ export default function RoomInventoryList({
                 <div>
                   <div className="mb-4">
                     <p className="text-[10px] font-sans text-[#7A6038] uppercase tracking-[0.1em] mb-2 font-semibold">
-                      {room.featured ? "Signature Villa — " : ""}{room.subtitle}
+                      {room.featured ? "Signature Villa: " : ""}{room.subtitle}
                     </p>
                     <h2 className="font-display text-2xl sm:text-3xl lg:text-4xl font-medium text-[#0E2C21] leading-snug">
                       {room.name}

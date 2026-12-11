@@ -1236,7 +1236,7 @@ export const BLOG_POSTS: BlogPostData[] = [
         <div className="my-6">
           <img 
             src="/images/Why-Many-Travellers-Choose-resort-Near-Mukteshwar-Instead-of-Staying-Inside-the-Town.webp"  
-            alt="Why Ramgarh is the Fruit Bowl of Kumaon — Whispering Pines Resort by Casa De Bello, Malla Ramgarh 2026" 
+            alt="Why Ramgarh is the Fruit Bowl of Kumaon: Whispering Pines Resort by Casa De Bello, Malla Ramgarh 2026" 
             className="w-full h-auto max-h-[850px] object-contain rounded-sm border border-[#EAE8E3] bg-white p-2" 
             width={1200}
             height={675}
@@ -1253,7 +1253,7 @@ export const BLOG_POSTS: BlogPostData[] = [
             rel="noopener noreferrer" 
             className="inline-block px-6 py-3 bg-[#25D366] text-white font-bold text-sm rounded-sm hover:bg-[#1EBE5D] transition-all"
           >
-            WhatsApp +91-7505029696 — Up to 20% Off Direct
+            WhatsApp +91-7505029696: Up to 20% Off Direct
           </a>
         </div>
 

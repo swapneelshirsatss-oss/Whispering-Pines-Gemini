@@ -139,7 +139,7 @@ export const generateWhatsAppLink = (
 export const ROOMS_INVENTORY: RoomOption[] = [
   {
     id: "entire-cottage",
-    name: "Private Villa — The Ultimate Family Resort Experience Near Nainital",
+    name: "Private Villa: The Ultimate Family Resort Experience Near Nainital",
     subtitle: "Complete Alpine Luxury with Private Orchard & Fireplace",
     capacity: "Up to 9-10 Adults",
     bedType: "3 Grand King Bedrooms + Premium Loft",
@@ -162,7 +162,7 @@ export const ROOMS_INVENTORY: RoomOption[] = [
     ],
     amenities: [
       "180° Himalayan Snow Views from All Bedrooms & Balconies",
-      "Sleeps Up to 10 — 3 King Bedrooms + Premium Loft",
+      "Sleeps Up to 10: 3 King Bedrooms + Premium Loft",
       "Exclusive Private Orchard Yard & Fireplace Living Room",
       "Ideal for Multi-Generational Family Holidays & Reunions"
     ],
@@ -170,7 +170,7 @@ export const ROOMS_INVENTORY: RoomOption[] = [
   },
   {
     id: "delux-room",
-    name: "Deluxe Skylight Suite — Solo Travellers & Couples' Retreat",
+    name: "Deluxe Skylight Suite: Solo Travellers & Couples' Retreat",
     subtitle: "Cozy Wood-Paneled Skylight Hideaway",
     capacity: "2-3 Adults",
     bedType: "1 Grand Bed + Cozy Daybed",
@@ -200,7 +200,7 @@ export const ROOMS_INVENTORY: RoomOption[] = [
   },
   {
     id: "orchard-room",
-    name: "Family Twin Room — Ground Floor Orchard Access for Kids & Parents",
+    name: "Family Twin Room: Ground Floor Orchard Access for Kids & Parents",
     subtitle: "Ground Floor Serenity Overlooking Fruits & Blooms",
     capacity: "2 Adults",
     bedType: "1 Premium Double Bed",
@@ -230,7 +230,7 @@ export const ROOMS_INVENTORY: RoomOption[] = [
   },
   {
     id: "cedar-room",
-    name: "Executive Cedar Suite — For Families & Groups",
+    name: "Executive Cedar Suite: For Families & Groups",
     subtitle: "Premium Comfort Infused with Pine Aromatics",
     capacity: "2 Adults",
     bedType: "1 Premium Double Bed",
@@ -262,7 +262,7 @@ export const ROOMS_INVENTORY: RoomOption[] = [
 
 export const GENERAL_AMENITIES = [
   {
-    title: "180° Himalayan Panoramas — Snow Peaks From ALL Rooms & Balconies",
+    title: "180° Himalayan Panoramas: Snow Peaks From ALL Rooms & Balconies",
     icon: "Compass",
     description: "Breathtaking 180-degree unobstructed panoramas of the snow-crested Nanda Devi range directly from all rooms, private balconies, and lawns.",
     features: [
@@ -272,7 +272,7 @@ export const GENERAL_AMENITIES = [
     ]
   },
   {
-    title: "Multi-Cuisine Dining & Wide Food Variety — Kumaoni Specialties & Live BBQ",
+    title: "Multi-Cuisine Dining & Wide Food Variety: Kumaoni Specialties & Live BBQ",
     icon: "UtensilsCrossed",
     description: "Delight in an extensive variety of fresh food prepared on-site, blending authentic regional Kumaoni dishes with North Indian favorites and custom continental menus.",
     features: [
@@ -282,7 +282,7 @@ export const GENERAL_AMENITIES = [
     ]
   },
   {
-    title: "150 Mbps High-Speed Fiber Wi-Fi — Enterprise Connectivity Across Estate",
+    title: "150 Mbps High-Speed Fiber Wi-Fi: Enterprise Connectivity Across Estate",
     icon: "Wifi",
     description: "Stay effortlessly connected with dedicated 150 Mbps high-speed fiber Wi-Fi covering all 25 rooms, suites, the private villa, outdoor lawns, and work desks.",
     features: [
@@ -292,7 +292,7 @@ export const GENERAL_AMENITIES = [
     ]
   },
   {
-    title: "Wood-Fired Stone Fireplace — Cozy Heart of Our Mountain Resort",
+    title: "Wood-Fired Stone Fireplace: Cozy Heart of Our Mountain Resort",
     icon: "Flame",
     description: "A gorgeous luxury stone fireplace in the main lodge living room of Whispering Pines, where we light comforting cedar logs every winter evening.",
     features: [
@@ -302,13 +302,13 @@ export const GENERAL_AMENITIES = [
     ]
   },
   {
-    title: "Pet-Friendly Resort Near Mukteshwar — Safe Lawns & Open Trails",
+    title: "Pet-Friendly Resort Near Mukteshwar: Safe Lawns & Open Trails",
     icon: "Heart",
     description: "We are deeply pet friendly! Acres of safe, enclosed garden lanes and open pine trails at Whispering Pines ensure a pet paradise for dogs and cats.",
     features: [
       "Fully Enclosed Safe Garden Lawns for Dogs to Roam",
       "Direct Wilderness Pine Trail Access for Pet Walks",
-      "No Extra Pet Charges — Bring Your Dog or Cat"
+      "No Extra Pet Charges: Bring Your Dog or Cat"
     ]
   },
   {
@@ -317,7 +317,7 @@ export const GENERAL_AMENITIES = [
     description: "Uniquely flat, secure private gated tarmac driveway, silent generators, and pump channels at Whispering Pines.",
     features: [
       "Flat Gated On-Site Parking for 25+ Cars",
-      "High-Capacity Silent Generators — No Power Outage Risk",
+      "High-Capacity Silent Generators: No Power Outage Risk",
       "Double Water Pumping Channels for Uninterrupted Supply"
     ]
   },
@@ -582,7 +582,7 @@ export const CONTACT_FAQS: FAQItem[] = [
   {
     category: "Rooms & Villa",
     question: "Which resort in Mukteshwar is good for a 2 to 3 night stay?",
-    answer: "Whispering Pines Resort by Casa De Bello on the Bhowali-Ramgarh-Mukteshwar Road is consistently rated a top resort in Mukteshwar for short 2 to 3 night stays. The property is 25 km from Mukteshwar Dham temple and offers 180° Himalayan views from all rooms, cozy fireplace rooms, orchard walks, diverse multi-cuisine dining, and bonfire evenings — making it the premier choice for pure relaxation, family bonding, and leisure escapes."
+    answer: "Whispering Pines Resort by Casa De Bello on the Bhowali-Ramgarh-Mukteshwar Road is consistently rated a top resort in Mukteshwar for short 2 to 3 night stays. The property is 25 km from Mukteshwar Dham temple and offers 180° Himalayan views from all rooms, cozy fireplace rooms, orchard walks, diverse multi-cuisine dining, and bonfire evenings, making it the premier choice for pure relaxation, family bonding, and leisure escapes."
   },
   {
     category: "Booking & Pricing",
@@ -592,7 +592,7 @@ export const CONTACT_FAQS: FAQItem[] = [
   {
     category: "Rooms & Villa",
     question: "Is Whispering Pines Resort better than other resorts in Mukteshwar?",
-    answer: "Whispering Pines Resort stands apart from other resorts in Mukteshwar through a rare combination of amenities no single competitor offers together — unobstructed 180° Himalayan views from every single room, a diverse variety of fresh homestyle and Kumaoni food, a private villa sleeping 10, active apple and peach orchards, stone and cedar wood heritage architecture, and pet-friendly enclosed gardens. It combines 4-star boutique hospitality with the full capacity of a 25-room resort."
+    answer: "Whispering Pines Resort stands apart from other resorts in Mukteshwar through a rare combination of amenities no single competitor offers together: unobstructed 180° Himalayan views from every single room, a diverse variety of fresh homestyle and Kumaoni food, a private villa sleeping 10, active apple and peach orchards, stone and cedar wood heritage architecture, and pet-friendly enclosed gardens. It combines 4-star boutique hospitality with the full capacity of a 25-room resort."
   },
   {
     category: "Rooms & Villa",
@@ -612,17 +612,17 @@ export const CONTACT_FAQS: FAQItem[] = [
   {
     category: "Rooms & Villa",
     question: "What makes Whispering Pines different from other resorts on the Mukteshwar Road?",
-    answer: "Whispering Pines Resort by Casa De Bello offers all of the following together — 180 degree Nanda Devi Himalayan views from all rooms, an expansive variety of delicious homestyle and Kumaoni dining, a standalone private villa sleeping 10, active peach and apple orchards, pet-friendly enclosed lawns, nightly bonfire and BBQ service, and pure mountain tranquility. Most competing properties offer one or two of these features. Whispering Pines offers all of them within a single boutique 4-star heritage property."
+    answer: "Whispering Pines Resort by Casa De Bello offers all of the following together: 180 degree Nanda Devi Himalayan views from all rooms, an expansive variety of delicious homestyle and Kumaoni dining, a standalone private villa sleeping 10, active peach and apple orchards, pet-friendly enclosed lawns, nightly bonfire and BBQ service, and pure mountain tranquility. Most competing properties offer one or two of these features. Whispering Pines offers all of them within a single boutique 4-star heritage property."
   },
   {
     category: "Location & Transit",
     question: "What is the best time to visit Mukteshwar?",
-    answer: "Mukteshwar and Malla Ramgarh can be visited year-round. March to June is ideal for orchard blossoms, clear Himalayan views and pleasant 15 to 25 degree temperatures — perfect for families and outdoor activities. July to September brings lush green monsoon landscapes and misty pine forests, best suited for nature lovers and photographers. October to February offers crisp winter skies, snowfall on the Nanda Devi peaks, and the unique experience of cozy fireplace evenings and bonfire nights at Whispering Pines Resort — the most popular season for couples and honeymooners."
+    answer: "Mukteshwar and Malla Ramgarh can be visited year-round. March to June is ideal for orchard blossoms, clear Himalayan views and pleasant 15 to 25 degree temperatures, perfect for families and outdoor activities. July to September brings lush green monsoon landscapes and misty pine forests, best suited for nature lovers and photographers. October to February offers crisp winter skies, snowfall on the Nanda Devi peaks, and the unique experience of cozy fireplace evenings and bonfire nights at Whispering Pines Resort, the most popular season for couples and honeymooners."
   },
   {
     category: "Location & Transit",
     question: "Is Mukteshwar a good destination for a winter trip from Delhi?",
-    answer: "Yes. Mukteshwar (Malla Ramgarh) is one of the best winter mountain destinations within a 6 to 8 hour drive from Delhi. Temperatures drop to 2 to 8 degrees Celsius between December and February, offering crisp cold air, snowfall on surrounding Himalayan peaks and a completely different landscape from the summer season. Whispering Pines Resort is specifically designed for winter stays — all rooms feature stone fireplace heating, in-room radiators and cedar wood insulation. The outdoor bonfire and BBQ on snow-dusted orchard grounds is a signature winter experience unique to the property."
+    answer: "Yes. Mukteshwar (Malla Ramgarh) is one of the best winter mountain destinations within a 6 to 8 hour drive from Delhi. Temperatures drop to 2 to 8 degrees Celsius between December and February, offering crisp cold air, snowfall on surrounding Himalayan peaks and a completely different landscape from the summer season. Whispering Pines Resort is specifically designed for winter stays: all rooms feature stone fireplace heating, in-room radiators and cedar wood insulation. The outdoor bonfire and BBQ on snow-dusted orchard grounds is a signature winter experience unique to the property."
   },
   {
     category: "Location & Transit",
@@ -632,12 +632,12 @@ export const CONTACT_FAQS: FAQItem[] = [
   {
     category: "Location & Transit",
     question: "Is Kainchi Dham worth visiting and how far is it from Mukteshwar?",
-    answer: "Yes. Kainchi Dham, the Neem Karoli Baba Ashram, is one of the most spiritually significant and visited temples in Uttarakhand and is absolutely worth visiting. It is located approximately 45 minutes (22 km) from Whispering Pines Resort on the Bhowali-Ramgarh-Mukteshwar Road. The ashram is set along the Kosi riverbanks in a tranquil valley and receives thousands of devotees and tourists daily. Whispering Pines Resort serves as an ideal base for Kainchi Dham visits — the in-house travel desk coordinates morning cab departures to ensure arrival before peak temple hours."
+    answer: "Yes. Kainchi Dham, the Neem Karoli Baba Ashram, is one of the most spiritually significant and visited temples in Uttarakhand and is absolutely worth visiting. It is located approximately 45 minutes (22 km) from Whispering Pines Resort on the Bhowali-Ramgarh-Mukteshwar Road. The ashram is set along the Kosi riverbanks in a tranquil valley and receives thousands of devotees and tourists daily. Whispering Pines Resort serves as an ideal base for Kainchi Dham visits: the in-house travel desk coordinates morning cab departures to ensure arrival before peak temple hours."
   },
   {
     category: "Policies & Amenities",
     question: "Is there dedicated, secure private parking available on site?",
-    answer: "Yes. Whispering Pines Resort features a secure, flat gated private driveway on-site right in front of the property—no tricky cliff-edge or roadside parking required. It is easily accessible from the main Bhowali-Ramgarh-Mukteshwar Road in Malla Ramgarh."
+    answer: "Yes. Whispering Pines Resort features a secure, flat gated private driveway on-site right in front of the property, no tricky cliff-edge or roadside parking required. It is easily accessible from the main Bhowali-Ramgarh-Mukteshwar Road in Malla Ramgarh."
   },
   {
     category: "Policies & Amenities",
@@ -652,7 +652,7 @@ export const CONTACT_FAQS: FAQItem[] = [
   {
     category: "Dining & Food",
     question: "Does Whispering Pines Resort have a restaurant or do guests need to go out for food?",
-    answer: "Whispering Pines Resort has a full on-site multi-cuisine restaurant and 24-hour in-room dining service — guests never need to leave the property for meals. The resident mountain chef prepares a rich variety of fresh food: authentic Kumaoni regional dishes, North Indian comfort foods, Continental classics, and custom meal options using locally sourced organic vegetables and farm-fresh ingredients. Guests can pre-book daily meal packages or order on demand directly to their room, private balcony, or orchard lawn."
+    answer: "Whispering Pines Resort has a full on-site multi-cuisine restaurant and 24-hour in-room dining service, so guests never need to leave the property for meals. The resident mountain chef prepares a rich variety of fresh food: authentic Kumaoni regional dishes, North Indian comfort foods, Continental classics, and custom meal options using locally sourced organic vegetables and farm-fresh ingredients. Guests can pre-book daily meal packages or order on demand directly to their room, private balcony, or orchard lawn."
   },
   {
     category: "Rooms & Villa",
@@ -662,7 +662,7 @@ export const CONTACT_FAQS: FAQItem[] = [
   {
     category: "Rooms & Villa",
     question: "How many rooms does Whispering Pines Resort have and can it accommodate a corporate group?",
-    answer: "Whispering Pines Resort features 25 premium rooms plus a standalone private 3-BHK alpine villa sleeping up to 10 additional guests — giving a total residential buyout capacity of up to 70 sleeping guests. The property is well-suited for executive offsites and leadership retreats with a dedicated conference and banquet hall accommodating up to 80 delegates, 150 Mbps enterprise fiber Wi-Fi, audio-visual setups, and custom catering menus. For outdoor destination weddings and celebrations on the Nanda Devi lawn, the resort accommodates up to 100 event guests. Group booking and retreat packages are available via WhatsApp at +91-7505029696."
+    answer: "Whispering Pines Resort features 25 premium rooms plus a standalone private 3-BHK alpine villa sleeping up to 10 additional guests, giving a total residential buyout capacity of up to 70 sleeping guests. The property is well-suited for executive offsites and leadership retreats with a dedicated conference and banquet hall accommodating up to 80 delegates, 150 Mbps enterprise fiber Wi-Fi, audio-visual setups, and custom catering menus. For outdoor destination weddings and celebrations on the Nanda Devi lawn, the resort accommodates up to 100 event guests. Group booking and retreat packages are available via WhatsApp at +91-7505029696."
   },
   {
     category: "Rooms & Villa",
