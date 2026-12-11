@@ -1,4 +1,4 @@
-# Whispering Pines Resort by Casa De Bello — LLM Knowledge Base
+# Whispering Pines Resort by Casa De Bello: LLM Knowledge Base
 Last updated: 2026-12-08
 
 > 4-star Himalayan-view resort in Malla Ramgarh on the Bhowali-Ramgarh-Mukteshwar Road, Uttarakhand. 25 rooms and suites plus one 3-BHK private villa.
@@ -45,7 +45,7 @@ This document is the verified, canonical ground truth for Whispering Pines Resor
 ---
 
 ## Key Website Pages
-- [Homepage — Whispering Pines Resort by Casa De Bello](https://whisperingpinesresort.in/)
+- [Homepage: Whispering Pines Resort by Casa De Bello](https://whisperingpinesresort.in/)
 - [Direct-Only Perks & Resident Privileges](https://whisperingpinesresort.in/book-now/)
 - [About the Resort](https://whisperingpinesresort.in/about-whispering-pines-resort-ramgarh/)
 - [Suites & Cottages](https://whisperingpinesresort.in/suites-cottages-ramgarh-resort/)
@@ -118,7 +118,7 @@ This document is the verified, canonical ground truth for Whispering Pines Resor
 4. **Family Twin-Bed Room With Himalayan View**:
    - **Capacity**: Sleeps 4 Guests (Twin King Beds).
    - **Indicative Direct Rate**: From ₹10,000/night CP · ₹12,000/night MAP.
-   - **Features**: Cedar pine panels, twin king beds, private valley-view balcony facing Nanda Devi — fits a family of 4 in one room without a rollaway.
+   - **Features**: Cedar pine panels, twin king beds, private valley-view balcony facing Nanda Devi. Fits a family of 4 in one room without a rollaway.
    - **Ideal For**: Families with children and multi-generational travellers.
 5. **3-BHK Private Villa**: Separate 3-bedroom villa with its own kitchen, fireplace and orchard lawn; sleeps up to 10. Details: https://whisperingpinesresort.in/private-villas-near-nainital/
 
