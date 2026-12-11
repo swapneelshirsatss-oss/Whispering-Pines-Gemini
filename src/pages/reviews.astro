@@ -4,11 +4,36 @@ import Breadcrumbs from "../components/Breadcrumbs.astro";
 import ReviewsHeader from "../components/ReviewsHeader.astro";
 import TestimonialList from "../components/TestimonialList";
 import RecentBookingNotification from "../components/RecentBookingNotification";
+import FAQAccordion from "../components/FAQAccordion";
+
+const reviewFaqs = [
+  {
+    question: "What is Whispering Pines Resort's Google rating?",
+    answer: "Whispering Pines Resort by Casa De Bello is rated 4.6 out of 5 on Google from 440+ reviews. The full set of reviews is on the resort's Google Maps listing.",
+  },
+  {
+    question: 'What do guests like most about Whispering Pines?',
+    answer: 'Guests most often mention the 180° Nanda Devi and Trishul views from every room, the warm Kumaoni staff, freshly cooked food, and the quiet fruit-orchard grounds in Malla Ramgarh, away from the Nainital Mall Road crowds.',
+  },
+  {
+    question: 'Is Whispering Pines good for families and elderly parents?',
+    answer: 'Yes. Families mention clean, spacious rooms, step-free ground-floor rooms for elderly parents, pure-veg and satvik meals on request, and gated parking for 25+ cars. Kainchi Dham is 22 km, about 45 minutes, away.',
+  },
+  {
+    question: 'Is Whispering Pines good for couples?',
+    answer: 'Couples often mention sunrise views of Nanda Devi and Trishul from their balconies, evening bonfires and Kumaoni meals. Rooms are heated, with 24/7 hot water, generator backup and 150 Mbps fiber Wi-Fi.',
+  },
+  {
+    question: 'How do I book the rooms guests review?',
+    answer: 'Call or WhatsApp the front desk on +91 75050 29696, or use the Book Now page. Booking direct saves up to 20% compared with booking sites.',
+  },
+];
 ---
 
 <Layout 
   title="Guest Reviews (4.6★ / 440+) | Whispering Pines Mukteshwar" 
   description="Read 440+ verified Google reviews (4.6★) for Whispering Pines Resort near Mukteshwar (Malla Ramgarh): 180° views, Kumaoni food, service & family stays."
+  faqs={reviewFaqs}
 >
   {/* No page-level schema: Layout prints the sitewide #hotel with the 4.6 / 440 Google rating. Self-serving
      Review markup was removed 28 Nov 2026 (Google ignores it; the three names were not in TESTIMONIALS). */}
@@ -87,6 +112,13 @@ import RecentBookingNotification from "../components/RecentBookingNotification";
         </div>
       </div>
     </section>
+
+    <FAQAccordion
+      client:visible
+      faqs={reviewFaqs}
+      title="Guest Reviews: Common Questions"
+      description="Google rating, what guests mention most, and how to book direct."
+    />
 
     <RecentBookingNotification client:idle />
   </div>

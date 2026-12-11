@@ -510,6 +510,31 @@ const corporateSchema = {
           </p>
         </div>
 
+        {/* Capacity table: the extractable summary of the cards below */}
+        <div class="max-w-4xl mx-auto mb-12 overflow-x-auto rounded-sm border border-[#8A6F4A]/25 bg-white">
+          <table class="w-full min-w-[560px] text-left text-sm">
+            <caption class="sr-only">Corporate offsite spaces at Whispering Pines Resort, Mukteshwar: setting, capacity and best use</caption>
+            <thead class="bg-[#0E2C21] text-[#FAF9F6] font-sans text-xs uppercase tracking-wider">
+              <tr>
+                <th scope="col" class="px-4 py-3">Space</th>
+                <th scope="col" class="px-4 py-3">Setting</th>
+                <th scope="col" class="px-4 py-3">Capacity</th>
+                <th scope="col" class="px-4 py-3">Best for</th>
+              </tr>
+            </thead>
+            <tbody class="text-[#44564E]">
+              {WORKSPACES.map((v) => (
+                <tr class="border-t border-[#8A6F4A]/15">
+                  <th scope="row" class="px-4 py-3 font-semibold text-[#0E2C21]">{v.name}</th>
+                  <td class="px-4 py-3">{v.setting}</td>
+                  <td class="px-4 py-3">{v.capacity}</td>
+                  <td class="px-4 py-3">{v.bestFor}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
         {/* 4 Clean Cards */}
         <div class="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-10">
           {WORKSPACES.map((space) => (

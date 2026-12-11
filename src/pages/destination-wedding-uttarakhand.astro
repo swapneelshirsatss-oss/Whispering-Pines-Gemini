@@ -74,6 +74,14 @@ const VENUES = [
   }
 ];
 
+// Capacity table rows. Numbers match the FAQ answers and the client profile (lawn 100, terrace 30-50, hall 80, buyout sleeps 70).
+const VENUE_CAPACITY = [
+  { title: "Nanda Devi Lawn", setting: "Open-air, 2,200 sq ft", capacity: "Up to 100 guests", bestFor: "Pheras, jaimala and receptions" },
+  { title: "Pine Orchard Terrace", setting: "Open-air terrace", capacity: "30–50 guests", bestFor: "Mehndi, haldi and cocktails" },
+  { title: "Banquet hall", setting: "Heated indoor hall", capacity: "Up to 80 seated", bestFor: "Indoor receptions and weather backup" },
+  { title: "25 rooms + 3-BHK villa", setting: "Full-resort buyout", capacity: "Sleeps up to 70", bestFor: "Overnight stay for the wedding party" },
+];
+
 // Host Experience Pillars
 const HOST_PILLARS = [
   {
@@ -545,6 +553,31 @@ const venueSchema = {
           <p class="font-sans text-sm sm:text-base text-[#2C3531]/75 font-light leading-relaxed">
             From sunrise prayer gatherings to moonlit sangeet galas, our distinct event spaces harmonize alpine natural beauty with effortless ceremonial flow.
           </p>
+        </div>
+
+        {/* Capacity table: the extractable summary of the cards below */}
+        <div class="max-w-4xl mx-auto mb-12 overflow-x-auto rounded-sm border border-[#8A6F4A]/25 bg-white">
+          <table class="w-full min-w-[560px] text-left text-sm">
+            <caption class="sr-only">Wedding venues at Whispering Pines Resort, Mukteshwar: setting, capacity and best use</caption>
+            <thead class="bg-[#0E2C21] text-[#FAF9F6] font-sans text-xs uppercase tracking-wider">
+              <tr>
+                <th scope="col" class="px-4 py-3">Space</th>
+                <th scope="col" class="px-4 py-3">Setting</th>
+                <th scope="col" class="px-4 py-3">Capacity</th>
+                <th scope="col" class="px-4 py-3">Best for</th>
+              </tr>
+            </thead>
+            <tbody class="text-[#44564E]">
+              {VENUE_CAPACITY.map((v) => (
+                <tr class="border-t border-[#8A6F4A]/15">
+                  <th scope="row" class="px-4 py-3 font-semibold text-[#0E2C21]">{v.title}</th>
+                  <td class="px-4 py-3">{v.setting}</td>
+                  <td class="px-4 py-3">{v.capacity}</td>
+                  <td class="px-4 py-3">{v.bestFor}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
         </div>
 
         {/* 4 Venues Grid */}
@@ -1087,7 +1120,7 @@ const venueSchema = {
                 </span>
               </summary>
               <div class="pt-4 pr-6 sm:pr-12">
-                <p class="font-sans text-sm sm:text-base text-[#2C3531]/80 font-light leading-relaxed">
+                <p class="speakable-faq-answer font-sans text-sm sm:text-base text-[#2C3531]/80 font-light leading-relaxed">
                   {faq.answer}
                 </p>
               </div>
