@@ -1,7 +1,7 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import CorporateInquiryForm from '../components/CorporateInquiryForm';
-import FAQAccordion from '../components/FAQAccordion';
+import FAQAccordion from '../components/FAQAccordion.astro';
 import { 
   Building2, 
   MapPin, 
@@ -870,7 +870,6 @@ const corporateSchema = {
 
     {/* Corporate FAQs (visible; Layout prints the matching FAQPage schema) */}
     <FAQAccordion
-      client:visible
       faqs={corporateFaqs}
       title="Corporate Offsites in Mukteshwar: Questions HR Teams Ask"
       description="Hall capacity, overnight delegates, distance from Delhi, Wi-Fi, activities and quotes."

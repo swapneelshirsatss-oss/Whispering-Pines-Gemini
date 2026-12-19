@@ -1,9 +1,8 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Breadcrumbs from "../components/Breadcrumbs.astro";
-import RecentBookingNotification from "../components/RecentBookingNotification";
 import DirectVsOtaTable from "../components/DirectVsOtaTable.astro";
-import FAQAccordion from "../components/FAQAccordion";
+import FAQAccordion from "../components/FAQAccordion.astro";
 import { Image } from 'astro:assets';
 import { BOOKING_ENGINE_URL, generateWhatsAppLink } from '../data';
 import deluxeRoomImgSrc from '../assets/images/rooms/Deluxe-Rooms-with-Himalayan-View.avif';
@@ -255,7 +254,6 @@ const roomFaqs = [
 
       {/* Room FAQs (visible; Layout prints the matching FAQPage schema) */}
       <FAQAccordion
-        client:visible
         faqs={roomFaqs}
         title="Rooms in Mukteshwar: Questions We Get Asked"
         description="Room types, family rooms, tariff, check-in, pets and distances."
@@ -294,7 +292,6 @@ const roomFaqs = [
       </section>
 
     </div>
-    <RecentBookingNotification client:idle />
   </div>
   <script type="application/ld+json" slot="head" set:html={JSON.stringify({
     "@context": "https://schema.org",

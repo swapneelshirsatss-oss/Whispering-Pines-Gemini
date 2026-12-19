@@ -2,8 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import Breadcrumbs from "../components/Breadcrumbs.astro";
 import RoomInventoryList from "../components/RoomInventoryList";
-import RecentBookingNotification from "../components/RecentBookingNotification";
-import FAQAccordion from "../components/FAQAccordion";
+import FAQAccordion from "../components/FAQAccordion.astro";
 import DirectVsOtaTable from "../components/DirectVsOtaTable.astro";
 import { Home, Trees, ShieldCheck, Heart } from "lucide-react";
 
@@ -233,7 +232,6 @@ const waVilla = "https://wa.me/917505029696?text=" + encodeURIComponent("Hi, I'd
 
       {/* Villa FAQs (visible; Layout prints the matching FAQPage schema) */}
       <FAQAccordion
-        client:visible
         faqs={villaFaqs}
         title="Private Villa Near Nainital: Questions We Get Asked"
         description="Capacity, pets, distance from Nainital, price and what's included."
@@ -257,7 +255,6 @@ const waVilla = "https://wa.me/917505029696?text=" + encodeURIComponent("Hi, I'd
       <DirectVsOtaTable className="my-8" />
 
     </div>
-    <RecentBookingNotification client:idle />
   </div>
   <script type="application/ld+json" slot="head" set:html={JSON.stringify({
   "@context": "https://schema.org",

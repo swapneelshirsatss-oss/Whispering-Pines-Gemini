@@ -3,8 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import Breadcrumbs from "../components/Breadcrumbs.astro";
 import AmenitiesList from "../components/AmenitiesList.astro";
 import SEOAmenitiesContent from "../components/SEOAmenitiesContent.astro";
-import RecentBookingNotification from "../components/RecentBookingNotification";
-import FAQAccordion from "../components/FAQAccordion";
+import FAQAccordion from "../components/FAQAccordion.astro";
 
 const intro = "Whispering Pines is a 4-star resort at 1,780 m in Malla Ramgarh, 25 km from Mukteshwar. Every room has a 180° Himalayan view. Amenities include private fruit orchards, a 2,200 sq ft Nanda Devi lawn, 150 Mbps fibre Wi-Fi, an in-house Kumaoni and multi-cuisine restaurant, bonfire evenings, heated rooms and pet-friendly lawns.";
 
@@ -49,13 +48,11 @@ const amenityFaqs = [
       <AmenitiesList hideLink={true} asH1={true} title="Amenities at Our Luxury Resort in Mukteshwar" intro={intro} />
       <SEOAmenitiesContent />
       <FAQAccordion
-        client:visible
         faqs={amenityFaqs}
         title="Resort Amenities: Questions We Get Asked"
         description="Wi-Fi, winter warmth, pets, children and parking."
       />
     </div>
-    <RecentBookingNotification client:idle />
   </div>
   <script type="application/ld+json" slot="head" set:html={JSON.stringify({
     "@context": "https://schema.org",

@@ -4,8 +4,7 @@ import Breadcrumbs from "../components/Breadcrumbs.astro";
 import AboutSection from "../components/AboutSection.astro";
 import HostFieldNote from "../components/HostFieldNote.astro";
 import SEOAboutContent from "../components/SEOAboutContent.astro";
-import RecentBookingNotification from "../components/RecentBookingNotification";
-import FAQAccordion from "../components/FAQAccordion";
+import FAQAccordion from "../components/FAQAccordion.astro";
 
 import balconyViewImg from "../assets/images/Whispering-pines-balcony-view-nanital.avif?url";
 import villaImg from "../assets/images/villa_in_nanital.avif?url";
@@ -209,12 +208,10 @@ const aboutFaqs = [
       <HostFieldNote className="my-8" />
       <SEOAboutContent />
       <FAQAccordion
-        client:visible
         faqs={aboutFaqs}
         title="About Whispering Pines: Questions We Get Asked"
         description="Management, location, star rating and direct booking."
       />
     </div>
-    <RecentBookingNotification client:idle />
   </div>
 </Layout>

@@ -3,8 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import Breadcrumbs from "../components/Breadcrumbs.astro";
 import ServicesSection from "../components/ServicesSection.astro";
 import SEOServicesContent from "../components/SEOServicesContent.astro";
-import RecentBookingNotification from "../components/RecentBookingNotification";
-import FAQAccordion from "../components/FAQAccordion";
+import FAQAccordion from "../components/FAQAccordion.astro";
 
 const intro = "Whispering Pines Resort in Malla Ramgarh, near Mukteshwar, has a 24-hour front desk and an in-house restaurant serving Kumaoni, Punjabi, North Indian and multi-cuisine meals. The travel desk arranges cabs, day trips and Kathgodam or Pantnagar transfers. Butler service is on request, a doctor is on call, and the banquet hall seats up to 80.";
 
@@ -92,13 +91,11 @@ const serviceFaqs = [
 
       <SEOServicesContent />
       <FAQAccordion
-        client:visible
         faqs={serviceFaqs}
         title="Resort Services: Questions We Get Asked"
         description="Dining, station pickups, front desk hours, sightseeing, medical help and meetings."
       />
     </div>
-    <RecentBookingNotification client:idle />
   </div>
   <script type="application/ld+json" slot="head" set:html={JSON.stringify({
     "@context": "https://schema.org",

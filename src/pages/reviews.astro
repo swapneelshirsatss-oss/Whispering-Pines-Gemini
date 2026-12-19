@@ -3,8 +3,7 @@ import Layout from '../layouts/Layout.astro';
 import Breadcrumbs from "../components/Breadcrumbs.astro";
 import ReviewsHeader from "../components/ReviewsHeader.astro";
 import TestimonialList from "../components/TestimonialList";
-import RecentBookingNotification from "../components/RecentBookingNotification";
-import FAQAccordion from "../components/FAQAccordion";
+import FAQAccordion from "../components/FAQAccordion.astro";
 
 const reviewFaqs = [
   {
@@ -114,12 +113,10 @@ const reviewFaqs = [
     </section>
 
     <FAQAccordion
-      client:visible
       faqs={reviewFaqs}
       title="Guest Reviews: Common Questions"
       description="Google rating, what guests mention most, and how to book direct."
     />
 
-    <RecentBookingNotification client:idle />
   </div>
 </Layout>
