@@ -8,9 +8,9 @@ import ResortLodgingSchema from '../components/ResortLodgingSchema.astro';
 import Breadcrumbs from "../components/Breadcrumbs.astro";
 import LuxuryHome from "../components/home/LuxuryHome.astro";
 import HostFieldNote from "../components/HostFieldNote.astro";
-import BlogCarousel from "../components/BlogCarousel";
+import BlogCarousel from "../components/BlogCarousel.astro";
 import { BLOG_CARDS } from "../data/blogPosts";
-import FAQAccordion from "../components/FAQAccordion";
+import FAQAccordion from "../components/FAQAccordion.astro";
 ---
 
 <Layout
@@ -28,9 +28,9 @@ import FAQAccordion from "../components/FAQAccordion";
       {/* Verified resident host note (E-E-A-T) */}
       <HostFieldNote />
 
-      <BlogCarousel posts={BLOG_CARDS} client:visible />
+      <BlogCarousel posts={BLOG_CARDS} />
 
-      <FAQAccordion client:visible />
+      <FAQAccordion />
     </div>
   </div>
 </Layout>

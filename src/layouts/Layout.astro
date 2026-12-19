@@ -2,7 +2,7 @@
 import '../styles/global.css';
 import BreadcrumbSchema, { type BreadcrumbItem } from '../components/BreadcrumbSchema.astro';
 import SpeakableSchema from '../components/SpeakableSchema.astro';
-import Navbar from '../components/Navbar.tsx';
+import Navbar from '../components/Navbar.astro';
 import FooterSection from '../components/FooterSection.astro';
 import Logo from '../components/Logo.astro';
 import StickyDirectBookingBar from '../components/StickyDirectBookingBar.astro';
@@ -237,8 +237,9 @@ const ogImage = image ? (image.startsWith('http') ? image : `${siteBase}${image.
     <link rel="alternate" type="text/markdown" href="/llms-full.txt" title="Whispering Pines Resort Full LLM Knowledge Base" />
 
     <!-- Official Google publisher script -->
-    {/* Google News publisher script: useless on ad landing pages, so skipped there. */}
-    {!landing && (
+    {/* Google News publisher script: loaded up front on blog pages only. Elsewhere Navbar.astro
+        fetches it when the mobile menu (which holds the preferred-source button) first opens. */}
+    {!landing && Astro.url.pathname.startsWith('/blog/') && (
       <Fragment>
         <link rel="preconnect" href="https://news.google.com" />
         <script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
@@ -274,7 +275,7 @@ const ogImage = image ? (image.startsWith('http') ? image : `${siteBase}${image.
     <div class="bg-[#FAF9F6] min-h-screen flex flex-col">
       {/* Ads landing pages (LandingLayout) get a logo + Call header with no React island. */}
       {landing ? <LandingHeader /> : (
-        <Navbar client:idle overlay={Astro.url.pathname === '/'}>
+        <Navbar overlay={Astro.url.pathname === '/'}>
           <Logo />
         </Navbar>
       )}

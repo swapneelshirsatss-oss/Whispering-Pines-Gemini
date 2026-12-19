@@ -5,8 +5,7 @@ import LocalExperiencesList from "../components/LocalExperiencesList.astro";
 import SlowLivingRhythm from "../components/SlowLivingRhythm.astro";
 import SEOExperiencesContent from "../components/SEOExperiencesContent.astro";
 import DistanceTransitMatrix from "../components/DistanceTransitMatrix.astro";
-import RecentBookingNotification from "../components/RecentBookingNotification";
-import FAQAccordion from "../components/FAQAccordion";
+import FAQAccordion from "../components/FAQAccordion.astro";
 
 const intro = "The top things to do near Mukteshwar and Ramgarh are Kainchi Dham Ashram (22 km, about 45 min from Whispering Pines), Mukteshwar Dham temple and Chauli Ki Jali (25 km, 45–50 min), Bhalu Gaad Waterfall (16 km, 35 min), Naini Lake in Nainital (26 km, 55 min) and Bhimtal Lake (26 km, 50 min).";
 
@@ -64,13 +63,11 @@ const thingsFaqs = [
 
       <SEOExperiencesContent />
       <FAQAccordion
-        client:visible
         faqs={thingsFaqs}
         title="Things to Do Near Mukteshwar: Questions We Get Asked"
         description="Distances to Kainchi Dham, Mukteshwar Dham, Bhalu Gaad, Nainital and Bhimtal, and day trips."
       />
     </div>
-    <RecentBookingNotification client:idle />
   </div>
   <script type="application/ld+json" slot="head" set:html={JSON.stringify({
     "@context": "https://schema.org",

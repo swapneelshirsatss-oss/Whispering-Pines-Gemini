@@ -2,7 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import { MapPin, Phone, Mail, MessageCircle, Clock, Briefcase } from "lucide-react";
 import { RESORT_CONTACT, CONTACT_FAQS } from "../data";
-import FAQAccordion from "../components/FAQAccordion";
+import FAQAccordion from "../components/FAQAccordion.astro";
 import DistanceTransitMatrix from "../components/DistanceTransitMatrix.astro";
 import HostFieldNote from "../components/HostFieldNote.astro";
 ---
@@ -223,8 +223,7 @@ import HostFieldNote from "../components/HostFieldNote.astro";
     />
 
     {/* FAQ Section included here */}
-    <FAQAccordion 
-      client:visible
+    <FAQAccordion
       faqs={CONTACT_FAQS} 
       title="Frequently Asked Questions About Booking & Reaching the Resort"
       description="Everything you need to know about our location in Ramgarh, resort amenities, room types, pet policy, and direct booking benefits."
