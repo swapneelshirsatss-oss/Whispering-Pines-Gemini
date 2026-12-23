@@ -1809,7 +1809,7 @@ export const BLOG_POSTS: BlogPostData[] = [
           "name": "Is Whispering Pines a good resort near Nainital for families, couples and tourists?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Rated 4.6★ from 440 verified Google reviews, Whispering Pines Resort by Casa De Bello in Malla Ramgarh offers 25 Himalayan-view rooms across four categories (Deluxe, Premium, Cottage and Family Twin-Bed) from ₹3,500 CP, 150 Mbps fiber Wi-Fi, kids play area, and pet-friendly fruit orchards."
+            "text": "Yes. Rated 4.6★ from 440 verified Google reviews (guest reviews), Whispering Pines Resort by Casa De Bello offers 180° Nanda Devi views across 25 rooms (Deluxe, Premium, Cottage and Family Twin-Bed), kids play area, indoor games, 150 Mbps Wi-Fi, and pet-friendly fruit orchards."
           }
         },
         {
@@ -1817,7 +1817,7 @@ export const BLOG_POSTS: BlogPostData[] = [
           "name": "How far is Whispering Pines Resort from Nainital Mall Road?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The resort is located 26 km (~55 minutes drive) from Nainital Mall Road via the scenic Bhowali-Ramgarh road, giving guests peaceful mountain luxury away from city traffic and parking congestion."
+            "text": "The resort is 26 km from Nainital Mall Road, about 55 minutes by car via the paved Bhowali-Ramgarh road. View map and directions on our contact page."
           }
         },
         {
@@ -1825,7 +1825,7 @@ export const BLOG_POSTS: BlogPostData[] = [
           "name": "How far is the resort from Kainchi Dham?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Whispering Pines Resort is situated 22 km (~45-minute drive) from Neem Karoli Baba Ashram at Kainchi Dham."
+            "text": "Whispering Pines is 22 km (~45-minute drive) from Kainchi Dham Ashram."
           }
         }
       ]
@@ -2138,7 +2138,7 @@ export const BLOG_POSTS: BlogPostData[] = [
           "name": "Which 4-star resort is near Kainchi Dham Ashram?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Whispering Pines Resort by Casa De Bello in Malla Ramgarh (1,780 m altitude) is a 4-star mountain resort 22 km (45 minutes) from Neem Karoli Baba Ashram, Kainchi Dham. Rooms start from ₹3,500/night CP (ex-GST) across four Himalayan-view categories, with pure veg/satvik dining, step-free senior rooms, parking for 25+ cars, and up to 20% off direct via 075050 29696."
+            "text": "Whispering Pines Resort by Casa De Bello in Malla Ramgarh (1,780 m altitude) is a 4-star mountain resort 22 km (45 minutes) from Neem Karoli Baba Ashram, Kainchi Dham. Rooms start from ₹3,500/night CP (ex-GST) across four Himalayan-view categories, with step-free senior rooms, pure veg/Satvik dining, free parking for 25+ cars, and up to 20% off direct via 075050 29696. Leave by 7:30 AM for a quiet morning darshan."
           }
         },
         {
@@ -2959,7 +2959,7 @@ export const BLOG_POSTS: BlogPostData[] = [
           "name": "Which resort in Mukteshwar, Uttarakhand is good for families?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The Family Twin-Bed Room With Himalayan View fits a family of 4 together (twin king beds + valley balcony), while Cottage Rooms With Himalayan View give step-free garden sit-out access for older guests. Larger groups of up to 10 can also book the standalone 3-BHK estate."
+            "text": "Whispering Pines offers Family Twin-Bed Rooms With Himalayan View (twin king beds and a valley balcony sleeping 4 together) plus Cottage Rooms With Himalayan View for step-free garden access, alongside enclosed lawns and a kids play area."
           }
         },
         {
@@ -2983,7 +2983,7 @@ export const BLOG_POSTS: BlogPostData[] = [
           "name": "Is there a pet-friendly resort near Mukteshwar?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Whispering Pines Resort by Casa De Bello on the Bhowali-Ramgarh-Mukteshwar Road is fully pet-friendly, with enclosed orchard lawns where dogs can roam safely and zero extra pet surcharge."
+            "text": "Yes. Whispering Pines is fully pet-friendly, with enclosed orchard lawns where dogs can run and no pet fee."
           }
         },
         {
