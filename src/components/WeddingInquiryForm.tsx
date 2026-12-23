@@ -1,6 +1,7 @@
-import React, { useState } from "react";
-import { Calendar, Users, Phone, Mail, User, MessageSquare, Send, CheckCircle2, ShieldCheck, Sparkles, ArrowRight } from "lucide-react";
+import React, { useEffect, useRef, useState } from "react";
+import { Calendar, Users, Phone, Mail, User, MessageSquare, Send, ShieldCheck, Sparkles, ArrowRight } from "lucide-react";
 import { trackAdsConversion } from "../utils/analytics";
+import { NOT_BLANK_PATTERN, PHONE_HINT, PHONE_PATTERN, localToday } from "../utils/enquiryForm";
 
 interface WeddingFormData {
   fullName: string;
@@ -22,7 +23,19 @@ export default function WeddingInquiryForm() {
   });
 
   const [submitted, setSubmitted] = useState(false);
-  const [isSubmitting, setIsSubmitting] = useState(false);
+  const [minDate, setMinDate] = useState<string>();
+  const rootRef = useRef<HTMLDivElement>(null);
+  const headingRef = useRef<HTMLHeadingElement>(null);
+
+  // Set after mount: the page is prerendered, so a date computed during render would be the build date.
+  useEffect(() => setMinDate(localToday()), []);
+
+  // The confirmation is much shorter than the form, so on a phone it would otherwise sit above the screen.
+  useEffect(() => {
+    if (!submitted) return;
+    rootRef.current?.scrollIntoView({ block: "start" });
+    headingRef.current?.focus({ preventScroll: true });
+  }, [submitted]);
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {
     const { name, value } = e.target;
@@ -41,9 +54,10 @@ export default function WeddingInquiryForm() {
 I look forward to discussing the bridal villa allocation and customized wedding proposal.`;
   };
 
+  const whatsAppUrl = () => `https://wa.me/917505029696?text=${encodeURIComponent(constructWhatsAppMessage(formData))}`;
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    setIsSubmitting(true);
 
     // Track conversion in Google Ads / GTM
     trackAdsConversion("generate_lead", "wedding", "wedding_proposal_submission", {
@@ -51,22 +65,13 @@ I look forward to discussing the bridal villa allocation and customized wedding 
       conversion_type: "whatsapp",
     });
 
-    const waText = constructWhatsAppMessage(formData);
-    const waUrl = `https://wa.me/917505029696?text=${encodeURIComponent(waText)}`;
-
-    setTimeout(() => {
-      setIsSubmitting(false);
-      setSubmitted(true);
-
-      // Open WhatsApp in a new tab so guest communicates directly with the wedding team
-      if (typeof window !== "undefined") {
-        window.open(waUrl, "_blank", "noopener,noreferrer");
-      }
-    }, 600);
+    // Open WhatsApp inside the tap itself: phone browsers can block a window opened later from a timer.
+    window.open(whatsAppUrl(), "_blank", "noopener,noreferrer");
+    setSubmitted(true);
   };
 
   return (
-    <div id="wedding-inquiry" className="relative scroll-mt-24">
+    <div ref={rootRef} id="wedding-inquiry" className="relative scroll-mt-24">
       {/* Editorial Container with Subtle Alabaster Texture & Hairline Border */}
       <div className="bg-white border border-[#0E2C21]/10 rounded-sm p-6 sm:p-10 lg:p-12 shadow-md relative overflow-hidden">
         {/* Decorative Golden Top Accent */}
@@ -75,19 +80,39 @@ I look forward to discussing the bridal villa allocation and customized wedding 
         {submitted ? (
           <div className="py-10 text-center space-y-6 animate-fade-in">
             <div className="w-16 h-16 bg-[#0E2C21]/10 rounded-full flex items-center justify-center mx-auto text-[#0E2C21]">
-              <CheckCircle2 className="w-9 h-9 text-[#0E2C21]" />
+              <Send className="w-8 h-8 text-[#0E2C21]" />
             </div>
 
             <div className="space-y-3 max-w-lg mx-auto">
               <span className="font-sans text-xs text-[#B0966D] uppercase tracking-[0.2em] font-semibold block">
-                Inquiry Received · Priority Allocation
+                One Last Step
               </span>
-              <h3 className="font-display text-2xl sm:text-3xl font-medium text-[#0E2C21]">
-                Thank You, {formData.fullName || "Guest"}
+              <h3 ref={headingRef} tabIndex={-1} className="font-display text-2xl sm:text-3xl font-medium text-[#0E2C21] focus:outline-none">
+                Press Send in WhatsApp, {formData.fullName || "Guest"}
               </h3>
               <p className="text-sm text-[#2C3531]/80 leading-relaxed font-sans">
-                Your wedding proposal request has been logged with our direct event desk. Our dedicated Casa De Bello wedding director is preparing dates and customized buyout details.
+                Your wedding details are filled in and ready in WhatsApp. They reach our event desk only once you press Send there. If WhatsApp did not open, use the button below.
               </p>
+            </div>
+
+            <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
+              {/* A button, not a wa.me link: GTM counts wa.me link clicks, and this lead was already counted on submit. */}
+              <button
+                type="button"
+                onClick={() => window.location.assign(whatsAppUrl())}
+                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-sm bg-[#0E2C21] hover:bg-[#193F30] text-white text-xs font-sans uppercase tracking-[0.1em] font-semibold transition-colors cursor-pointer duration-300 shadow-sm"
+              >
+                <svg className="w-4 h-4 shrink-0 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.116.554 4.1 1.523 5.823L0 24l6.344-1.498A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.792 9.792 0 01-5.002-1.374l-.359-.213-3.765.889.953-3.676-.234-.376A9.794 9.794 0 012.182 12C2.182 6.574 6.574 2.182 12 2.182S21.818 6.574 21.818 12 17.426 21.818 12 21.818z"/></svg>
+                <span>Open WhatsApp</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => setSubmitted(false)}
+                className="w-full sm:w-auto px-6 py-3.5 rounded-full border border-[#0E2C21]/20 hover:border-[#0E2C21] text-[#0E2C21] text-xs font-sans uppercase tracking-[0.1em] font-semibold transition-all duration-200"
+              >
+                Edit My Details
+              </button>
             </div>
 
             {/* Host Perks Banner in Confirmation */}
@@ -101,26 +126,6 @@ I look forward to discussing the bridal villa allocation and customized wedding 
                   Direct inquiries receive priority bridal villa allocation and a complimentary on-site menu tasting session.
                 </p>
               </div>
-            </div>
-
-            <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
-              <a
-                href={`https://wa.me/917505029696?text=${encodeURIComponent(constructWhatsAppMessage(formData))}`}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-sm bg-[#0E2C21] hover:bg-[#193F30] text-white text-xs font-sans uppercase tracking-[0.1em] font-semibold transition-colors duration-300 shadow-sm"
-              >
-                <svg className="w-4 h-4 shrink-0 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.116.554 4.1 1.523 5.823L0 24l6.344-1.498A11.93 11.93 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.792 9.792 0 01-5.002-1.374l-.359-.213-3.765.889.953-3.676-.234-.376A9.794 9.794 0 012.182 12C2.182 6.574 6.574 2.182 12 2.182S21.818 6.574 21.818 12 17.426 21.818 12 21.818z"/></svg>
-                <span>Chat on WhatsApp Directly</span>
-              </a>
-
-              <button
-                type="button"
-                onClick={() => setSubmitted(false)}
-                className="w-full sm:w-auto px-6 py-3.5 rounded-full border border-[#0E2C21]/20 hover:border-[#0E2C21] text-[#0E2C21] text-xs font-sans uppercase tracking-[0.1em] font-semibold transition-all duration-200"
-              >
-                Submit Another Request
-              </button>
             </div>
           </div>
         ) : (
@@ -140,6 +145,8 @@ I look forward to discussing the bridal villa allocation and customized wedding 
                     id="fullName"
                     name="fullName"
                     required
+                    pattern={NOT_BLANK_PATTERN}
+                    title="Please enter a name."
                     value={formData.fullName}
                     onChange={handleChange}
                     placeholder="e.g. Radhika Sharma & Vikram Mehta"
@@ -162,6 +169,9 @@ I look forward to discussing the bridal villa allocation and customized wedding 
                     id="phone"
                     name="phone"
                     required
+                    pattern={PHONE_PATTERN}
+                    title={PHONE_HINT}
+                    autoComplete="tel"
                     value={formData.phone}
                     onChange={handleChange}
                     placeholder="+91 98765 43210"
@@ -206,6 +216,7 @@ I look forward to discussing the bridal villa allocation and customized wedding 
                     id="weddingDate"
                     name="weddingDate"
                     required
+                    min={minDate}
                     value={formData.weddingDate}
                     onChange={handleChange}
                     className="w-full pl-10 pr-4 py-3 bg-[#FAF9F6] border border-[#0E2C21]/15 rounded-sm text-sm text-[#2C3531] focus:outline-none focus:border-[#8A6F4A] focus:ring-1 focus:ring-[#7A6038] transition-colors font-sans"
@@ -270,17 +281,10 @@ I look forward to discussing the bridal villa allocation and customized wedding 
             <div className="pt-2">
               <button
                 type="submit"
-                disabled={isSubmitting}
-                className="w-full inline-flex items-center justify-center gap-3 py-4 px-8 rounded-full bg-[#0E2C21] hover:bg-[#193F30] text-[#FAF9F6] text-xs sm:text-sm font-sans uppercase tracking-[0.1em] font-semibold transition-all duration-300 shadow-md focus-ring disabled:opacity-70 cursor-pointer"
+                className="w-full inline-flex items-center justify-center gap-3 py-4 px-8 rounded-full bg-[#0E2C21] hover:bg-[#193F30] text-[#FAF9F6] text-xs sm:text-sm font-sans uppercase tracking-[0.1em] font-semibold transition-all duration-300 shadow-md focus-ring cursor-pointer"
               >
-                {isSubmitting ? (
-                  <span>Preparing Custom Proposal...</span>
-                ) : (
-                  <>
-                    <span>Request Wedding Proposal</span>
-                    <Send className="w-4 h-4 text-[#B0966D]" />
-                  </>
-                )}
+                <span>Request Wedding Proposal</span>
+                <Send className="w-4 h-4 text-[#B0966D]" />
               </button>
             </div>
 
