@@ -12,7 +12,7 @@ interface Props {
   intro?: string;
   /** Shown in the summary panel and in the WhatsApp message. */
   location?: string;
-  /** Prefix for the GTM event labels, so the two pages stay apart in reporting. */
+  /** Sent as `calculator_source` and used in the phone label. The WhatsApp label stays fixed: AGENTS.md lists it in GTM's Ads trigger. */
   source?: string;
   phoneDisplay?: string;
   phoneTel?: string;
@@ -218,7 +218,13 @@ const phoneTrackArgs = JSON.stringify([
     const dayAfter = new Date(tomorrow);
     dayAfter.setDate(tomorrow.getDate() + 1);
 
-    const toDateInputValue = (d) => d.toISOString().split('T')[0];
+    // Local date, not toISOString(): UTC is still "yesterday" in India until 05:30.
+    const toDateInputValue = (d) =>
+      `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    const dayAfterValue = (value) => {
+      const [y, m, d] = value.split('-').map(Number);
+      return toDateInputValue(new Date(y, m - 1, d + 1));
+    };
     if (checkInInput && checkOutInput) {
       checkInInput.value = toDateInputValue(tomorrow);
       checkOutInput.value = toDateInputValue(dayAfter);
@@ -245,6 +251,8 @@ const phoneTrackArgs = JSON.stringify([
       const guests = guestsSelect ? guestsSelect.value : '2 Adults';
 
       const checkInVal = checkInInput.value;
+      // Check-out must be at least one night after a valid check-in.
+      checkOutInput.min = dayAfterValue(checkInVal >= checkInInput.min ? checkInVal : checkInInput.min);
       const checkOutVal = checkOutInput.value;
 
       let nights = 1;
@@ -293,8 +301,11 @@ Please confirm availability and share your best direct rate and photos!`;
 
       if (whatsappBtn) {
         whatsappBtn.onclick = function () {
+          // Blank, past or reversed dates: the browser points at the field; no WhatsApp and no lead event.
+          if (whatsappBtn.form && !whatsappBtn.form.reportValidity()) return;
           if (typeof window.trackBookingConversion === 'function') {
-            window.trackBookingConversion('generate_lead', 'booking', `${CALC_SOURCE}_whatsapp_submit`, {
+            window.trackBookingConversion('generate_lead', 'booking', 'calculator_whatsapp_submit', {
+              calculator_source: CALC_SOURCE,
               conversion_type: 'whatsapp',
               hotel: hotelInfo.name,
               room: selectedRoom,
@@ -314,7 +325,13 @@ Please confirm availability and share your best direct rate and photos!`;
     }
 
     if (roomSelect) roomSelect.addEventListener('change', updateCalculation);
-    if (checkInInput) checkInInput.addEventListener('change', updateCalculation);
+    if (checkInInput) checkInInput.addEventListener('change', function () {
+      // Move check-out along when the new check-in passes it.
+      if (checkInInput.value >= checkInInput.min && checkOutInput && checkOutInput.value && checkOutInput.value <= checkInInput.value) {
+        checkOutInput.value = dayAfterValue(checkInInput.value);
+      }
+      updateCalculation();
+    });
     if (checkOutInput) checkOutInput.addEventListener('change', updateCalculation);
     if (guestsSelect) guestsSelect.addEventListener('change', updateCalculation);
 
