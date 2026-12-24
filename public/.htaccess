@@ -7,7 +7,8 @@ ErrorDocument 404 /404.html
 </IfModule>
 # llms.txt / llms-full.txt are Markdown; agents check the Content-Type
 <FilesMatch "^llms(-full)?\.txt$">
-  ForceType "text/markdown; charset=utf-8"
+  # AddType, not ForceType: LiteSpeed ignores ForceType and sends text/plain
+  AddType text/markdown;charset=UTF-8 .txt
   <IfModule mod_headers.c>
     Header append Vary Accept
   </IfModule>
