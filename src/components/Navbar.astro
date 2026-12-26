@@ -68,7 +68,7 @@ const MENU_CLOSED = "opacity-0 max-h-0 overflow-hidden invisible";
 >
   <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
     <div class="flex items-center justify-between">
-      <a href="/" class="flex items-center gap-2 lg:gap-3 group z-50">
+      <a href="/" class="flex min-w-0 items-center gap-2 lg:gap-3 group z-50">
         <slot />
       </a>
 
@@ -138,7 +138,7 @@ const MENU_CLOSED = "opacity-0 max-h-0 overflow-hidden invisible";
         </a>
       </div>
 
-      <div class="flex items-center gap-1 lg:hidden">
+      <div class="flex shrink-0 items-center gap-1 lg:hidden">
         <a
           href={`tel:${PHONE_TEL}`}
           data-cta="call_header"

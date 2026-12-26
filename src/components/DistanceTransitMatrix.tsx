@@ -234,7 +234,7 @@ export default function DistanceTransitMatrix({
               className="bg-white p-5 rounded-sm border border-[#EAE8E3] shadow-sm hover:shadow-md transition-shadow flex flex-col justify-between space-y-4"
             >
               <div>
-                <div className="flex items-start justify-between gap-3 mb-2.5">
+                <div className="flex flex-wrap items-start justify-between gap-x-3 gap-y-1.5 mb-2.5">
                   <div className="flex items-center gap-2.5">
                     <div className="w-9 h-9 rounded-sm bg-[#0E2C21]/5 flex items-center justify-center shrink-0 border border-[#0E2C21]/10">
                       {renderIcon(route.iconType)}

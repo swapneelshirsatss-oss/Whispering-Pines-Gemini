@@ -128,9 +128,9 @@ import HostFieldNote from "../components/HostFieldNote.astro";
                   <div class="w-12 h-12 bg-[#0E2C21]/5 rounded-full flex items-center justify-center shrink-0 mr-4">
                     <Mail className="w-5 h-5 text-[#0E2C21]" />
                   </div>
-                  <div>
-                    <h3 class="text-sm font-bold text-[#0E2C21] uppercase tracking-wider mb-1">Email: booking@whisperingpinesresort.in</h3>
-                    <a href={`mailto:${RESORT_CONTACT.email}`} class="text-lg text-[#2C3531] hover:text-[#B0966D] transition-colors font-medium">
+                  <div class="min-w-0">
+                    <h3 class="text-sm font-bold text-[#0E2C21] uppercase tracking-wider mb-1 break-words">Email: booking@whisperingpinesresort.in</h3>
+                    <a href={`mailto:${RESORT_CONTACT.email}`} class="break-words text-base sm:text-lg text-[#2C3531] hover:text-[#B0966D] transition-colors font-medium">
                       {RESORT_CONTACT.email}
                     </a>
                   </div>
