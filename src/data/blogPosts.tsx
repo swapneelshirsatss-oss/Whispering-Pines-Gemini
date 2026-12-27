@@ -26,6 +26,22 @@ export type BlogPostData = {
 
 export const BLOG_POSTS: BlogPostData[] = [
   {
+    id: 25,
+    slug: "senior-friendly-pure-veg-stay-near-kainchi-dham-2027",
+    customUrl: "/blog/senior-friendly-pure-veg-stay-near-kainchi-dham-2027/",
+    title: "Senior-Friendly & Pure Veg Stay Near Kainchi Dham (2027): Parking & Morning Aarti Plan",
+    seoTitle: "Senior-Friendly & Pure Veg Stay Near Kainchi Dham (2027)",
+    seoDescription: "Traveling to Kainchi Dham with elderly parents? Step-free cottage rooms, pure veg satvik dining & gated 25-car parking 22 km away at Whispering Pines.",
+    excerpt: "How to plan a calm Kainchi Dham trip with senior parents: step-free cottage rooms, gated 25-car parking, pure veg dining, and an early 6:15 AM darshan schedule.",
+    date: "December 27, 2026",
+    updatedDate: "December 27, 2026",
+    readTime: "6 min read",
+    category: "Kainchi Dham & Pilgrimage",
+    imageUrl: "/images/Whispering-pines-balcony-view-nanital.avif",
+    ogImage: "/images/og/winter-in-kumaon-himalayas-og.webp",
+    imageAlt: "Whispering Pines Resort Malla Ramgarh valley view terrace near Kainchi Dham"
+  },
+  {
     id: 24,
     slug: "mukteshwar-snowfall-best-time-to-visit",
     customUrl: "/blog/mukteshwar-snowfall-best-time-to-visit/",
